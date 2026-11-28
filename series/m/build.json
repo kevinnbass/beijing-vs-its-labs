@@ -1,23 +1,23 @@
 {
- "made_utc": "2026-11-28T15:48:35Z",
+ "made_utc": "2026-11-28T19:26:35Z",
  "inputs": {
   "bvl-s0-start-here": {
-   "html": "d35b198281dd0581e5503f9d813b06db1e6f7a4f265ec9463ea0107acb7deea7",
-   "nav": "500dbc05eb8cf625d5dab01ee167e23534c39fffa23c219f3f8bd21e4ff72603",
-   "png": "452d38c0dccf2d76426a7947cba3300c72d5837e3b42b3991b526d87e72e5628",
-   "jpg": "5925424f40d9e0180e46e2c30c6d48869fa89c29e75229d61a523f43f86ee95d"
+   "html": "aebad68bce4f99f2ad7877f8be0984c9bf73db86abc7785dd847efff1800a2fd",
+   "nav": "fca8df1010d6ae0a86415f2a6adbce69844f8a9e79eb48d533b4ae2e9f10d9bc",
+   "png": "67c8497ba09d2e11b43d582a47410138ac69953e9a729e12eac8afa9beac9b5d",
+   "jpg": "1a4a128a8e47c71a3c2b33707fe1ac4a02c003f7f181e12a199c0fce7c7c4c9e"
   },
   "bvl-s1-the-whole-story": {
    "html": "9bd1a9f1d387433905935031d27448aed8efdc0c775fb9c55ce94acdda3c6668",
-   "nav": "c430c1f819936469c83bf8bd2b7aba3e6a2167398aa8e0fdf92a3373307da137",
+   "nav": "49c4ca8b83a27e11603b4e05460e87945fb3ead5dbca39d4e4091e6c0bd09f8e",
    "png": "f58c8263c5069e8b63575bd87db094867bda6297b8f20555635ce1c90bcd5403",
    "jpg": "fdd0adcd29905fdf14506e6b682b91bbf9929556417f28dc3fe582502703eaa2"
   },
   "bvl-00-the-board": {
-   "html": "b06bca5304c82b11575b2ac719d753d4e42e1e9887d711df9f6c69c96a93caf6",
-   "nav": "d79badb33b2372b65cd58d62135a3b9c01cc30b3fa8f4d884ccc5969dcc5d51a",
-   "png": "157bc3476d61d325a2a621b7174a9c2ac148a19a5a0e0c22cc128a02c755a514",
-   "jpg": "b59515d240684bbd2c00dab2d18e1068b31c1f33b993fde323586c014ea25a43"
+   "html": "46d9c7d4676a457be0ddc789d0eb37e1a779130b297b7c1be23b3703a8a51ebb",
+   "nav": "05a4d71f1adc2eb2ed020a96d35652479f8a6ec4cccbd5410462a17d2513d3de",
+   "png": "9e6366df737f00aba195691a84913f3e695276ddf7f776466e0408a1bbf5fc75",
+   "jpg": "67a64623c3569967922bd5ebb0a12751745535c32d764bd0b88c5e7455ccf9b9"
   },
   "bvl-01-the-pull": {
    "html": "ece198f4d24d1cbab296de30f0ff3b657b97259fd5957228da3c4c2d877c0c0b",
@@ -33,15 +33,15 @@
   },
   "bvl-17-two-gates": {
    "html": "15b530f0e33dd0ac58294c7c6ad43a20a22c0eaf2b4a504af918a9037f23f187",
-   "nav": "10c29682443050c6210342b99de4942bc0274b728c528b94a66a02b7db3370b5",
+   "nav": "625736ca57bc502a765d1a16d6954ce62bb2a77e90a0ba3cfe5d4b1be097544e",
    "png": "db542278bb34cfb7d3d58faf0a41c2870e1912f399da7d83d749e5e68a7561c7",
    "jpg": "07417abc0d237718fd0566151415664c9c0486de6f2d5e58e3b627cad8e5dfe8"
   },
   "bvl-s2-the-declared-line": {
-   "html": "8e7e3e810be6a127f5c42b4fee2795af13962b75a3922c8d57c0286b46d2b22a",
-   "nav": "e1aaa51bd8b8ad335f962fbad30ee0673937ec141f00e88faa6eb884f5e83f6a",
-   "png": "494c0be89390def33ea7c096c3096e81d87585c34c572c882f538a59f8f0dbb8",
-   "jpg": "e54c91cb8b4484ebabe4534df95f3544bd06adcd7e28c8525b4cc4150a957973"
+   "html": "5e0909887ba25e1988dd0f629c5c4033999209d17c20451dca6dcb7ac9bc1344",
+   "nav": "03e856a103e678d7760134c8879c46690750e05083a0523c2ae8752ddf4c31d6",
+   "png": "5bbef3de10c72e95085ab3f44fae582a64a18c65a919c3473b2edcd33fe61083",
+   "jpg": "461fb5bc03d5195e096eca21b9e397d3297cff3f36dcbb0a5a01964f9a8a47cd"
   },
   "bvl-03-xi-line": {
    "html": "26c0bc0892bb8eb954fda4b34ff9e050c02cae2a4c5d1b85c3cefe4c74b197bd",
@@ -56,26 +56,26 @@
    "jpg": "fb64c74b6b72874669ff856791099aa208a680dcf508379333a1a4adfd6bae96"
   },
   "bvl-20-tenders": {
-   "html": "4e92b73957aa5a2fed558f9a9a1a978b3bfb64ca8294ab6e7b4b0029183d706d",
-   "nav": "4fde6bffc724a48800444976bc33cb3113e8dcb68afe59516765cb1a18afe07e",
-   "png": "af88349db802a909ab3e49eae14c98c8d7a4f2202ef40ffb8275f897df0db6f9",
-   "jpg": "ed8bcbdca54739bfe3045b2bfd569b24c62b5c829b567fa57e7016943fc895cf"
+   "html": "955aea2ba4895626a3b58c19ea873a673e31e1a0f2eebb127247547ebafcbff5",
+   "nav": "5fd89bc88f59e918d2a18844af3987acfda3a69288c263beea9040686e52dd40",
+   "png": "2ebdb396e8e6427874655545dba25961a896f4000742d9b6c9a070b79bc870a7",
+   "jpg": "371ea3119c6b696c042a42efb0417bb99e40cd8e100b3bd0714b3ab03071b38c"
   },
   "bvl-05-thirty-one-provinces": {
-   "html": "2dbd1a6c791e74712ef2dba6bc016aeba1453032b3695223ede9d58c8697aa5a",
-   "nav": "8df84ef98595574b94074719c8581443c31360b11c6423160b8672eb35453c56",
-   "png": "5117c1f7dbc1539818fe67d06b06bb540d2ac12c54da7bea4091fa190a21a17b",
-   "jpg": "9a1b60978b042afd42e095a096347079be828561023ecb989514525e0c52eeb0"
+   "html": "ef9ce52b78854b16a630e2987ccbb1531108a42472bb39d8e5156d1017f68a0c",
+   "nav": "f2857c9a556c2ae8559e9806328bf8b153e1c7745fa9d1f32a455eaaeb294b92",
+   "png": "f63b076a5d2e320400d18b4f1d03543be36971c6aa7ea9886d4b301327e140ad",
+   "jpg": "ba0b34b7561c5c678db65c5ff6d318348b1dfac119b6cdfefb62fcc7aa8e8e3e"
   },
   "bvl-06-vouchers": {
-   "html": "b64ce46120903ed104294a470866ab433a6cb8fd3e7074d06ca3c9e321fe43a0",
-   "nav": "bbaf326a98df41d2d9c244e10f3e12f9c1e0b6b95813437cd6ea0ba6ae6cbaff",
-   "png": "161263b316077be6211ee08eb3b7726d25e0381ad967c7ef1ca500b469b19c93",
-   "jpg": "3d07bf39378b16488ee760e1284985bcaf3fea87e19d1934d2e7a7720982a8d5"
+   "html": "541e7483e3829365cdde5fae4b95b859672deb8b591462e0bab2e418849a71fb",
+   "nav": "89dc1d385a558acab7a596533a474c2962bc762e9b63a01b91b4e8267114c23f",
+   "png": "848ce33bae2efe67736c7b8d67debe134dfe8d822a83bc7e85cd2eb2302df5f5",
+   "jpg": "1ebcbd8d3869f1d52b8df52db1f35c69bb053a8165e59f50ddbe431996020cf2"
   },
   "bvl-07-state-media-burst": {
    "html": "265555a8f86cc2c5c9d9de9c18994b4eaae9ddcf65e1ef0b0f09e0e6855c2670",
-   "nav": "adba0f35b4bbefac475be4efdef28bc1bdc2c9383f58122ad95242a156c65968",
+   "nav": "87f3675fbdafb125a19dc72649c5fb3e8924dad9079e9cabaeadfbc3cd90a5a6",
    "png": "24cca6f2c1b8e626d3a75ffe9d0e2fe3fde621616ed81f23b59cc637c60f03bd",
    "jpg": "00e80c832029f69f6c74df3a47f7de85f77dfcfe2d0ff62f7fae0e591ddf7050"
   },
@@ -93,7 +93,7 @@
   },
   "bvl-09-who-trained-on-what": {
    "html": "dc827eb6e386fe41b50de1c72f6390125c205e2809c1574823d31f60b5f56d36",
-   "nav": "e6f1948c115ffecca3a0c12daa218c3ff00be0457616fc51fbf60bfcd7fe9499",
+   "nav": "2bfe304c6d0c94d05b566340d828834fc0959b61fe4b0a5ddad9072619d2bd90",
    "png": "23e4f9f7ad7c4d294f2ec5bfb1e8f10a1f493904441a7d2e1132db3bf767b026",
    "jpg": "db6d3c6b2e6ea4ac3ad6f91f7b522193a0894c245a342a491ff368dc400283f6"
   },
@@ -110,10 +110,10 @@
    "jpg": "a3b212a4037b65e3be470eacc3ffc7154bc3a4b276fd91769921ff52006d6c9c"
   },
   "bvl-11-who-inside-beijing": {
-   "html": "8835a77cfcbc97aa004c5da851bb7096c944ce40a4e483f55ce67e32952b8631",
-   "nav": "cde70174608f449e04f778898f221fd0cd75fe4ffd7c07eae4cd7db4ca4f8f7d",
-   "png": "ea72f7b5e333f1acd30acc614cc7026d8e7275847d60f529fb037f8dd0db549e",
-   "jpg": "694f0755c3936a0dff61d4be22653a46ee524a9ca75f995f949ce8f36c691d45"
+   "html": "48fd778b842e86fc1d15b9723770d18e557e02a599f15edb1130530dfc846df9",
+   "nav": "6d9455ac2cbc4b6dc1f9038700eb73f4ebe83481f99b6ab769f02d12c7601b26",
+   "png": "c72c29bce5f6585a72c0267565750a27e6a7da19fd045223c42bcaf06bcdf029",
+   "jpg": "c4d543dabb546b6494459a63ea9205f02621f81c08b560f66125a815651b980d"
   },
   "bvl-12-how-strong": {
    "html": "6d3259ed6e005403ff01bedee396e63df18b038f72755c24b476b7e59ed3a78e",
@@ -130,14 +130,14 @@
   "bvl-s5-the-numbers": {
    "html": "29da2cdf7381db637caa7fb6adf26cbbf0b5ad595ced0d0bfe5a0f896550d045",
    "nav": "bf0cad0e235d7d51b41e8c720e8a4ef85de8c39c25eb56721f96c8c32a53b1bd",
-   "png": "0251d37f131147152038cc7ece1469ca58ff283cb3eaf64472ea7cc9f1f051ee",
-   "jpg": "40995411c86e002f5c21122ec122f51c7201ac17fdaaabeb9a3ad0de7809b377"
+   "png": "713883f939e28d12ecabc9fe6c80538306f3f78c7821143b62e945fc4a06d131",
+   "jpg": "0bc36539265a5603a90c8188ca17d80fd9c874fc3f5531b06737181d8799a6ec"
   },
   "bvl-14-china-revenue": {
-   "html": "fc6b91814dc11a23bd9aecaa2cc589ef1249514fd83d7ea2117ef293bc2e0349",
-   "nav": "f74237a47d966a42bdb142e5d803581ec778104f79fa6cd3532197e93bf8da89",
-   "png": "6b59a9fd9ff842cec8446f9a425f5721f772f4335ce6fb07d21752a0639ea5a4",
-   "jpg": "07e91af070426b29135b441c26eaaf952579b9600a907d3bfa9dda66bac7a1f8"
+   "html": "64b8f0c0c1b1c8b06823f6cd731ea06df610ce6b1ba88cabda43d26adabe0643",
+   "nav": "caffad86ed2c080a12745ebaa251d1a757943ee5fbbb68d76a8376a3054be50b",
+   "png": "737ce0b8def3b2684932144ab7e01bef71e02dc604da88811fe78ee7bce08802",
+   "jpg": "957a2c8b8ff9f9d603277f37a921b62861badcc898f11ba8872777adb1497bf8"
   },
   "bvl-16-washingtons-table": {
    "html": "3ae222f5c12c12bdbe63ca8f4de2614fe94d7b03baf3bf26c134cd35d26c9b61",
@@ -147,7 +147,7 @@
   },
   "bvl-18-share-and-rise": {
    "html": "0d1f212318ff4edfcd766fead8c90b25f0476e34123e748fa866beda2792350a",
-   "nav": "eb0f66aa8e687a99b66a28e0a504af037c135ae775ba8c387f949c46deac1e71",
+   "nav": "18ca8a23d77be528650289aaec5fd66f9b3b44081b2d39aad54ff4d7ba4f4770",
    "png": "d62361272f109cfe7e61b6aceddfa18e9e1bd6623cd624c3b5a4a3b6964aa309",
    "jpg": "d1dc6e77cd751aac75e1430da3bffe14dde3694a1c88ee9d46f19c79f9cb037b"
   },
@@ -160,8 +160,8 @@
   "bvl-s6-how-it-is-read": {
    "html": "44589de3ddaca889707db95341f5dd1c11109ca1a786ba35314a6c0af87fa94b",
    "nav": "90dd3f0f0bbb0ed5e671c5c26a0d8fc26c30b0c53ddd7bc2bf3d393c59cf7550",
-   "png": "851dea2faa9940c975d3fcfae1c348dd4b33be22d5775106234e60d7d8faa012",
-   "jpg": "f4792ac57cede0b084137dbaa0ce0f7a7fc496e63723457bb54c7b4432616f8f"
+   "png": "d127d80f98f6af1d9a98f3608e8762a00ce5b440654478c9f27ee03e93f51413",
+   "jpg": "a97a248abecb78d2434fcf1643d68094b3a12b6a7f9633fe327244470e93bda1"
   },
   "bvl-15-talks-and-acts": {
    "html": "da699355fd6c4a078086726d0612d6d4a0b7fa65890873ab174d0471cff81bb5",
@@ -170,10 +170,10 @@
    "jpg": "98df3a1432d3c9c4b08139dc1df0ade25be6cd18aae8c4911a50047ee76377af"
   },
   "bvl-21-washington-reads-beijing": {
-   "html": "b552fd5c29429505370d7a5848f3223a2d2548f678096e8bb611a2a16e5cd587",
-   "nav": "081403bd0ce4a2090a0a14b7083e9b7f48215016422feb7a753bffc674b137c3",
-   "png": "a51e551c8c615eef62549bd71d7bc5990147b5c20baeba3b6365b49120b3a1a8",
-   "jpg": "e0dbf8fc239d0ab7c0a9ef0eb8f75f2b37839d97e7f200f91950c579eb13d7ef"
+   "html": "4f0304c6db244f2a1a203581388c30d4279e7b233acb9fb8b6c777319a273146",
+   "nav": "d75020eb00384e279562a5a41d30de50f7be6a896a9e2bed7c25f97c6bf69753",
+   "png": "6c07e2cf48d9c494afbe611c049a3ccc57143ce8e8a792541058ef2663271a98",
+   "jpg": "8f863e7b9be2b52a070bb456a67a6436d8c52b9db3082305694e70a6f9fa496a"
   },
   "bvl-22-two-pushes": {
    "html": "b2e9b8540436171c7cecca26f9500a122ebcb597a1eb9a93814cae22125aaca0",
@@ -182,10 +182,10 @@
    "jpg": "2629d15cd9411b52bf20aa03dab1763bc9843d8d17e55edf3bb82340ac9a134b"
   },
   "bvl-23-evidence-map": {
-   "html": "1ba8baf20b0003a2dbd5f8588e37d59e84104f5c888e5d5b27444fbecc462433",
-   "nav": "46f4b1fc8899714db8285029b0c28d76db9b25f32dc63a0f08550cf7ad169c00",
-   "png": "79f4c5ced11bea8ee30ac22e11e9b2dabd117b270adb5db2204d96b8b87d552d",
-   "jpg": "543d365a5cfce214643e5713a1a479f6d469d5530a9e82e78630528bb450f90e"
+   "html": "6c6d927d61d23056675263593db3aac58e4b990b660b8487ce8a510c09f76e23",
+   "nav": "d959561bce3539c6f0f76d120a47a93a2cdac7e57c504283dccbf8d7a6b1054d",
+   "png": "56999720a89fdcac41a7de6f674e48ab12fc2238475e60b744b1aa85c4fdc902",
+   "jpg": "b9680f2f6de8a8de341ef74f8ae10f16d97adac717652fc42d287251854abe5b"
   },
   "bvl-24-luckeys-56-seconds": {
    "html": "fde79f1d26aef7e9d175028c8d0543d10fbcc61a18956b70da53aa52fa9f0799",
@@ -200,10 +200,10 @@
    "jpg": "99befa41851579696922ed3d0ed0af297840b81fd5d89b7c8ad075dda3165eeb"
   },
   "bvl-25-the-sentence": {
-   "html": "850374204b682f9a5fb4a0604ab4534254df49c88fef1b3c834f5d969b6736fd",
-   "nav": "e5cc213ea6c55036335129af43e6326813b00bd9d3dcf6e111b5db31f4a89abb",
-   "png": "d9e494a15f2ea61da7a91a4e7a8c2ab6e77a7988f6856c8ca9b93cbb6257935d",
-   "jpg": "94efde04478e2d85af5f119539d3e4349ee77cc7b5e9de98fceb4d8921c4f75e"
+   "html": "bba8f551838ad366d04fcf1aa41578c35de1a3d7766dd292bbab4afa9199481f",
+   "nav": "6234cfeaa8aaab6ac7e0774d0e0a8916a39e007e949d39b7f9112664567bd470",
+   "png": "3be7b7b48f5e024dacb8177f865d819e8881e148ff75eb949dde6715538cd8a8",
+   "jpg": "2e1d7e1c4c91b37f5248a494fab729e8184eea44575202c2e2c0ec29114b34b7"
   }
  },
  "scenes": {
@@ -359,8 +359,8 @@
    {
     "drawing": 0,
     "rule": "cards",
-    "name": "",
-    "name_why": "dropped",
+    "name": "China\u2019s AI companies",
+    "name_why": "a",
     "step": "2",
     "crops": 1,
     "parts": 3
@@ -377,8 +377,8 @@
    {
     "drawing": 0,
     "rule": "cards",
-    "name": "",
-    "name_why": "dropped",
+    "name": "The security and planning side",
+    "name_why": "a",
     "step": "4",
     "crops": 1,
     "parts": 7
@@ -386,8 +386,8 @@
    {
     "drawing": 0,
     "rule": "cards",
-    "name": "",
-    "name_why": "dropped",
+    "name": "The commerce side",
+    "name_why": "a",
     "step": "5",
     "crops": 1,
     "parts": 8
@@ -404,17 +404,17 @@
    {
     "drawing": 0,
     "rule": "cards",
-    "name": "",
-    "name_why": "dropped",
+    "name": "China\u2019s chip makers",
+    "name_why": "a",
     "step": "6",
     "crops": 1,
-    "parts": 6
+    "parts": 5
    },
    {
     "drawing": 0,
     "rule": "cards",
-    "name": "",
-    "name_why": "dropped",
+    "name": "Southeast Asia, Japan",
+    "name_why": "a",
     "step": null,
     "crops": 1,
     "parts": 4
@@ -422,8 +422,8 @@
    {
     "drawing": 0,
     "rule": "cards",
-    "name": "",
-    "name_why": "dropped",
+    "name": "Targets and vouchers",
+    "name_why": "a",
     "step": null,
     "crops": 1,
     "parts": 2
@@ -432,10 +432,10 @@
     "drawing": 0,
     "rule": "cards",
     "name": "The purchase rules",
-    "name_why": "b",
+    "name_why": "a",
     "step": null,
     "crops": 1,
-    "parts": 1
+    "parts": 2
    },
    {
     "drawing": 0,
@@ -458,8 +458,8 @@
    {
     "drawing": 0,
     "rule": "cards",
-    "name": "",
-    "name_why": "dropped",
+    "name": "The market regulator",
+    "name_why": "a",
     "step": "7",
     "crops": 1,
     "parts": 5
@@ -467,8 +467,8 @@
    {
     "drawing": 0,
     "rule": "cards",
-    "name": "",
-    "name_why": "dropped",
+    "name": "Orders",
+    "name_why": "a",
     "step": null,
     "crops": 1,
     "parts": 6
@@ -1083,7 +1083,7 @@
     "name_why": "dropped",
     "step": null,
     "crops": 1,
-    "parts": 26
+    "parts": 27
    },
    {
     "drawing": 0,
@@ -1109,8 +1109,8 @@
     "name": "",
     "name_why": "dropped",
     "step": "3",
-    "crops": 1,
-    "parts": 8
+    "crops": 2,
+    "parts": 9
    },
    {
     "drawing": 0,
@@ -1133,7 +1133,7 @@
    {
     "drawing": 0,
     "rule": "boxes",
-    "name": "FOUR RULES THAT CHANGED",
+    "name": "FIVE RULES THAT CHANGED",
     "name_why": "a",
     "step": "5",
     "crops": 1,
@@ -1142,8 +1142,8 @@
    {
     "drawing": 0,
     "rule": "boxes",
-    "name": "",
-    "name_why": "dropped",
+    "name": "The Chengdu High-tech Zone paid more for home-made computing in 2025; its measures of 2026 pay one rate",
+    "name_why": "a",
     "step": null,
     "crops": 1,
     "parts": 2
@@ -1151,8 +1151,17 @@
    {
     "drawing": 0,
     "rule": "boxes",
-    "name": "",
-    "name_why": "dropped",
+    "name": "Hangzhou stopped naming what its tiers go by",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "Binjiang, a district of Hangzhou, opened a tier",
+    "name_why": "a",
     "step": null,
     "crops": 1,
     "parts": 3
@@ -1160,8 +1169,8 @@
    {
     "drawing": 0,
     "rule": "boxes",
-    "name": "",
-    "name_why": "dropped",
+    "name": "Longgang, a district of Shenzhen, dropped a draft\u2019s preference",
+    "name_why": "a",
     "step": null,
     "crops": 1,
     "parts": 3
@@ -1196,7 +1205,7 @@
    {
     "drawing": 1,
     "rule": "xy",
-    "name": "WHAT BECAME OF THE 247 RULES, DRAFTS, GUIDES AND PLANS READ",
+    "name": "WHAT BECAME OF THE 252 RULES, DRAFTS, GUIDES AND PLANS READ",
     "name_why": "a",
     "step": null,
     "crops": 1,
@@ -2669,7 +2678,7 @@
     "name_why": "a",
     "step": null,
     "crops": 1,
-    "parts": 646
+    "parts": 650
    },
    {
     "drawing": 0,
@@ -2687,7 +2696,7 @@
     "name_why": "dropped",
     "step": null,
     "crops": 1,
-    "parts": 167
+    "parts": 171
    },
    {
     "drawing": 0,
@@ -3065,7 +3074,7 @@
    [
     "01_start_start-here-d2-s07.jpg",
     50,
-    290833,
+    290878,
     1825,
     699,
     0.893
@@ -3073,9 +3082,9 @@
    [
     "01_start_start-here-d2-s08.jpg",
     82,
-    98994,
+    98842,
     323,
-    844,
+    848,
     0.893
    ],
    [
@@ -3105,7 +3114,7 @@
    [
     "01_start_start-here-d2-s12.jpg",
     82,
-    94322,
+    94310,
     289,
     785,
     0.806
@@ -3229,8 +3238,8 @@
    [
     "03_figure-00_the-board-d0-s09.jpg",
     82,
-    33338,
-    457,
+    39473,
+    688,
     178,
     0.833
    ],
@@ -3573,7 +3582,7 @@
    [
     "07_chapter-II_the-declared-line-d1-s03.jpg",
     82,
-    237638,
+    237607,
     1743,
     271,
     0.862
@@ -3581,7 +3590,7 @@
    [
     "07_chapter-II_the-declared-line-d1-s04.jpg",
     74,
-    290332,
+    291136,
     1513,
     422,
     0.758
@@ -3755,7 +3764,7 @@
    [
     "10_figure-20_tenders-d0-s07-1.jpg",
     82,
-    170567,
+    170195,
     2072,
     475,
     1.0
@@ -3855,7 +3864,7 @@
    [
     "12_figure-06_vouchers-d0-s01.jpg",
     82,
-    122654,
+    122511,
     1218,
     201,
     0.893
@@ -3871,7 +3880,7 @@
    [
     "12_figure-06_vouchers-d0-s03.jpg",
     82,
-    110075,
+    114845,
     404,
     681,
     0.862
@@ -3879,7 +3888,7 @@
    [
     "12_figure-06_vouchers-d0-s04.jpg",
     82,
-    169421,
+    168315,
     443,
     760,
     0.962
@@ -3893,17 +3902,25 @@
     0.926
    ],
    [
-    "12_figure-06_vouchers-d0-s06.jpg",
-    66,
-    305159,
+    "12_figure-06_vouchers-d0-s06-1.jpg",
+    74,
+    301624,
     1289,
-    824,
+    706,
+    0.926
+   ],
+   [
+    "12_figure-06_vouchers-d0-s06-2.jpg",
+    82,
+    120279,
+    1289,
+    238,
     0.926
    ],
    [
     "12_figure-06_vouchers-d0-s07.jpg",
     82,
-    222932,
+    222935,
     1274,
     509,
     0.926
@@ -3919,7 +3936,7 @@
    [
     "12_figure-06_vouchers-d0-s09.jpg",
     82,
-    100712,
+    100502,
     604,
     317,
     0.893
@@ -3927,13 +3944,21 @@
    [
     "12_figure-06_vouchers-d0-s10.jpg",
     82,
+    125117,
+    604,
+    320,
+    0.893
+   ],
+   [
+    "12_figure-06_vouchers-d0-s11.jpg",
+    82,
     119661,
     604,
     304,
     0.893
    ],
    [
-    "12_figure-06_vouchers-d0-s11.jpg",
+    "12_figure-06_vouchers-d0-s12.jpg",
     82,
     144034,
     604,
@@ -3941,7 +3966,7 @@
     0.893
    ],
    [
-    "12_figure-06_vouchers-d0-s12.jpg",
+    "12_figure-06_vouchers-d0-s13.jpg",
     82,
     92475,
     604,
@@ -3949,7 +3974,7 @@
     0.893
    ],
    [
-    "12_figure-06_vouchers-d1-s13.jpg",
+    "12_figure-06_vouchers-d1-s14.jpg",
     82,
     275435,
     623,
@@ -3957,7 +3982,7 @@
     0.926
    ],
    [
-    "12_figure-06_vouchers-d1-s14.jpg",
+    "12_figure-06_vouchers-d1-s15.jpg",
     82,
     255991,
     647,
@@ -3965,17 +3990,17 @@
     0.926
    ],
    [
-    "12_figure-06_vouchers-d1-s15.jpg",
+    "12_figure-06_vouchers-d1-s16.jpg",
     82,
-    240922,
+    241090,
     633,
     538,
     0.926
    ],
    [
-    "12_figure-06_vouchers-d1-s16.jpg",
+    "12_figure-06_vouchers-d1-s17.jpg",
     82,
-    111693,
+    112505,
     611,
     508,
     0.893
@@ -4915,7 +4940,7 @@
    [
     "22_chapter-V_the-numbers-d1-s07.jpg",
     82,
-    198651,
+    198632,
     1482,
     367,
     0.833
@@ -5181,7 +5206,7 @@
    [
     "27_chapter-VI_how-it-is-read-d1-s06-2.jpg",
     82,
-    262398,
+    262389,
     1833,
     364,
     0.893
@@ -5413,7 +5438,7 @@
    [
     "31_figure-23_evidence-map-d0-s01.jpg",
     74,
-    259945,
+    261078,
     1919,
     452,
     0.926
@@ -5429,7 +5454,7 @@
    [
     "31_figure-23_evidence-map-d0-s03.jpg",
     82,
-    237166,
+    237947,
     1671,
     459,
     0.806
@@ -5659,7 +5684,7 @@
    [
     "34_figure-25_the-sentence-d0-s06.jpg",
     82,
-    210056,
+    209958,
     1639,
     205,
     0.791

@@ -561,6 +561,9 @@ def vouchers():
         'B216': ('深圳市福田区', (2024, 11), 'cn-ga31-voucher5-futian-2024-wayback', ''),
         'B218': ('天津市滨海新区', (2024, 3), 'cn-ga31-voucherrulesmissingp3-7', '较高一档适用于自主信创智算。有效期至2027年12月31日。月份据转载地址。'),
         'B219': ('山西转型综合改革示范区', (2025, 6), 'cn-ga31-vcitynorthp3-27', '经评审，补贴最高为算力服务合同金额的20%，每个申领主体最高100万元，算力券每年发放总额不超过1000万元。据黄河新闻网转载，有效期至2027年12月31日。'),
+        # round 21 (core batch 19, O3): the two rules that join the count, in the core's order (B228, B229); the place as the saved page prints it (龙港市; the page names 温州市 as the city whose policy it carries out, and the English row adds Wenzhou too)
+        'B228': ('深圳市宝安区', (2025, 5), 'cn-w18-w1-83-1', ''),
+        'B229': ('龙港市（温州）', (2026, 9), 'cn-w18-w1-187-1', '两档比例均为一般情况下的比例；2026年9月24日公布，自公布之日起施行，有效期至2027年12月31日；文本见一家数据合规网站转载的全文'),
     }
     assert set(SHOWN) == set(C), ('the panel’s rows are not the counted rules', sorted(set(SHOWN) ^ set(C)))
     rows = {}
@@ -576,7 +579,7 @@ def vouchers():
     third = two + one
     # the panel's counts are the classifier's, and the table it writes says the same
     assert f'{len(rows)} / {len(ti)} / {len(only)} / {len(third)}' == R['line']
-    assert (len(rows), len(ti), len(only), len(one), len(two)) == (93, 8, 4, 80, 1)
+    assert (len(rows), len(ti), len(only), len(one), len(two)) == (95, 9, 4, 81, 1)
     cls = [l.split('\t') for l in (TB / 'local_vouchers_classes.tsv').read_text(encoding='utf-8').split('\n') if l and not l.startswith('#')][1:]
     assert {c[0]: c[2] for c in cls if c[2] != VC.NOT} == {k: C[k]['cls'] for k in C}, 'tables/local_vouchers_classes.tsv is not the classifier’s result: run scripts/cn_voucher_classes.py --write'
     assert all(rows[k][2] > rows[k][3] > 0 for k in ti) and all(rows[k][3] == 0 for k in only) and all(rows[k][2] == rows[k][3] for k in third)
@@ -647,12 +650,12 @@ def vouchers():
     favoured_kind = re.compile(r'(?<!非)(自主信创|自主可控|自主|国产)(?:人工智能算力|智能算力|算力服务|智算)')
     tier_words = {k: favoured_kind.findall(L.squash(C[k]['words'].split(' / ', 1)[0])) for k in ti}
     independent = sum(words in (['自主'], ['自主可控']) for words in tier_words.values())
-    assert (len(ti), independent) == (8, 7) and tier_words['B218'] == ['自主信创'], tier_words
+    assert (len(ti), independent) == (9, 8) and tier_words['B218'] == ['自主信创'], tier_words
 
     # The provisions table has one row per provision. Count each rule once.
     other_support = {r['row_id'] for r in table('local_vouchers_other_provisions.tsv')}
     assert other_support <= set(third), other_support - set(third)
-    assert (len(other_support), len(third)) == (9, 81), 'argument point 3 counts 9 of the 81 rules'
+    assert (len(other_support), len(third)) == (9, 82), 'argument point 3 counts 9 of the 82 rules'
     out = ['<div class="vkey"><span><i class="sw away"></i>国产算力</span><span><i class="sw toward"></i>其他算力</span><span><i class="sw both"></i>各类算力适用同一比例</span>'
            '<span><i class="sw unk"></i>按算力设施的类型分档，规定没有写明类型</span></div>',
            '<div class="vgrid">',

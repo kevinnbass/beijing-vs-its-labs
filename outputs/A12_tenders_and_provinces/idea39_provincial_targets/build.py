@@ -60,11 +60,16 @@ VSHORT = {'Hangzhou city': 'Hangzhou', 'Zhejiang province': 'Zhejiang', 'Wenzhou
           'Chengdu city': 'Chengdu', 'Hubei province': 'Hubei', 'Longwan district and Wenzhou Bay New Area (Wenzhou)': 'Longwan and Wenzhou Bay New Area',
           'Ningbo city': 'Ningbo', 'Huangyan district (Taizhou)': 'Huangyan',
           'Binhai New Area (Tianjin)': 'Binhai New Area (Tianjin)',
-          'Changsha Economic and Technological Development Zone': 'Changsha Economic and Technological Development Zone'}   # round 9: the 7 and the 4
+          'Changsha Economic and Technological Development Zone': 'Changsha Economic and Technological Development Zone',   # round 9: the 7 and the 4
+          'Longgang city (龙港市, Wenzhou)': 'Longgang (Wenzhou)'}   # round 21 (core batch 19, O3): the classes table's name for 龙港市
 VHOME = re.compile(r'国产|自主|信创')      # round 9: the classifier's home-made words (cn_voucher_classes.py), for a voucher row that pays for home-made computing only
 HOME = re.compile(r'国产|自主可控|安全可控|安全可靠|自主化')
 MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sept', 'Oct', 'Nov', 'Dec']
 CITE = re.compile(r'\[((?:cn|ms|man)-[A-Za-z0-9-]+)\]')
+# round 21 (core batch 19, O3): row -> (words of its document cell that name another row by the table's row name, the plain words shown in the label)
+ROW_WORDS = {'B228': ('the application guide of row B159 cites them', "the district health bureau's application guide cites them")}
+ROW_NAME = re.compile(r'\brow [AB]\d+\b')
+row_words_met = set()
 # labels for ids cited only in remarks, notes or checks, when the core's reference lists do not hold them
 MORE_LABELS = {
     'cn-o39-hebei-opinion-2024-xiongan': ("DOC", "Hebei. Opinions on the layout of computing and the AI industry, General Office of the Hebei Provincial People's Government, May 8, 2024: a copy on the Xiong'an New Area's site"),
@@ -349,13 +354,14 @@ def main():
         sys.exit(f'higher-rate wording differs from the core: {vdiff(core_kinds, tiered_kinds)}')
     xinchuang = [place for place, kind in tiered_kinds.items() if kind == '自主信创']
     independent = [place for place, kind in tiered_kinds.items() if kind in ('自主', '自主可控')]
-    if len(tiered) != 8 or len(independent) != 7 or xinchuang != ['Binhai New Area (Tianjin)']:
+    # round 21 (core batch 19, O3): 龙港市 joins the rules that pay more and words its favoured kind 自主 (the core's main figure re-pinned (8, 7) to (9, 8) too)
+    if len(tiered) != 9 or len(independent) != 8 or xinchuang != ['Binhai New Area (Tianjin)']:
         sys.exit('higher-rate wording changed: reread the tiered rates and change the note')
     for control in ('国产算力服务补贴30%；非自主算力服务补贴20%',
                     '非自主可控算力服务补贴20%；国产算力服务补贴30%'):
         if higher_rate_kind([control], 30) != '国产':
             sys.exit('higher-rate wording control: a lower-rate 非自主 or 非自主可控 was misread')
-    print('higher-rate wording: 7 use 自主 or 自主可控 and Binhai uses 自主信创; lower-rate controls passed')
+    print(f'higher-rate wording: {len(independent)} use 自主 or 自主可控 and Binhai uses 自主信创; lower-rate controls passed')
     third = [c for c in vcnt if c['class'] in (VC.ONE, VC.TWO)]
     one = sorted((c for c in vcnt if c['class'] == VC.ONE), key=lambda c: c['government'])
     two = [c for c in vcnt if c['class'] == VC.TWO]
@@ -524,7 +530,17 @@ def main():
                 sys.exit('Shanxi B219: the date or outlet of the relay changed')
             posted = cap_date(posting[1].replace('-', ''))
             copy = copy.replace(' on Sohu;', f' on Sohu (relay posted {posted});')
-        lab.setdefault(c['saved_id'], ('DOC', f'{c["government"]}. {r["document"]}; {r["body"]}' + ('' if c['row_id'] in R['own'] else ('; read in an Internet Archive capture' if _cap else '; read in another copy than the issuer\'s own page: ' + copy))))
+        # round 21 (core batch 19, O3): a cell that names another row of the table by the table's own row name says it in plain words here
+        doc_ = r['document']
+        for row_, (old_, new_) in ROW_WORDS.items():
+            if c['row_id'] == row_:
+                if doc_.count(old_) != 1: sys.exit(f'ROW_WORDS: {row_}: "{old_}" stands {doc_.count(old_)} times in the document cell, not once')
+                doc_ = doc_.replace(old_, new_); row_words_met.add(row_)
+        lab.setdefault(c['saved_id'], ('DOC', f'{c["government"]}. {doc_}; {r["body"]}' + ('' if c['row_id'] in R['own'] else ('; read in an Internet Archive capture' if _cap else '; read in another copy than the issuer\'s own page: ' + copy))))
+    if row_words_met != set(ROW_WORDS): sys.exit(f'ROW_WORDS: entries not met: {sorted(set(ROW_WORDS) - row_words_met)}')
+    if not ROW_NAME.search('the guide of row B159') or ROW_NAME.search('a row of rules'): sys.exit('ROW_NAME: its control fails')
+    for k_, (_, l_) in lab.items():
+        if ROW_NAME.search(l_): sys.exit(f'a reference label names a table row ({ROW_NAME.search(l_).group(0)}): {k_}: add plain words to ROW_WORDS')
     lab.update({k: v for k, v in MORE_LABELS.items() if k not in lab})
     refs = ['# id <TAB> kind <TAB> label <TAB> address (empty = the address in the saved copy\'s record). Written by build.py.']
     missing = []

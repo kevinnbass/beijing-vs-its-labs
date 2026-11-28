@@ -108,7 +108,9 @@ def expected():
                 f'**{one + two}** state no higher rate for home-made computing (**{one}** pay one rate whatever the chip; Hangzhou\'s pays 30% or 20% by a type of computing facility that it does not name)')
     gov = lambda c: [r['government'] for r in rows('local_vouchers_classes.tsv') if r['class'] == c]
     want.append(f'The {words[more]}, as shares of the bill')
-    want += [f'{g} ' for g in gov(MORE) if g not in ('Wuhan', 'Longwan and Wenzhou Bay New Area')] + ['Wuhan\'s Data Bureau', 'Longwan district and Wenzhou Bay New Area']
+    want += [f'{g} ' for g in gov(MORE) if g not in ('Wuhan', 'Longwan and Wenzhou Bay New Area', 'Longgang (Wenzhou)')] + ['Wuhan\'s Data Bureau', 'Longwan district and Wenzhou Bay New Area']
+    # round 21 (O3, core batch 19): 龙港市 is printed by its own name, as the argument's table names it; demanded only while the class holds it
+    want += ['Longgang city (龙港市, Wenzhou), as a general rule, up to 30% and up to 10% [cn-w18-w1-187-1]'] if 'Longgang (Wenzhou)' in gov(MORE) else []
     want.append(f'The {words[only]} that pay for home-made computing only: ' + ', '.join(sorted(gov(ONLY), key=lambda g: ('Sichuan', 'Ningbo', 'Huangyan').index(g) if g in ('Sichuan', 'Ningbo', 'Huangyan') else 9)[:-1]) + ' and the ' + sorted(gov(ONLY), key=lambda g: ('Sichuan', 'Ningbo', 'Huangyan').index(g) if g in ('Sichuan', 'Ningbo', 'Huangyan') else 9)[-1])
     # round 10 (Nov 25, 2026): the other provisions of the same rules, by scripts/cn_voucher_other.py's own functions
     sys.path.insert(0, 'scripts')

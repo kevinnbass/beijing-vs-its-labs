@@ -206,10 +206,21 @@ CELL_FIX = {}      # round 11 (core batch 13b, Nov 26, 2026): every entry of rou
 CELL_FIX.update({
     ('local_vouchers_more.tsv', 73): [('copy', ' [cn-w18-w1-90-1]', '')],
     ('local_vouchers_more.tsv', 108): [('copy', ' [cn-ga31-vcityeastp2-2]', ''), ('date', ' [cn-ga31-vcityeastp2-2]', '')],
-    ('local_vouchers_more.tsv', 159): [('copy', ' [cn-w18-w1-83-1]', '')],
+    # ('local_vouchers_more.tsv', 159): its entry came out in round 21 (O3; core batch 19, row B19-T-B159 took the id out of the cell)
     ('local_vouchers_more.tsv', 165): [('date', ' [cn-w18-w1-125-1]', ''), ('date', ' [cn-w18-w1p2-125-2]', ''), ('date', ' [cn-w18-w1p2-125-1]', '')],
     ('local_vouchers_more.tsv', 195): [('copy', ' [cn-w18-w1-66-1]', ''), ('copy', ' [cn-w18-w1p2-66-1]', '')],
     ('local_vouchers_more.tsv', 220): [('copy', ' [cn-w18-w1p2-87-2]', ''), ('copy', ' [cn-w18-w1p2-87-1]', ''), ('date', ' [cn-w18-w1p2-87-2]', '')],
+})
+# Round 21 (core batch 19, Nov 28, 2026; helper O3 of session 7c8801b4): the batch's cells point from one row to another by the table's
+# own row names ("row B228"), working words this page does not print (WORKING). Each is shown as plain words; every row named is a line of
+# this page (checked after the build: its document's name stands on the page). For the session: the same words in the table (or a ruling
+# that the table keeps its row names), after which these entries stop the build and come out.
+CELL_FIX.update({
+    ('local_vouchers_more.tsv', 159): [('document', 'the measures themselves are row B228, held in a full copy', 'the measures themselves have their own line on this page, held in a full copy'),
+                                       ('copy', 'are row B228, in a full copy on 中国投资事务网', 'have their own line on this page, in a full copy on 中国投资事务网')],
+    ('local_vouchers_more.tsv', 227): [('document', 'and is counted: row B229)', 'and is counted: its own line on this page)')],
+    ('local_vouchers_more.tsv', 228): [('document', 'the application guide of row B159 cites them as', "the district health bureau's application guide, its own line on this page, cites them as")],
+    ('local_vouchers_more.tsv', 232): [('document', "成高管办发〔2026〕11号 (row B194)", "成高管办发〔2026〕11号 (their own line on this page)")],
 })
 # (table, row) -> [(words of the cell, the words shown)]: a passage cut before its verb is shown to the end of its clause (found by the checker in the copy)
 WORDS_FIX = {}     # round 11: the table's cell now carries the clause to its verb (row B13B-145)
@@ -1071,9 +1082,14 @@ def main():
     VC = voucher_counts()
     # round 13 (ROUND15_LISTS page 28: "Beijing E-Town's tier was repealed on Nov 26, 2024." stood bare): the argument's own sentence on E-Town, with the
     # date of the later rule as the argument's table gives it (the build stops if the argument no longer holds either)
-    _et = "One zone dropped its tier: Beijing's E-Town paid up to 40% and up to 30% under its rule of March 2024, and a later rule repeals that one and pays 30% whatever the chip"
-    if _et not in ARG_TEXT or '| Beijing E-Town, Nov 26, 2024 |' not in ARG_TEXT: stop('the argument no longer words E-Town as the care box does')
-    ETOWN = "One zone dropped its tier: Beijing's E-Town paid up to 40% and up to 30% under its rule of March 2024, and a later rule, of Nov 26, 2024, repeals that one and pays 30% whatever the chip."
+    # round 21 (core batch 19, part two; O3): the argument now says "Two zones that had a tier have later rules of one rate" and adds the Chengdu
+    # High-tech Zone (never "repealed" of it); the care box takes the argument's words for both (each fragment must stand in the argument)
+    _et = ["Two zones that had a tier have later rules of one rate. Beijing's E-Town paid up to 40% and up to 30% under its rule of March 2024, and a later rule repeals that one and pays 30% whatever the chip",
+           "The Chengdu High-tech Zone's policy of Mar 21, 2025 paid 50% of the settled computing fee for home-made AI computing and 30% for other",
+           "its measures of September 2026, the rule counted (at one rate), pay 50% of the settled fee for intelligent computing and say that earlier documents that differ give way to them"]
+    if any(x_ not in ARG_TEXT for x_ in _et) or '| Beijing E-Town, Nov 26, 2024 |' not in ARG_TEXT: stop('the argument no longer words E-Town and the Chengdu High-tech Zone as the care box does')
+    ETOWN = ("Two zones that had a tier have later rules of one rate. Beijing's E-Town paid up to 40% and up to 30% under its rule of March 2024, and a later rule, of Nov 26, 2024, repeals that one and pays 30% whatever the chip. "
+             "The Chengdu High-tech Zone's policy of Mar 21, 2025 paid 50% of the settled computing fee for home-made AI computing and 30% for other; its measures of September 2026, the rule counted (at one rate), pay 50% of the settled fee for intelligent computing and say that earlier documents that differ give way to them.")
     # round 12 (readers' lead C12): the care box says of Xinjiang what the argument says (point 3); the build stops if the argument no longer does
     XJ_REPLY = 'Jul 24, 2026'
     if 'one rule in force for each local government whose text is saved in a form that could be checked by script and which states a share of the bill' not in (PROJ / 'argument' / 'argument_base.txt').read_text(encoding='utf-8'):

@@ -904,6 +904,13 @@ Z 不论你实际上何时开始在中国境外租用或建设算力
 ! cn-ga31-vcitynorthp3-27 | 每年发放总额不超过1000万元的“算力券”，对符合条件的申领主体，经评审，按照不超过算力服务合同金额的20%，给予最高100万元奖励
 ! cn-ga31-vcitynorthp3-27 | 本措施自公布之日起施行，有效期至2027年12月31日
 ! cn-ga31-vcitynorthp3-27 | 2025-06-04T09:51:56
+# Core batch 19 (voucher round 7): the two voucher rules that join the count
+! cn-w18-w1-83-1 | 对上一年度租用智能算力开展大模型训练及推理的主体，按照不超过服务合同金额的20%给予支持，单个主体年度补贴金额最高100万元
+! cn-w18-w1-83-1 | 本措施自2025年5月18日起执行，有效期3年
+! cn-w18-w1-83-1 | 区政府办公室 2025年5月4日
+! cn-w18-w1-187-1 | 对采购自主智能算力服务的企业、科研机构等主体，一般按照不高于合同实际执行金额的30%给予补贴；采购非自主智能算力服务的，一般按照不高于合同实际执行金额的10%给予补贴
+! cn-w18-w1-187-1 | 本政策自公布之日起施行，有效期至2027年12月31日
+! cn-w18-w1-187-1 | 发布：2026-09-24 | 生效：2026-09-24
 
 # Added for the Chinese version: exact words the Chinese page puts between quote marks (from zh_lines.txt)
 ! cn-us-lutnick-0422-rev-transcript-b | So that's my understanding of what's happening

@@ -10,7 +10,7 @@ choose UTF-8, or the Chinese will not show correctly.
 FILES
   records.csv      62 dated records, 18 columns, comma-separated
   records.tsv      the same 62 records, tab-separated (no field holds a tab or a line break)
-  references.csv   the 639 sources of the argument (ARGUMENT_referenced.md), 8 columns
+  references.csv   the 643 sources of the argument (ARGUMENT_referenced.md), 8 columns
   quotes.tsv       saved id and the source's own words for each record: the input of the quotation check
   tables/          44 plain tables copied from the project's tables folder (listed at the end)
   build.py         the script
@@ -43,7 +43,7 @@ COLUMNS OF records.csv AND records.tsv
   also_address   the address of that second source
 
 COLUMNS OF references.csv
-  number         the reference number in ARGUMENT_referenced.md, 1 to 639
+  number         the reference number in ARGUMENT_referenced.md, 1 to 643
   kind           one of: DOC, OFF, FIL, REC, PRESS, COUNT, CLIP, PUB, NAMED, ACCT, NOTICE
   kind_meaning   what each kind means, in the words that begin each reference of the argument's reference list:
                  DOC: Chinese state document
@@ -68,8 +68,8 @@ COUNTS (taken from the files by build.py, not typed)
   Records: 62. About Beijing, away from Nvidia: 25. About Beijing, toward Nvidia: 13.
   About the companies, toward Nvidia: 14. About the companies, away from Nvidia: 10.
   By kind: doc 22, rec 14, press 26. So 36 records are on the record and 26 are press reports citing unnamed people.
-  References: 639. DOC 176, OFF 80, FIL 108, REC 68, PRESS 81, COUNT 8, CLIP 9, PUB 44, NAMED 2, ACCT 14, NOTICE 49.
-  On the record: 541. Press reports citing unnamed people, counts, captions or machine transcripts: 98.
+  References: 643. DOC 180, OFF 80, FIL 108, REC 68, PRESS 81, COUNT 8, CLIP 9, PUB 44, NAMED 2, ACCT 14, NOTICE 49.
+  On the record: 545. Press reports citing unnamed people, counts, captions or machine transcripts: 98.
 
 CHECKS THE SCRIPT MADE BEFORE WRITING
   The two figure files hold the same 62 records, one to one, with the same line of ours.
@@ -88,7 +88,7 @@ READ WITH CARE
   September 2025 to halt purchases of certain chips; it does not name Nvidia (the argument, point 11).
   A record in a Beijing row can be the words of someone else about Beijing (a company's filing, a US official).
   23 records quote Chinese texts (all of them documents or people on the record); the English beside them is ours.
-  Not in these files: the 470 further checked lines of the figure's data file, most of them the quotations
+  Not in these files: the 476 further checked lines of the figure's data file, most of them the quotations
   behind the numbers in the figure's panels (they are in
   figure/figure_data.txt, on the lines that begin with "!"), and the reference lists of the two tier files,
   OFFICIAL_RECORD.md and TIER2_REPORTING.md.
@@ -147,18 +147,18 @@ PLAIN TABLES (tables/)
       What it is: Local rules that pay part of the bill for computing: who issued each, when, and the rate for home-made and for other computing.
       Columns: body, level, date, document, rate_home, rate_other, kind, words, saved_id, copy, cuts
       Copy: byte for byte the project's table (sha256 b2cd654cfd0083fc551e8ee5905687aed092eb7606f4b8221813f16e3f121750).
-  tables/local_vouchers_classes.tsv   247 rows, 6 columns
-      What it is: The class of every local voucher rule of the two voucher tables by the published counting rule: 93 counted, of the rules found by searches that went province by province and city by city, saved and read (not a census of every local government): 8 pay more for home-made computing and still pay for other computing, 4 pay for home-made computing only, 80 pay one rate whatever the chip and 1 pays two rates by a type of computing facility that the rule does not name; 154 read and not counted, each with its reason. The class looks at the counted payment only: other provisions of a counted rule that give home-made computing something more are in local_vouchers_other_provisions.tsv.
+  tables/local_vouchers_classes.tsv   252 rows, 6 columns
+      What it is: The class of every local voucher rule of the two voucher tables by the published counting rule: 95 counted, of the rules found by searches that went province by province and city by city, saved and read (not a census of every local government): 9 pay more for home-made computing and still pay for other computing, 4 pay for home-made computing only, 81 pay one rate whatever the chip and 1 pays two rates by a type of computing facility that the rule does not name; 157 read and not counted, each with its reason. The class looks at the counted payment only: other provisions of a counted rule that give home-made computing something more are in local_vouchers_other_provisions.tsv.
       Columns: row_id, government, class, reason, deciding_words, saved_id
-      Copy: byte for byte the project's table (sha256 62d5d7aeaf78230eed03ece96381f6ee6f3cad232437a108b9babfe7e16a745f).
-  tables/local_vouchers_more.tsv   227 rows, 11 columns
+      Copy: byte for byte the project's table (sha256 f4f07171fb465daeb28a1ba9ca9f8380a14297d26738662dc42dc127761055a7).
+  tables/local_vouchers_more.tsv   232 rows, 11 columns
       What it is: More such local rules, and other documents read about them (drafts, application notices and accounts of a rule among them), found in later searches.
       Columns: body, level, date, document, rate_home, rate_other, kind, words, saved_id, copy, cuts
-      Copy: byte for byte the project's table (sha256 3fbf8f2de49494ccee99b961bbf185e75d75d5c0fa160f370487204d02019508).
+      Copy: byte for byte the project's table (sha256 97ed6dd9fd1e5d789a383954461c0cb8e9030a54bcb13551fe8c9c118955767a).
   tables/local_vouchers_other_provisions.tsv   10 rows, 8 columns
       What it is: Provisions of the counted local voucher rules, other than the counted payment, that give home-made computing something other computing does not get: money to build, buy or run home-made computing facilities or equipment, an award or subsidy for adapting models or software to home-made chips or computing or for research built on them, a higher rate, cap or quota for using home-made computing in another provision, or a priority, purchasing preference, required share or condition in words that bind; one row per provision, each read and ruled on the rule's saved copy. A rule's class does not change by these rows: it is decided by the counted payment alone (local_vouchers_classes.tsv).
       Columns: row_id, government, class, kind, article, words, what_it_gives, saved_id
-      Copy: byte for byte the project's table (sha256 3c4c4ae0612b42a5df4451d85f961a56bdb6b49641a420bb781aa124ad905fb4).
+      Copy: byte for byte the project's table (sha256 95fd04f796b0912995ded7094f297b5e79d0dabcc630eaa5a3b073434ec52475).
   tables/market_numbers.tsv   136 rows, 16 columns
       What it is: Published market numbers (shares, shipments, market sizes), one row per number. The column family names the measure; rows of different families are different measures.
       Columns: row_id, family, measure, geography, period, supplier_or_group, value, unit, counted_by, route, page_date, saved_id, words, tier, cuts, note
@@ -192,8 +192,8 @@ PLAIN TABLES (tables/)
   tables/press_originals.tsv   54 rows, 10 columns
       What it is: For each press report that an earlier version of the argument cited: whether the copy held is the publisher's own page or another outlet's.
       Columns: ref, saved_id_cited, report, date_of_report, through_a_relay, copy_held, original_held, other_copies_held, best_copy_held, best_copy_available_and_note
-      Copy: byte for byte the project's table (sha256 97be6919c69f58663393be8343df210265e61c885b842aca03f4fc4125963e85).
-      Read with care: 1 row(s) cite ms-bj-20260114-customs-h200-standard, a source the figure no longer cites; the figure cites cn-acts-reuters-customs-20260114 in its place; the argument itself still cites ms-bj-20260114-customs-h200-standard as reference 394.
+      Copy: byte for byte the project's table (sha256 7abc23df5d736cb6660d89101304cbe0d2f18f63ed857fb0f2fb8a45f711c678).
+      Read with care: 1 row(s) cite ms-bj-20260114-customs-h200-standard, a source the figure no longer cites; the figure cites cn-acts-reuters-customs-20260114 in its place; the argument itself still cites ms-bj-20260114-customs-h200-standard as reference 398.
       Read with care: its column "ref" gives the present reference numbers of the argument; 2 of the 54 rows keep a report the argument no longer cites (marked "not cited now"); press references added to the argument later are named in the table's own comment line.
   tables/procurement_notices_oct_nov_2026.tsv   27 rows, 11 columns
       What it is: Twenty-seven purchase notices for AI computing of Oct 13 to Nov 24, 2026, a reading sample: the chip words each prints, whether it names Nvidia, what it says on home-made products and imports, and whether it attaches a declaration on the home-made product standard.
@@ -236,7 +236,7 @@ PLAIN TABLES (tables/)
         - not saved (leads only: pages a search named that could not be saved)
         - note
       Copy: byte for byte the project's table (sha256 16d3c98274716ef27285796503a1e83499ab4ecdce2cf21e27d56cecb5ad0240).
-      Read with care: 1 row(s) cite ms-bj-20260114-customs-h200-standard, a source the figure no longer cites; the figure cites cn-acts-reuters-customs-20260114 in its place; the argument itself still cites ms-bj-20260114-customs-h200-standard as reference 394.
+      Read with care: 1 row(s) cite ms-bj-20260114-customs-h200-standard, a source the figure no longer cites; the figure cites cn-acts-reuters-customs-20260114 in its place; the argument itself still cites ms-bj-20260114-customs-h200-standard as reference 398.
   tables/results_calls_authority_counts.tsv   48 rows, 7 columns
       What it is: Counts from a search of 118 company texts (76 results-call transcripts and 42 records of four smaller companies) for the names of Chinese authorities beside a chip word: by group and word, the hits and the hits beside a chip word, with what each of those is.
       Columns: check, group, word, hits, hits_beside_a_chip_word, saved_ids_of_those, what_those_are
@@ -278,7 +278,7 @@ PLAIN TABLES (tables/)
       What it is: US-China trade meetings, May 2025 to November 2026, with what each side's readout says on chips, or that no written readout of that side was found, beside Beijing's dated acts and words on Nvidia chips.
       Columns: date_start, date_end, kind, event, cn_readout_on_chips, us_readout_on_chips, tier, saved_ids, checked_words, counted, note
       Copy: byte for byte the project's table (sha256 b8af63bdf8d6c1330d6e3f71425eaaad3c2f1c7b9fe661495d5eaa0cf8b90515).
-      Read with care: 1 row(s) cite ms-bj-20260114-customs-h200-standard, a source the figure no longer cites; the figure cites cn-acts-reuters-customs-20260114 in its place; the argument itself still cites ms-bj-20260114-customs-h200-standard as reference 394.
+      Read with care: 1 row(s) cite ms-bj-20260114-customs-h200-standard, a source the figure no longer cites; the figure cites cn-acts-reuters-customs-20260114 in its place; the argument itself still cites ms-bj-20260114-customs-h200-standard as reference 398.
   tables/trade_annual_summary.tsv   528 rows, 7 columns
       What it is: Yearly sums of monthly customs figures, series by series; column months_held gives how many months of the year each sum covers (127 of its 528 rows cover fewer than 12 months, every row of 2026 among them). No customs line counts Nvidia chips.
       Columns: series, measure, unit, year, months_held, sum, table
@@ -290,7 +290,7 @@ PLAIN TABLES (tables/)
   tables/us_officials_statements.tsv   35 rows, 11 columns
       What it is: Named American officials' words on China buying, blocking or bargaining over Nvidia chips. Words from caption tracks are machine-made and not checked by ear.
       Columns: date, official, role, venue, saved_ids, where, words, cuts, tier, argument_cites, note
-      Copy: byte for byte the project's table (sha256 6f0828c6d97d3b789b605655d9178c7d8799907381a0f35b9ba2470fa4d191fb).
+      Copy: byte for byte the project's table (sha256 462c3252e97e28ffb9b0fc0b8ece05adbca2dd1fe26cf197c0f3fea58778e8bf).
       Read with care: its column "argument_cites" was recomputed against the present argument (the table's own comment line says how): 26 of the 35 rows name a source it cites, with the reference number.
   tables/wuhan_university_result_notices.tsv   81 rows, 7 columns
       What it is: Result notices (成交结果公告) of purchases by filed bidding (备案竞价) that Wuhan University's procurement centre published on its own site, June 2025 to November 2026, picked by titles on graphics cards, GPUs, servers and AI computing: 81 notices, each with its date, the price of the award, and the Nvidia words and home-made words found on the page.

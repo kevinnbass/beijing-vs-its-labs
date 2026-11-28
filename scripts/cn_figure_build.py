@@ -406,7 +406,9 @@ def vouchers():
     Airport Zone in a capture of the zone's own page, whose signature is of Aug 2025 (the month shown until then was a
     commercial copy's).
     Voucher round 16 (Nov 26, 2026): 93 rules. Binhai New Area pays 25% for independent Xinchuang computing and 20%
-    for other computing. The Shanxi Transformation and Comprehensive Reform Demonstration Zone pays one rate, up to 20%."""
+    for other computing. The Shanxi Transformation and Comprehensive Reform Demonstration Zone pays one rate, up to 20%.
+    Core batch 19 (Nov 2026): 95 rules. 龙港市, a county-level city of Wenzhou, pays up to 30% for 自主 and up to 10% for other
+    intelligent computing; Bao'an district of Shenzhen pays one rate, up to 20%, for health-industry models."""
     import cn_voucher_classes as VC
     R = VC.compute(); C = R['counted']
     SHOWN = {  # row of the voucher tables: place, rule (month on its page), the saved copy the row links (a saved id of the row), note
@@ -503,6 +505,9 @@ def vouchers():
         'B216': ('Futian district, Shenzhen', 'Nov 2024', 'cn-ga31-voucher5-futian-2024-wayback', ''),
         'B218': ('Binhai New Area, Tianjin', 'Mar 2024', 'cn-ga31-voucherrulesmissingp3-7', 'for 自主信创 (independent Xinchuang) computing; in force through Dec 31, 2027; the month comes from the reprint’s address'),
         'B219': ('Shanxi Transformation and Comprehensive Reform Demonstration Zone', 'Jun 2025', 'cn-ga31-vcitynorthp3-27', 'up to 20% of the computing service contract and up to 1 million yuan per applicant after review; up to 10 million yuan in vouchers a year; the zone’s measures as Yellow River News carries them, in force through Dec 31, 2027'),
+        # core batch 19
+        'B228': ('Bao’an district, Shenzhen', 'May 2025', 'cn-w18-w1-83-1', ''),
+        'B229': ('Longgang city (龙港市), Wenzhou', 'Sept 2026', 'cn-w18-w1-187-1', 'both rates as a general rule (一般); published and in force from Sept 24, 2026 to Dec 31, 2027; the policy as a legal-compliance site carries it'),
     }
     assert set(SHOWN) == set(C), ('the panel’s rows are not the counted rules', sorted(set(SHOWN) ^ set(C)))
     rows = {}
@@ -518,7 +523,7 @@ def vouchers():
     third = two + one
     # the panel's counts are the classifier's, and the table it writes says the same
     assert f'{len(rows)} / {len(ti)} / {len(only)} / {len(third)}' == R['line']
-    assert (len(rows), len(ti), len(only), len(one), len(two)) == (93, 8, 4, 80, 1)
+    assert (len(rows), len(ti), len(only), len(one), len(two)) == (95, 9, 4, 81, 1)
     cls = [l.split('\t') for l in (TB / 'local_vouchers_classes.tsv').read_text(encoding='utf-8').split('\n') if l and not l.startswith('#')][1:]
     assert {c[0]: c[2] for c in cls if c[2] != VC.NOT} == {k: C[k]['cls'] for k in C}, 'tables/local_vouchers_classes.tsv is not the classifier’s result: run scripts/cn_voucher_classes.py --write'
     assert all(rows[k][2] > rows[k][3] > 0 for k in ti) and all(rows[k][3] == 0 for k in only) and all(rows[k][2] == rows[k][3] for k in third)
@@ -587,12 +592,12 @@ def vouchers():
     favoured_kind = re.compile(r'(?<!非)(自主信创|自主可控|自主|国产)(?:人工智能算力|智能算力|算力服务|智算)')
     tier_words = {k: favoured_kind.findall(L.squash(C[k]['words'].split(' / ', 1)[0])) for k in ti}
     independent = sum(words in (['自主'], ['自主可控']) for words in tier_words.values())
-    assert (len(ti), independent) == (8, 7) and tier_words['B218'] == ['自主信创'], tier_words
+    assert (len(ti), independent) == (9, 8) and tier_words['B218'] == ['自主信创'], tier_words
 
     # One row per provision. Count each rule once, as in argument point 3.
     other_support = {r['row_id'] for r in table('local_vouchers_other_provisions.tsv')}
     assert other_support <= set(third), other_support - set(third)
-    assert (len(other_support), len(third)) == (9, 81), 'argument point 3 counts 9 of the 81 rules'
+    assert (len(other_support), len(third)) == (9, 82), 'argument point 3 counts 9 of the 82 rules'
     out = ['<div class="vkey"><span><i class="sw away"></i>home-made computing</span><span><i class="sw toward"></i>other computing</span><span><i class="sw both"></i>one rate for all</span>'
            '<span><i class="sw unk"></i>a rate by a type of facility the rule does not name</span></div>',
            '<div class="vgrid">',

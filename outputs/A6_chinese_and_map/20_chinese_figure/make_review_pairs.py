@@ -178,8 +178,23 @@ for u, v in (('On the record', '有公开记录'), ('Press report, unnamed sourc
     assert u in eb and v in zb, (u, v)
     rows.append(('pop-up and marks: fixed words', u, v))
 
+# Round 21 (core batch 19, helper O3 of session 7c8801b4): the voucher panel's new Chinese, flagged by its words (the panel's rows are
+# numbered by place, so a row number would not stay with its row). Each key must flag at least one pair, or the sheet is not written.
+WORDS_REVIEW = {
+    '龙港市（温州）': 'Core batch 19: new row. Place as the saved page prints it (龙港市; the page names 温州市 as the city whose policy it carries out); the English row says Longgang city (龙港市), Wenzhou.',
+    '两档比例均为一般情况下的比例': 'Core batch 19: new note, reworded after the core\'s English became "both rates as a general rule": the saved policy gives both the 30% and the 10% with 一般.',
+    '深圳市宝安区 2025年5月': 'Core batch 19: new one-rate row (Bao\'an district, Shenzhen, May 2025), place as the saved page prints it.',
+    '深圳市宝安区：': 'Core batch 19: new one-rate row, its words read aloud.',
+}
+met = set()
+for where, english, chinese in rows:
+    for k, v in WORDS_REVIEW.items():
+        if k in chinese and where not in review:
+            review[where] = v; met.add(k)
+assert met == set(WORDS_REVIEW), f'WORDS_REVIEW: words that flag no pair: {sorted(set(WORDS_REVIEW) - met)}'
+
 with open(F / 'pairs_for_review.tsv', 'w', encoding='utf-8') as fh:
-    fh.write('where\tEnglish (the core figure)\tChinese\tnative review (core batch 17)\n')
+    fh.write('where\tEnglish (the core figure)\tChinese\tnative review (core batches 17 and 19)\n')
     for where, english, chinese in rows:
         fields = where, english, chinese, review.get(where, '')
         fh.write('\t'.join(field.replace('\t', ' ').replace('\n', ' ') for field in fields) + '\n')

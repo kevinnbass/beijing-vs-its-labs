@@ -159,3 +159,5 @@ D PUBLISHED: 2026-04-01
 ! cn-ga10-reuters-idc-20260401-yahoo1 | Corrects to clarify attribution
 ! cn-ga31-importcat-43 | 外其他国家和地区（以下简称境外）之间（即“一线”）执行的现行
 ! cn-tolerate-ifp | Chinese regulators are reportedly reviewing whether this demand is necessary
+# round 21 (core batch 19, O3): the name of the Chengdu High-tech Zone's measures in a new reference label holds “人工智能+” (the document's own marks); the whole name is found in the saved copy
+! cn-ga31-vcitywest-12 | 成都高新技术产业开发区深入实施“人工智能+”行动 加快算力基础设施高质量发展若干措施
