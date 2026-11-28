@@ -1,17 +1,17 @@
 {
- "made_utc": "2026-11-28T19:26:35Z",
+ "made_utc": "2026-11-28T21:26:17Z",
  "inputs": {
   "bvl-s0-start-here": {
-   "html": "aebad68bce4f99f2ad7877f8be0984c9bf73db86abc7785dd847efff1800a2fd",
-   "nav": "fca8df1010d6ae0a86415f2a6adbce69844f8a9e79eb48d533b4ae2e9f10d9bc",
-   "png": "67c8497ba09d2e11b43d582a47410138ac69953e9a729e12eac8afa9beac9b5d",
-   "jpg": "1a4a128a8e47c71a3c2b33707fe1ac4a02c003f7f181e12a199c0fce7c7c4c9e"
+   "html": "a97b6a90b90bf75bf5799b71fa26823df35d8537f3e93aaaa526d41ec4f68f2c",
+   "nav": "a0244171bdd0aec284178f16e49c26caca4dc1093601ab15d735970f617889fd",
+   "png": "e0f9c6c00c7829bf9f88210b7631755498ff825ef823ae659b66aba0973e9ecd",
+   "jpg": "605af7768624c5d83650523d9f9c2b788a90d7de7c1eec22c1c4539f9162c77a"
   },
   "bvl-s1-the-whole-story": {
-   "html": "9bd1a9f1d387433905935031d27448aed8efdc0c775fb9c55ce94acdda3c6668",
-   "nav": "49c4ca8b83a27e11603b4e05460e87945fb3ead5dbca39d4e4091e6c0bd09f8e",
-   "png": "f58c8263c5069e8b63575bd87db094867bda6297b8f20555635ce1c90bcd5403",
-   "jpg": "fdd0adcd29905fdf14506e6b682b91bbf9929556417f28dc3fe582502703eaa2"
+   "html": "661373ae2e5803f86293131d152371d38a7db00c8d44031bcc618a842422bf09",
+   "nav": "ee0674ee6d3b22077b9be7cc233f61fdfc0bfd3e93f215f5e45b7ec206599dd9",
+   "png": "ddf9c4a1805cdeadce5e1f9c702b7cef7893698cfc29298ba349dce9407f6abd",
+   "jpg": "21183b07c6b041ad9f4d1df8603b01792e28565ef61df2d684dc7d9d5e690e79"
   },
   "bvl-00-the-board": {
    "html": "46d9c7d4676a457be0ddc789d0eb37e1a779130b297b7c1be23b3703a8a51ebb",
@@ -20,28 +20,28 @@
    "jpg": "67a64623c3569967922bd5ebb0a12751745535c32d764bd0b88c5e7455ccf9b9"
   },
   "bvl-01-the-pull": {
-   "html": "ece198f4d24d1cbab296de30f0ff3b657b97259fd5957228da3c4c2d877c0c0b",
-   "nav": "082f12dbcf2672d821e260e8d1662fba42df8c67ac39235ef4f3d7fb0c92ae70",
-   "png": "ec6858f567f8482cff7aa56c6610ec0b7fbe7ed4f3606cadcf07fbb1bf87d0bd",
-   "jpg": "4eb45814e64a43a3395fdcde89f097161df454c0810176b9542e5a007c41ed46"
+   "html": "93b6fa15d235a31a0e498f6828428e455cce64807614e10520103c23cf47719b",
+   "nav": "1408d3b0cf294dc461d2af05d9873ee6a6a1958dc8f76d26449510f8205ecc11",
+   "png": "0ad0e17c1c93fe936b828bec4c6fe8b4d41364a294b968413f36934a4e3077c9",
+   "jpg": "a7be647015faab007e6b6c922139008e0798d0c5a026b7d0772b8e67f8eabf5b"
   },
   "bvl-02-four-chips": {
-   "html": "5e507a935075c7fb4db3f01d9e49632955e56d9d898a1754cddb577ba72a7f40",
-   "nav": "23179184457fdf05f7d033f45a600829ef7e47f4229e614a23ea1cadf0807aaf",
-   "png": "f47d24641340b6d79f5e1778be82c66e6cb3f0b84f41c74ceafbdd31524d5bdb",
-   "jpg": "8589d5ee19300fc7c1918f18b83cc1373f976b92e184a5e0fd62d19f55394fac"
+   "html": "9d139c15d99bef345948e80645f6adcebf55dfba8086a4399f5bc916a7f2dca0",
+   "nav": "5ac0a64a843a91f5be19dee6b6e3f9e5f4ce030d76b3e68291413cfb19e27b3d",
+   "png": "20b7be9d13197ef1eb8620593b40088aa4b03d740dcaf4ad26cec95dcc743e7a",
+   "jpg": "aca90e934006d0b95a459b91222efd1fbee1dc61dc28c9288f05e2aab51ed603"
   },
   "bvl-17-two-gates": {
-   "html": "15b530f0e33dd0ac58294c7c6ad43a20a22c0eaf2b4a504af918a9037f23f187",
-   "nav": "625736ca57bc502a765d1a16d6954ce62bb2a77e90a0ba3cfe5d4b1be097544e",
-   "png": "db542278bb34cfb7d3d58faf0a41c2870e1912f399da7d83d749e5e68a7561c7",
-   "jpg": "07417abc0d237718fd0566151415664c9c0486de6f2d5e58e3b627cad8e5dfe8"
+   "html": "cbe6c7dac574aefba2cf06a0afa17c6764f6e647d05c2bbe89500f5f73263fd2",
+   "nav": "671fd541b81814a106e9582ed972272aa47cc51d0b351aa8bbc7724c390328b8",
+   "png": "2e3f095536135a43d0071a051abae4f0d887e92e9d5e78d854552b37c3c9b1f5",
+   "jpg": "3253db043724acfc946900c699d6df347ee16a7d85d0ae143d132a7e4b1f191f"
   },
   "bvl-s2-the-declared-line": {
-   "html": "5e0909887ba25e1988dd0f629c5c4033999209d17c20451dca6dcb7ac9bc1344",
-   "nav": "03e856a103e678d7760134c8879c46690750e05083a0523c2ae8752ddf4c31d6",
-   "png": "5bbef3de10c72e95085ab3f44fae582a64a18c65a919c3473b2edcd33fe61083",
-   "jpg": "461fb5bc03d5195e096eca21b9e397d3297cff3f36dcbb0a5a01964f9a8a47cd"
+   "html": "42d9d7620821920d454e00c59973ed018ba5b1053f46b3456ed58ce1a4401b6a",
+   "nav": "dacc6f202562e88047fa4070ff69eec9f0f7c19b57964856219b320ec0a20781",
+   "png": "b47993306dc2d56740e16dcff7ee1c52f3fa7e874b31305fd0ae35c51926d93b",
+   "jpg": "db1ef52f03e76a8098f11cbb99cf07e3b86cc4e2461f8c116002d76979e8632c"
   },
   "bvl-03-xi-line": {
    "html": "26c0bc0892bb8eb954fda4b34ff9e050c02cae2a4c5d1b85c3cefe4c74b197bd",
@@ -62,10 +62,10 @@
    "jpg": "371ea3119c6b696c042a42efb0417bb99e40cd8e100b3bd0714b3ab03071b38c"
   },
   "bvl-05-thirty-one-provinces": {
-   "html": "ef9ce52b78854b16a630e2987ccbb1531108a42472bb39d8e5156d1017f68a0c",
-   "nav": "f2857c9a556c2ae8559e9806328bf8b153e1c7745fa9d1f32a455eaaeb294b92",
-   "png": "f63b076a5d2e320400d18b4f1d03543be36971c6aa7ea9886d4b301327e140ad",
-   "jpg": "ba0b34b7561c5c678db65c5ff6d318348b1dfac119b6cdfefb62fcc7aa8e8e3e"
+   "html": "44a3346b245ca8664dffd1c109e0623b4574b92911ad4c2b2225a12be823bfa6",
+   "nav": "37fb3786032d94f68e49a083f0dcc990f82110ff83434ebbf2d25d94a4918fdc",
+   "png": "7a679435cd14a7d20fa69a4cd95c4075efd7777dee205446f3ec567917a702ec",
+   "jpg": "79a84715c58147a645f46772572dcab754a8ebfd25388b70ea35eedc456fde1b"
   },
   "bvl-06-vouchers": {
    "html": "541e7483e3829365cdde5fae4b95b859672deb8b591462e0bab2e418849a71fb",
@@ -80,10 +80,10 @@
    "jpg": "00e80c832029f69f6c74df3a47f7de85f77dfcfe2d0ff62f7fae0e591ddf7050"
   },
   "bvl-s3-the-companies": {
-   "html": "6c598c7b16697e9c0ba113064d4ff451ee01c92efcb995248b5b91489cb3cafe",
-   "nav": "4b61dbb41d1b5c0746097f7291885a18014ab44ada19f347a004ac8f65079cdd",
-   "png": "d721618d99ab5746e21a9d3311095ff0abe48c15ac7dc0703e1b5993fa2b6dd7",
-   "jpg": "8cd9685b72c7b41d4bd30ccbc594a53b755f1153436dc9a1948192be355d6e97"
+   "html": "094132341ac880f5478495569da274abe75a40a53cbb4995369cfe35a94924e8",
+   "nav": "acbe34ca5344acb4d7d63dd2951fcf5b55dbf5dfda86534eb50bf46c87708e56",
+   "png": "358dadd1d8adb3df22a8edee8d8f0da4da69cca852c34aa5bcd330b2364d8dd6",
+   "jpg": "8c98667450c4986ce87325bc2e8bc476c5c173c1fbb9eacf6c822f585a3de4b3"
   },
   "bvl-08-in-their-own-words": {
    "html": "5d9d3081a8c41454c4acc7ceada4c1587e8dd5af849ba138efc457cec4e5bfce",
@@ -104,10 +104,10 @@
    "jpg": "1b7550ddb366452bb112821caf8f9e1d89daf3dd0c8dfbadecae9c73b7b54738"
   },
   "bvl-s4-what-beijing-did": {
-   "html": "3c301135180b54b306031645a9daa692f1fe48d5c15fc37be425210d156bb748",
-   "nav": "be2798e8a7d9d5447e0bda7ad99ac1289d8440f92e580933acabe4c716c9df01",
-   "png": "ec26296a8c5d1a52ea28d4b6b5cd6fe2340347dbee0c6c7ce3bd15ec63b62424",
-   "jpg": "a3b212a4037b65e3be470eacc3ffc7154bc3a4b276fd91769921ff52006d6c9c"
+   "html": "c0eae5fddf0368cc6201941ce833bae3395f9243fda922170973aff10f659d2f",
+   "nav": "15308e9069d253f900b2d63bb408be7bfec0b7b78a30d0723b2df80f18f61cf7",
+   "png": "3b75c5a28ae3052c2ae9e2a6e9298faa7dab6695d8fd79624b42fd9179ced8b3",
+   "jpg": "4207eca20df19c5e0cd7c6820385de1f9abdf6f3d3c93add791756950cc5cef5"
   },
   "bvl-11-who-inside-beijing": {
    "html": "48fd778b842e86fc1d15b9723770d18e557e02a599f15edb1130530dfc846df9",
@@ -128,10 +128,10 @@
    "jpg": "71a4ba3ed14c6edb17c7e369500d56dadc9d54e2de31c42eae2c91735d6637ad"
   },
   "bvl-s5-the-numbers": {
-   "html": "29da2cdf7381db637caa7fb6adf26cbbf0b5ad595ced0d0bfe5a0f896550d045",
-   "nav": "bf0cad0e235d7d51b41e8c720e8a4ef85de8c39c25eb56721f96c8c32a53b1bd",
-   "png": "713883f939e28d12ecabc9fe6c80538306f3f78c7821143b62e945fc4a06d131",
-   "jpg": "0bc36539265a5603a90c8188ca17d80fd9c874fc3f5531b06737181d8799a6ec"
+   "html": "55177b1fcc3fd3fde156aa74982d92548eba0ee15f3c8943c7995a4daf9debd6",
+   "nav": "e85b257a5796c42caeda554f9d9350eaf139d5859b1e4f39a1a96e9b68fb96f1",
+   "png": "99c688face2ebd59247639a41631ea851d0acd0626970fee90c27aaf319f1be3",
+   "jpg": "e30293ebdf24b2c0271a396d016737cb65de317948ef25e05ed69f5bc246a93e"
   },
   "bvl-14-china-revenue": {
    "html": "64b8f0c0c1b1c8b06823f6cd731ea06df610ce6b1ba88cabda43d26adabe0643",
@@ -147,7 +147,7 @@
   },
   "bvl-18-share-and-rise": {
    "html": "0d1f212318ff4edfcd766fead8c90b25f0476e34123e748fa866beda2792350a",
-   "nav": "18ca8a23d77be528650289aaec5fd66f9b3b44081b2d39aad54ff4d7ba4f4770",
+   "nav": "96b9f1068b72ea0c13a32c74374f29d583a3ce8de19ec46645426485fc0997b6",
    "png": "d62361272f109cfe7e61b6aceddfa18e9e1bd6623cd624c3b5a4a3b6964aa309",
    "jpg": "d1dc6e77cd751aac75e1430da3bffe14dde3694a1c88ee9d46f19c79f9cb037b"
   },
@@ -158,10 +158,10 @@
    "jpg": "e38edf5a9dfd9c05f9eb8c1ab731b19e3a58cd81f514fc0e06825b83d42a6a38"
   },
   "bvl-s6-how-it-is-read": {
-   "html": "44589de3ddaca889707db95341f5dd1c11109ca1a786ba35314a6c0af87fa94b",
-   "nav": "90dd3f0f0bbb0ed5e671c5c26a0d8fc26c30b0c53ddd7bc2bf3d393c59cf7550",
-   "png": "d127d80f98f6af1d9a98f3608e8762a00ce5b440654478c9f27ee03e93f51413",
-   "jpg": "a97a248abecb78d2434fcf1643d68094b3a12b6a7f9633fe327244470e93bda1"
+   "html": "2ffb33a927c7dc8956e5c2a528d5808588088adc32ed5b043e640d56785bee1d",
+   "nav": "65fba635f788b41e3f810af77e8824878ce9ce179a71574d4894bd751b415117",
+   "png": "722e8e70ba516919487abd506c48a403d126b94b68eb0c77370932f0a3a9d394",
+   "jpg": "30e59c6d8870f12935127eead2ea5bd83f01980f1e23ccd4ecf6789ab8d12596"
   },
   "bvl-15-talks-and-acts": {
    "html": "da699355fd6c4a078086726d0612d6d4a0b7fa65890873ab174d0471cff81bb5",
@@ -176,10 +176,10 @@
    "jpg": "8f863e7b9be2b52a070bb456a67a6436d8c52b9db3082305694e70a6f9fa496a"
   },
   "bvl-22-two-pushes": {
-   "html": "b2e9b8540436171c7cecca26f9500a122ebcb597a1eb9a93814cae22125aaca0",
-   "nav": "ce293339809cca64aea8c1b2ec8534513cf2b7ccdc3c562b8722646f723084b1",
-   "png": "4ce0f32d997c20bf9d2fe44ed3583b83bc23b07f97d02505fef3a622735f5c57",
-   "jpg": "2629d15cd9411b52bf20aa03dab1763bc9843d8d17e55edf3bb82340ac9a134b"
+   "html": "bdf4b8606187f9a487d90974591b4b7fabd02730061bc9c80ffc8ae0f48b66f3",
+   "nav": "f44bf9a599b781c5bc2ba8b0566ec339b0b5d827643b5d3abf9fd24b97367ad4",
+   "png": "1642a8e6a7d274b27f67d93297191f3d4a1f19ca97f9d36a0af51e61d8fea957",
+   "jpg": "a5aa3910761144397a6b171a6e345b21efa4d9eaed771b0be8d99f5c71457f46"
   },
   "bvl-23-evidence-map": {
    "html": "6c6d927d61d23056675263593db3aac58e4b990b660b8487ce8a510c09f76e23",
@@ -3066,7 +3066,7 @@
    [
     "01_start_start-here-d1-s06.jpg",
     82,
-    183781,
+    183733,
     2061,
     194,
     1.0
@@ -3074,7 +3074,7 @@
    [
     "01_start_start-here-d2-s07.jpg",
     50,
-    290878,
+    290815,
     1825,
     699,
     0.893
@@ -3114,7 +3114,7 @@
    [
     "01_start_start-here-d2-s12.jpg",
     82,
-    94310,
+    94328,
     289,
     785,
     0.806
@@ -3132,7 +3132,7 @@
    [
     "02_chapter-I_the-whole-story-d0-s01.jpg",
     82,
-    183781,
+    183726,
     2061,
     194,
     1.0
@@ -3140,7 +3140,7 @@
    [
     "02_chapter-I_the-whole-story-d1-s02-1.jpg",
     66,
-    282781,
+    282751,
     1786,
     463,
     0.862
@@ -3148,7 +3148,7 @@
    [
     "02_chapter-I_the-whole-story-d1-s02-2.jpg",
     82,
-    137573,
+    137365,
     1786,
     236,
     0.862
@@ -3516,7 +3516,7 @@
    [
     "06_figure-17_two-gates-d0-s02.jpg",
     82,
-    74181,
+    74173,
     193,
     483,
     0.833
@@ -3524,7 +3524,7 @@
    [
     "06_figure-17_two-gates-d0-s03.jpg",
     82,
-    98113,
+    98127,
     478,
     483,
     0.833
@@ -3532,7 +3532,7 @@
    [
     "06_figure-17_two-gates-d0-s04.jpg",
     82,
-    109919,
+    109908,
     633,
     483,
     0.833
@@ -3540,7 +3540,7 @@
    [
     "06_figure-17_two-gates-d0-s05.jpg",
     82,
-    69007,
+    69014,
     402,
     483,
     0.833
@@ -3556,7 +3556,7 @@
    [
     "06_figure-17_two-gates-d0-s07.jpg",
     82,
-    176495,
+    176498,
     1992,
     319,
     0.962
@@ -3566,7 +3566,7 @@
    [
     "07_chapter-II_the-declared-line-d0-s01.jpg",
     82,
-    185587,
+    185582,
     2061,
     194,
     1.0
@@ -4180,7 +4180,7 @@
    [
     "14_chapter-III_the-companies-d0-s01.jpg",
     82,
-    183797,
+    183747,
     2061,
     194,
     1.0
@@ -4204,7 +4204,7 @@
    [
     "14_chapter-III_the-companies-d1-s04.jpg",
     82,
-    167138,
+    167048,
     1196,
     234,
     0.694
@@ -4524,7 +4524,7 @@
    [
     "18_chapter-IV_what-beijing-did-d0-s01.jpg",
     82,
-    184291,
+    184651,
     2061,
     194,
     1.0
@@ -4892,7 +4892,7 @@
    [
     "22_chapter-V_the-numbers-d0-s01.jpg",
     82,
-    183781,
+    183733,
     2061,
     194,
     1.0
@@ -4900,7 +4900,7 @@
    [
     "22_chapter-V_the-numbers-d1-s02.jpg",
     74,
-    282072,
+    282293,
     1388,
     637,
     0.806
@@ -5158,7 +5158,7 @@
    [
     "27_chapter-VI_how-it-is-read-d0-s01.jpg",
     82,
-    182061,
+    181837,
     2061,
     194,
     1.0
@@ -5182,7 +5182,7 @@
    [
     "27_chapter-VI_how-it-is-read-d1-s04.jpg",
     66,
-    296656,
+    296100,
     1727,
     433,
     0.833
@@ -5190,7 +5190,7 @@
    [
     "27_chapter-VI_how-it-is-read-d1-s05.jpg",
     82,
-    256330,
+    256311,
     1428,
     325,
     0.694
@@ -5404,7 +5404,7 @@
    [
     "30_figure-22_two-pushes-d0-s07.jpg",
     82,
-    168232,
+    168766,
     1750,
     257,
     0.845

@@ -1,7 +1,7 @@
 {
  "series": "Beijing against its own AI companies",
  "subtitle": "Nvidia’s chips in China, 2023 to November 2026",
- "made_utc": "2026-11-28T20:03:50Z",
+ "made_utc": "2026-11-28T22:24:40Z",
  "site": "https://kevinnbass.github.io/beijing-vs-its-labs/series/",
  "repository": "https://github.com/kevinnbass/beijing-vs-its-labs",
  "kinds": {
@@ -29183,7 +29183,7 @@
     },
     {
      "key": "call-H20",
-     "label": "Call-out at Aug 2025 · US grants H20 licences: Of the 9 records that name the H20: 1 in “the companies reach for Nvidia” (40); 6 in “Beijing holds Nvidia back” (3 …",
+     "label": "Call-out at Aug 2025 · US grants H20 licences: the records that name the H20, counted by lane",
      "documents": [
       {
        "id": "man-ms-sec-10q-2025-07",
@@ -29231,7 +29231,7 @@
     },
     {
      "key": "call-H200",
-     "label": "Call-out at Dec 8, 2025 · US says it will allow the H200: Of the 11 records that name the H200: 3 in “the companies reach for Nvidia” (48, 50, 56); 4 in “Beijing …",
+     "label": "Call-out at Dec 8, 2025 · US says it will allow the H200: the records that name the H200, counted by lane",
      "documents": [
       {
        "id": "cn-clips-followup-3-relay1",
@@ -30544,7 +30544,7 @@
    "image": "img/05_figure-02_four-chips.jpg",
    "full_image": "full/05_figure-02_four-chips.jpg",
    "width": 2200,
-   "height": 4522,
+   "height": 4545,
    "parts": [
     {
      "key": "ev-1-1",
@@ -31584,7 +31584,7 @@
     },
     {
      "key": "jul8-both",
-     "label": "The report of Jul 8, 2026: approval withheld so far, and firms told they may soon receive permission to buy some; drawn for the chip here, as holding back in figure 01",
+     "label": "The Information through Reuters, Jul 8, 2026: officials “have withheld approval so far”, firms told they may soon buy some; drawn for the chip, holding back in figure 01",
      "documents": [
       {
        "id": "cn-acts-reuters-ti-cap-20260708-relay1",
@@ -32460,7 +32460,7 @@
    "image": "img/06_figure-17_two-gates.jpg",
    "full_image": "full/06_figure-17_two-gates.jpg",
    "width": 2200,
-   "height": 3419,
+   "height": 3441,
    "parts": [
     {
      "key": "both-gov",
@@ -61282,7 +61282,7 @@
     },
     {
      "key": "f-reported",
-     "label": "Nov 5, 2025, a press report citing unnamed people: new data-centre projects that took state money were told to use only home-made AI chips",
+     "label": "Reuters, Nov 5, 2025, citing two unnamed people: new data-centre projects that took state money were told to use only home-made AI chips",
      "documents": [
       {
        "id": "ms-bj-20251105-statefunded-standard",
@@ -132562,7 +132562,7 @@
     },
     {
      "key": "rd-e2",
-     "label": "Nvidia’s share of AI chips in China, a scenario of Dec 23, 2025: 10% to 25%, what Counterpoint Research says the H200 could win back, depending on what China allows",
+     "label": "Nvidia’s share of AI chips in China, 2026, a scenario of Dec 23, 2025: 10% to 25%, what Counterpoint Research says the H200 could win back, depending on what China allows",
      "documents": [
       {
        "id": "cn-le19-counterpoint-20251222",
@@ -151704,7 +151704,7 @@
     },
     {
      "key": "b6",
-     "label": "Jan 14, 2026: a push from Beijing: The H200 at customs (a press report citing unnamed people)",
+     "label": "Jan 14, 2026: a push from Beijing: Customs and the H200 (a press report citing unnamed people)",
      "documents": [
       {
        "id": "ms-bj-20260114-customs-h200-standard",
