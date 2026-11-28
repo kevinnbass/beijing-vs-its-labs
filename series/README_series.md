@@ -4,7 +4,7 @@
 
 [![Did Beijing’s chip policy pull against China’s own AI companies? Yes, on direction, with five limits.](series/img/01_start_start-here.jpg)](https://kevinnbass.github.io/beijing-vs-its-labs/series/)
 
-Flip through all 34 images at https://kevinnbass.github.io/beijing-vs-its-labs/series/ with the arrow keys or a swipe, and click any part of an image for the documents behind it.
+Flip through all 34 images at https://kevinnbass.github.io/beijing-vs-its-labs/series/ with the arrow keys or a swipe, and click any part of an image for the documents behind it. On a phone, open https://kevinnbass.github.io/beijing-vs-its-labs/series/m/ instead: the same series, one page a slide.
 
 ## The six chapters
 

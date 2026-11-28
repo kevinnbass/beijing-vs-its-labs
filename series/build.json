@@ -1,5 +1,5 @@
 {
- "made_utc": "2026-11-28T10:18:16Z",
+ "made_utc": "2026-11-28T16:35:34Z",
  "note": "sha256 of each image's inputs (the figure page, its tagged page, PNG and JPG) and of the page image; a later build lends what has not changed",
  "images": [
   {
@@ -28,12 +28,12 @@
    "stem": "bvl-00-the-board",
    "position": 3,
    "page": "03_figure-00_the-board.html",
-   "html": "f9d359b4b3413b34d58692cbd6b4b5ce79eff7a2fffdb856697719e84ae90c27",
-   "nav": "1b6e8fb1cb4b1ded65d1e10146e887069eb04d1bb3d1987671a5019e0411b704",
-   "png": "a13e4f985a28b84208d7be7d0678f8be9445b4cd559a845ec0904a7ac4dce282",
-   "jpg": "92765c361b8e729408cb4e7bdf1850354b6c3ed11f284009a1bd23fd00b34172",
+   "html": "b06bca5304c82b11575b2ac719d753d4e42e1e9887d711df9f6c69c96a93caf6",
+   "nav": "d79badb33b2372b65cd58d62135a3b9c01cc30b3fa8f4d884ccc5969dcc5d51a",
+   "png": "157bc3476d61d325a2a621b7174a9c2ac148a19a5a0e0c22cc128a02c755a514",
+   "jpg": "b59515d240684bbd2c00dab2d18e1068b31c1f33b993fde323586c014ea25a43",
    "geom": "g1",
-   "display": "c844b2168d7e12ab571289018480056dcde0b8e4963ae0476013cb43df93e334"
+   "display": "45ad4d858ab89dac30d1d9890fb040efeef02dea0996e4a4c6570b2746e54423"
   },
   {
    "stem": "bvl-01-the-pull",
@@ -128,7 +128,7 @@
    "position": 12,
    "page": "12_figure-06_vouchers.html",
    "html": "b64ce46120903ed104294a470866ab433a6cb8fd3e7074d06ca3c9e321fe43a0",
-   "nav": "b4c97f3f318adab3a1921b2e5231628c7d463a7de20b368306902e63f0e1a4f9",
+   "nav": "bbaf326a98df41d2d9c244e10f3e12f9c1e0b6b95813437cd6ea0ba6ae6cbaff",
    "png": "161263b316077be6211ee08eb3b7726d25e0381ad967c7ef1ca500b469b19c93",
    "jpg": "3d07bf39378b16488ee760e1284985bcaf3fea87e19d1934d2e7a7720982a8d5",
    "geom": "g1",
@@ -171,12 +171,12 @@
    "stem": "bvl-09-who-trained-on-what",
    "position": 16,
    "page": "16_figure-09_who-trained-on-what.html",
-   "html": "af86d108613a7560403a13608599c2105c402d054a004617fd55a90cbbcc2ab9",
-   "nav": "e534a3eecb5dc48692299210ed916c1609dfb4242a13016fa41b7c1a0a560f6d",
-   "png": "3a1342d3af1c7c481bc5706e9c11bd1ee227eb99545ad34d4181af2a573c5853",
-   "jpg": "85ff3af13b4a792680954ea78ad0e31f0e251d42e1336939be5d4ed0ac699652",
+   "html": "dc827eb6e386fe41b50de1c72f6390125c205e2809c1574823d31f60b5f56d36",
+   "nav": "e6f1948c115ffecca3a0c12daa218c3ff00be0457616fc51fbf60bfcd7fe9499",
+   "png": "23e4f9f7ad7c4d294f2ec5bfb1e8f10a1f493904441a7d2e1132db3bf767b026",
+   "jpg": "db6d3c6b2e6ea4ac3ad6f91f7b522193a0894c245a342a491ff368dc400283f6",
    "geom": "g1",
-   "display": "c8b27b40161ae6232e1ca491ef09bb462930c5e89cba82e6c6dd0a92a81cce89"
+   "display": "51c013c03275908e4c1448af9a55349c8d728cd6ae950e99477f378bc22dfd22"
   },
   {
    "stem": "bvl-10-offshore",
@@ -336,12 +336,12 @@
    "stem": "bvl-23-evidence-map",
    "position": 31,
    "page": "31_figure-23_evidence-map.html",
-   "html": "1c1365fc06825ee75eb94bca4d04025c5ed627454e2562064067a6cfd47146bd",
-   "nav": "4d1afbec34076471549bdedd897523c60ee89ed04c8258083934a5a681e8d125",
-   "png": "510926188ea0cfb6d34b3bd6291484b2e1393a08fdca39c30126fd76d50738ac",
-   "jpg": "1e92fbb52923a638834b7900b79a5f8ef247de52b5ee23bd56908a9751fea7d2",
+   "html": "1ba8baf20b0003a2dbd5f8588e37d59e84104f5c888e5d5b27444fbecc462433",
+   "nav": "46f4b1fc8899714db8285029b0c28d76db9b25f32dc63a0f08550cf7ad169c00",
+   "png": "79f4c5ced11bea8ee30ac22e11e9b2dabd117b270adb5db2204d96b8b87d552d",
+   "jpg": "543d365a5cfce214643e5713a1a479f6d469d5530a9e82e78630528bb450f90e",
    "geom": "g1",
-   "display": "4848bae59519103d43e1278ef07224a1b175f768f4ab41f11798e43c92dc25da"
+   "display": "038b5e1440b08e74c3cc582535afc6a4d90dbe347917172b86c6d93909b9c135"
   },
   {
    "stem": "bvl-24-luckeys-56-seconds",

@@ -1,0 +1,5749 @@
+{
+ "made_utc": "2026-11-28T15:48:35Z",
+ "inputs": {
+  "bvl-s0-start-here": {
+   "html": "d35b198281dd0581e5503f9d813b06db1e6f7a4f265ec9463ea0107acb7deea7",
+   "nav": "500dbc05eb8cf625d5dab01ee167e23534c39fffa23c219f3f8bd21e4ff72603",
+   "png": "452d38c0dccf2d76426a7947cba3300c72d5837e3b42b3991b526d87e72e5628",
+   "jpg": "5925424f40d9e0180e46e2c30c6d48869fa89c29e75229d61a523f43f86ee95d"
+  },
+  "bvl-s1-the-whole-story": {
+   "html": "9bd1a9f1d387433905935031d27448aed8efdc0c775fb9c55ce94acdda3c6668",
+   "nav": "c430c1f819936469c83bf8bd2b7aba3e6a2167398aa8e0fdf92a3373307da137",
+   "png": "f58c8263c5069e8b63575bd87db094867bda6297b8f20555635ce1c90bcd5403",
+   "jpg": "fdd0adcd29905fdf14506e6b682b91bbf9929556417f28dc3fe582502703eaa2"
+  },
+  "bvl-00-the-board": {
+   "html": "b06bca5304c82b11575b2ac719d753d4e42e1e9887d711df9f6c69c96a93caf6",
+   "nav": "d79badb33b2372b65cd58d62135a3b9c01cc30b3fa8f4d884ccc5969dcc5d51a",
+   "png": "157bc3476d61d325a2a621b7174a9c2ac148a19a5a0e0c22cc128a02c755a514",
+   "jpg": "b59515d240684bbd2c00dab2d18e1068b31c1f33b993fde323586c014ea25a43"
+  },
+  "bvl-01-the-pull": {
+   "html": "ece198f4d24d1cbab296de30f0ff3b657b97259fd5957228da3c4c2d877c0c0b",
+   "nav": "082f12dbcf2672d821e260e8d1662fba42df8c67ac39235ef4f3d7fb0c92ae70",
+   "png": "ec6858f567f8482cff7aa56c6610ec0b7fbe7ed4f3606cadcf07fbb1bf87d0bd",
+   "jpg": "4eb45814e64a43a3395fdcde89f097161df454c0810176b9542e5a007c41ed46"
+  },
+  "bvl-02-four-chips": {
+   "html": "5e507a935075c7fb4db3f01d9e49632955e56d9d898a1754cddb577ba72a7f40",
+   "nav": "23179184457fdf05f7d033f45a600829ef7e47f4229e614a23ea1cadf0807aaf",
+   "png": "f47d24641340b6d79f5e1778be82c66e6cb3f0b84f41c74ceafbdd31524d5bdb",
+   "jpg": "8589d5ee19300fc7c1918f18b83cc1373f976b92e184a5e0fd62d19f55394fac"
+  },
+  "bvl-17-two-gates": {
+   "html": "15b530f0e33dd0ac58294c7c6ad43a20a22c0eaf2b4a504af918a9037f23f187",
+   "nav": "10c29682443050c6210342b99de4942bc0274b728c528b94a66a02b7db3370b5",
+   "png": "db542278bb34cfb7d3d58faf0a41c2870e1912f399da7d83d749e5e68a7561c7",
+   "jpg": "07417abc0d237718fd0566151415664c9c0486de6f2d5e58e3b627cad8e5dfe8"
+  },
+  "bvl-s2-the-declared-line": {
+   "html": "8e7e3e810be6a127f5c42b4fee2795af13962b75a3922c8d57c0286b46d2b22a",
+   "nav": "e1aaa51bd8b8ad335f962fbad30ee0673937ec141f00e88faa6eb884f5e83f6a",
+   "png": "494c0be89390def33ea7c096c3096e81d87585c34c572c882f538a59f8f0dbb8",
+   "jpg": "e54c91cb8b4484ebabe4534df95f3544bd06adcd7e28c8525b4cc4150a957973"
+  },
+  "bvl-03-xi-line": {
+   "html": "26c0bc0892bb8eb954fda4b34ff9e050c02cae2a4c5d1b85c3cefe4c74b197bd",
+   "nav": "5020b2665291b8e1094e43e77bc67baa87c4d90445fcbe69ec6c292a643b894f",
+   "png": "d2ba67b9ee1e13bd4d6636f4c404958aa8810dda08374f25917b77728f2eeb0d",
+   "jpg": "b3efc3c28b91799828677951cd729458c4dd8af042ef1b4c81c7fc47c83be785"
+  },
+  "bvl-04-who-is-bound": {
+   "html": "1fa50ab3e888076de83b3b01b11147a95179b40b9b72f6ecf30c1771d7b4c8a9",
+   "nav": "32ae9bb708ed589c9091252f07d42be33048b8cbdf850fb9fef5e63e03403e98",
+   "png": "e7262119082ace8167520ab8003eeb122379185ef514de5f78591dc033749931",
+   "jpg": "fb64c74b6b72874669ff856791099aa208a680dcf508379333a1a4adfd6bae96"
+  },
+  "bvl-20-tenders": {
+   "html": "4e92b73957aa5a2fed558f9a9a1a978b3bfb64ca8294ab6e7b4b0029183d706d",
+   "nav": "4fde6bffc724a48800444976bc33cb3113e8dcb68afe59516765cb1a18afe07e",
+   "png": "af88349db802a909ab3e49eae14c98c8d7a4f2202ef40ffb8275f897df0db6f9",
+   "jpg": "ed8bcbdca54739bfe3045b2bfd569b24c62b5c829b567fa57e7016943fc895cf"
+  },
+  "bvl-05-thirty-one-provinces": {
+   "html": "2dbd1a6c791e74712ef2dba6bc016aeba1453032b3695223ede9d58c8697aa5a",
+   "nav": "8df84ef98595574b94074719c8581443c31360b11c6423160b8672eb35453c56",
+   "png": "5117c1f7dbc1539818fe67d06b06bb540d2ac12c54da7bea4091fa190a21a17b",
+   "jpg": "9a1b60978b042afd42e095a096347079be828561023ecb989514525e0c52eeb0"
+  },
+  "bvl-06-vouchers": {
+   "html": "b64ce46120903ed104294a470866ab433a6cb8fd3e7074d06ca3c9e321fe43a0",
+   "nav": "bbaf326a98df41d2d9c244e10f3e12f9c1e0b6b95813437cd6ea0ba6ae6cbaff",
+   "png": "161263b316077be6211ee08eb3b7726d25e0381ad967c7ef1ca500b469b19c93",
+   "jpg": "3d07bf39378b16488ee760e1284985bcaf3fea87e19d1934d2e7a7720982a8d5"
+  },
+  "bvl-07-state-media-burst": {
+   "html": "265555a8f86cc2c5c9d9de9c18994b4eaae9ddcf65e1ef0b0f09e0e6855c2670",
+   "nav": "adba0f35b4bbefac475be4efdef28bc1bdc2c9383f58122ad95242a156c65968",
+   "png": "24cca6f2c1b8e626d3a75ffe9d0e2fe3fde621616ed81f23b59cc637c60f03bd",
+   "jpg": "00e80c832029f69f6c74df3a47f7de85f77dfcfe2d0ff62f7fae0e591ddf7050"
+  },
+  "bvl-s3-the-companies": {
+   "html": "6c598c7b16697e9c0ba113064d4ff451ee01c92efcb995248b5b91489cb3cafe",
+   "nav": "4b61dbb41d1b5c0746097f7291885a18014ab44ada19f347a004ac8f65079cdd",
+   "png": "d721618d99ab5746e21a9d3311095ff0abe48c15ac7dc0703e1b5993fa2b6dd7",
+   "jpg": "8cd9685b72c7b41d4bd30ccbc594a53b755f1153436dc9a1948192be355d6e97"
+  },
+  "bvl-08-in-their-own-words": {
+   "html": "5d9d3081a8c41454c4acc7ceada4c1587e8dd5af849ba138efc457cec4e5bfce",
+   "nav": "8e7fe0bcff3a974060680b269a130b04f49569587cd526bdd5bcd39300516011",
+   "png": "cc186df889c6208efed657b6bcf014d0fe9238d65f991bfae674e92dfae35c1c",
+   "jpg": "a4fd42eec5a08362b9562df9f49f692a1eb7358167e4374eb09aacf01fd5f977"
+  },
+  "bvl-09-who-trained-on-what": {
+   "html": "dc827eb6e386fe41b50de1c72f6390125c205e2809c1574823d31f60b5f56d36",
+   "nav": "e6f1948c115ffecca3a0c12daa218c3ff00be0457616fc51fbf60bfcd7fe9499",
+   "png": "23e4f9f7ad7c4d294f2ec5bfb1e8f10a1f493904441a7d2e1132db3bf767b026",
+   "jpg": "db6d3c6b2e6ea4ac3ad6f91f7b522193a0894c245a342a491ff368dc400283f6"
+  },
+  "bvl-10-offshore": {
+   "html": "636f89b6d25dc7b11fca91b129c7dc7d406293c5a596ad19a0ef8281e4599b7c",
+   "nav": "a56e029acc9b5c39f5bf773630dd051e0c4535d258fa146291f28a22811e9713",
+   "png": "eeeb911c30c142fa28594038ed51e34bd7ccc6ee486a43716e07e268acd861f1",
+   "jpg": "1b7550ddb366452bb112821caf8f9e1d89daf3dd0c8dfbadecae9c73b7b54738"
+  },
+  "bvl-s4-what-beijing-did": {
+   "html": "3c301135180b54b306031645a9daa692f1fe48d5c15fc37be425210d156bb748",
+   "nav": "be2798e8a7d9d5447e0bda7ad99ac1289d8440f92e580933acabe4c716c9df01",
+   "png": "ec26296a8c5d1a52ea28d4b6b5cd6fe2340347dbee0c6c7ce3bd15ec63b62424",
+   "jpg": "a3b212a4037b65e3be470eacc3ffc7154bc3a4b276fd91769921ff52006d6c9c"
+  },
+  "bvl-11-who-inside-beijing": {
+   "html": "8835a77cfcbc97aa004c5da851bb7096c944ce40a4e483f55ce67e32952b8631",
+   "nav": "cde70174608f449e04f778898f221fd0cd75fe4ffd7c07eae4cd7db4ca4f8f7d",
+   "png": "ea72f7b5e333f1acd30acc614cc7026d8e7275847d60f529fb037f8dd0db549e",
+   "jpg": "694f0755c3936a0dff61d4be22653a46ee524a9ca75f995f949ce8f36c691d45"
+  },
+  "bvl-12-how-strong": {
+   "html": "6d3259ed6e005403ff01bedee396e63df18b038f72755c24b476b7e59ed3a78e",
+   "nav": "7813de7bfd5b2633f748ad92be3af7142d8500ab2105d86825b604e9df35f223",
+   "png": "9c3564814352fafe5bfb942762c038b0ee331c3a0950df633c9f578bacda36b7",
+   "jpg": "a7ee172e626b0d54bc3dc2e57e7a6aaef11e111d745ab9c122db8e408d25b6f3"
+  },
+  "bvl-13-nvidia-in-its-own-words": {
+   "html": "09e8959b480fa9df854dea0d94ecfd25b882c112eb59655c270b5b3a8f63645a",
+   "nav": "9b25020d69c56bd126c6e8d35ef6a8ab5ecc56e67b7d6244c1d80db3b3153ed2",
+   "png": "f303afe2039bbdf315c66e7c76d100e7ce348ef78464549fd4ea5092f782f013",
+   "jpg": "71a4ba3ed14c6edb17c7e369500d56dadc9d54e2de31c42eae2c91735d6637ad"
+  },
+  "bvl-s5-the-numbers": {
+   "html": "29da2cdf7381db637caa7fb6adf26cbbf0b5ad595ced0d0bfe5a0f896550d045",
+   "nav": "bf0cad0e235d7d51b41e8c720e8a4ef85de8c39c25eb56721f96c8c32a53b1bd",
+   "png": "0251d37f131147152038cc7ece1469ca58ff283cb3eaf64472ea7cc9f1f051ee",
+   "jpg": "40995411c86e002f5c21122ec122f51c7201ac17fdaaabeb9a3ad0de7809b377"
+  },
+  "bvl-14-china-revenue": {
+   "html": "fc6b91814dc11a23bd9aecaa2cc589ef1249514fd83d7ea2117ef293bc2e0349",
+   "nav": "f74237a47d966a42bdb142e5d803581ec778104f79fa6cd3532197e93bf8da89",
+   "png": "6b59a9fd9ff842cec8446f9a425f5721f772f4335ce6fb07d21752a0639ea5a4",
+   "jpg": "07e91af070426b29135b441c26eaaf952579b9600a907d3bfa9dda66bac7a1f8"
+  },
+  "bvl-16-washingtons-table": {
+   "html": "3ae222f5c12c12bdbe63ca8f4de2614fe94d7b03baf3bf26c134cd35d26c9b61",
+   "nav": "8209e13e625ef9d9ac8cae862fe9a774c438c8ae0bf458905d0b1c3588fb551c",
+   "png": "326b839527a42ac6ef40128ce3a253df86c23c6c50684db31e4e759a7a798080",
+   "jpg": "5ce79ddaac24c620c60c8bf74523a289dda543f458261e302856e270d06de9bb"
+  },
+  "bvl-18-share-and-rise": {
+   "html": "0d1f212318ff4edfcd766fead8c90b25f0476e34123e748fa866beda2792350a",
+   "nav": "eb0f66aa8e687a99b66a28e0a504af037c135ae775ba8c387f949c46deac1e71",
+   "png": "d62361272f109cfe7e61b6aceddfa18e9e1bd6623cd624c3b5a4a3b6964aa309",
+   "jpg": "d1dc6e77cd751aac75e1430da3bffe14dde3694a1c88ee9d46f19c79f9cb037b"
+  },
+  "bvl-19-customs": {
+   "html": "471354d7a240dc6319c0030be5209da86c14fdc4cb9163979af3af082ebcec3e",
+   "nav": "069aab3d95f1b902f48357cdfc01c1df1da9ba9380e88fae8f84cbc74acf9161",
+   "png": "7a2cbd7f10d4dd22552d4b7dad15e6b00b27958b55137813a62cfb241ba3af67",
+   "jpg": "e38edf5a9dfd9c05f9eb8c1ab731b19e3a58cd81f514fc0e06825b83d42a6a38"
+  },
+  "bvl-s6-how-it-is-read": {
+   "html": "44589de3ddaca889707db95341f5dd1c11109ca1a786ba35314a6c0af87fa94b",
+   "nav": "90dd3f0f0bbb0ed5e671c5c26a0d8fc26c30b0c53ddd7bc2bf3d393c59cf7550",
+   "png": "851dea2faa9940c975d3fcfae1c348dd4b33be22d5775106234e60d7d8faa012",
+   "jpg": "f4792ac57cede0b084137dbaa0ce0f7a7fc496e63723457bb54c7b4432616f8f"
+  },
+  "bvl-15-talks-and-acts": {
+   "html": "da699355fd6c4a078086726d0612d6d4a0b7fa65890873ab174d0471cff81bb5",
+   "nav": "431ef6f1ec4de15e7bde46692d69ad0509a14f747c3d089b08bb4f5c2e51ec88",
+   "png": "fe97e8d9b88b226abb0e9b885d7b22f8685b8122709c988fd8eacff910735ba3",
+   "jpg": "98df3a1432d3c9c4b08139dc1df0ade25be6cd18aae8c4911a50047ee76377af"
+  },
+  "bvl-21-washington-reads-beijing": {
+   "html": "b552fd5c29429505370d7a5848f3223a2d2548f678096e8bb611a2a16e5cd587",
+   "nav": "081403bd0ce4a2090a0a14b7083e9b7f48215016422feb7a753bffc674b137c3",
+   "png": "a51e551c8c615eef62549bd71d7bc5990147b5c20baeba3b6365b49120b3a1a8",
+   "jpg": "e0dbf8fc239d0ab7c0a9ef0eb8f75f2b37839d97e7f200f91950c579eb13d7ef"
+  },
+  "bvl-22-two-pushes": {
+   "html": "b2e9b8540436171c7cecca26f9500a122ebcb597a1eb9a93814cae22125aaca0",
+   "nav": "ce293339809cca64aea8c1b2ec8534513cf2b7ccdc3c562b8722646f723084b1",
+   "png": "4ce0f32d997c20bf9d2fe44ed3583b83bc23b07f97d02505fef3a622735f5c57",
+   "jpg": "2629d15cd9411b52bf20aa03dab1763bc9843d8d17e55edf3bb82340ac9a134b"
+  },
+  "bvl-23-evidence-map": {
+   "html": "1ba8baf20b0003a2dbd5f8588e37d59e84104f5c888e5d5b27444fbecc462433",
+   "nav": "46f4b1fc8899714db8285029b0c28d76db9b25f32dc63a0f08550cf7ad169c00",
+   "png": "79f4c5ced11bea8ee30ac22e11e9b2dabd117b270adb5db2204d96b8b87d552d",
+   "jpg": "543d365a5cfce214643e5713a1a479f6d469d5530a9e82e78630528bb450f90e"
+  },
+  "bvl-24-luckeys-56-seconds": {
+   "html": "fde79f1d26aef7e9d175028c8d0543d10fbcc61a18956b70da53aa52fa9f0799",
+   "nav": "a2aea7a169d05113d551bbf88a322953159765ddc8953b98d5bd9f03373ffd16",
+   "png": "4957b1b3a09d5d514c9246a545ae51873b1b53d1f45b094a16b0a781963b769b",
+   "jpg": "4b3e211872e1fb77c1f49c5afe25f8103142cfe877e38f35e43960a9b7938797"
+  },
+  "bvl-26-the-case-against": {
+   "html": "c70281adfc00fccd1673fa46c6b8d70862e3c2b7babe0ed2b787ebee9fc912f0",
+   "nav": "4a1762667cab93a8b3f6779e2df4b94e704ddecb08f0468bf88fe31559cc51c1",
+   "png": "1fe1491cfa172a13b0fef00d81bad7d825b13696c90f0e7b96f50f8279bd8322",
+   "jpg": "99befa41851579696922ed3d0ed0af297840b81fd5d89b7c8ad075dda3165eeb"
+  },
+  "bvl-25-the-sentence": {
+   "html": "850374204b682f9a5fb4a0604ab4534254df49c88fef1b3c834f5d969b6736fd",
+   "nav": "e5cc213ea6c55036335129af43e6326813b00bd9d3dcf6e111b5db31f4a89abb",
+   "png": "d9e494a15f2ea61da7a91a4e7a8c2ab6e77a7988f6856c8ca9b93cbb6257935d",
+   "jpg": "94efde04478e2d85af5f119539d3e4349ee77cc7b5e9de98fceb4d8921c4f75e"
+  }
+ },
+ "scenes": {
+  "bvl-s0-start-here": [
+   {
+    "drawing": 0,
+    "rule": "steps",
+    "name": "The claim that was tested",
+    "name_why": "a",
+    "step": "1",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "steps",
+    "name": "The backstory",
+    "name_why": "a",
+    "step": "2",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "steps",
+    "name": "The answer",
+    "name_why": "a",
+    "step": "3",
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "steps",
+    "name": "Five limits apply",
+    "name_why": "a",
+    "step": "4",
+    "crops": 1,
+    "parts": 5
+   },
+   {
+    "drawing": 0,
+    "rule": "steps",
+    "name": "The one sentence and the eight things not to be said",
+    "name_why": "a",
+    "step": "5",
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 1,
+    "rule": "whole",
+    "name": "The time line",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 2,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "7",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 2,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 2,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 2,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 2,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 2,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 3,
+    "rule": "whole",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 5
+   }
+  ],
+  "bvl-s1-the-whole-story": [
+   {
+    "drawing": 0,
+    "rule": "whole",
+    "name": "The time line at the head",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "1",
+    "crops": 3,
+    "parts": 11
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "5",
+    "crops": 1,
+    "parts": 0
+   }
+  ],
+  "bvl-00-the-board": [
+   {
+    "drawing": 0,
+    "rule": "cards",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "cards",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 0,
+    "rule": "cards",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 7
+   },
+   {
+    "drawing": 0,
+    "rule": "cards",
+    "name": "",
+    "name_why": "dropped",
+    "step": "5",
+    "crops": 1,
+    "parts": 8
+   },
+   {
+    "drawing": 0,
+    "rule": "cards",
+    "name": "Nvidia",
+    "name_why": "b",
+    "step": "6",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "cards",
+    "name": "",
+    "name_why": "dropped",
+    "step": "6",
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 0,
+    "rule": "cards",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "cards",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "cards",
+    "name": "The purchase rules",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "cards",
+    "name": "\u201cChina doesn\u2019t want NVIDIA to sell GPUs to Chinese companies\u201d",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "cards",
+    "name": "\u201cwe are already effectively foreclosed from the China market by U.S. export controls\u201d",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "cards",
+    "name": "",
+    "name_why": "dropped",
+    "step": "7",
+    "crops": 1,
+    "parts": 5
+   },
+   {
+    "drawing": 0,
+    "rule": "cards",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 0,
+    "rule": "cards",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 7
+   }
+  ],
+  "bvl-01-the-pull": [
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "none",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 21
+   },
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 26
+   },
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 14
+   },
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "dropped",
+    "step": "5",
+    "crops": 1,
+    "parts": 15
+   },
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "dropped",
+    "step": "5",
+    "crops": 1,
+    "parts": 11
+   },
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "none",
+    "step": null,
+    "crops": 1,
+    "parts": 12
+   }
+  ],
+  "bvl-02-four-chips": [
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "H20",
+    "name_why": "a",
+    "step": "2",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "BEIJING",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 8
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "Washington\u2019s bar",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "THE COMPANIES",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "none",
+    "step": "3",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "RTX PRO 6000D",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "BEIJING",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "Washington\u2019s bar",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "THE COMPANIES",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "8,000 cards",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "H200",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "BEIJING",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 9
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "Washington\u2019s bar",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 7
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "THE COMPANIES",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "none",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "RTX PRO 5500",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "BEIJING",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "Washington\u2019s bar",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "THE COMPANIES",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 5
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "still open",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   }
+  ],
+  "bvl-17-two-gates": [
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "AT WASHINGTON\u2019S GATE",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "BETWEEN THE GATES",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "PAST BEIJING\u2019S GATE",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 8
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "5",
+    "crops": 1,
+    "parts": 10
+   }
+  ],
+  "bvl-s2-the-declared-line": [
+   {
+    "drawing": 0,
+    "rule": "whole",
+    "name": "The time line at the head",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "The leader",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "The rules",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "The targets, and the money",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "The agencies and the state\u2019s media, in public",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   }
+  ],
+  "bvl-03-xi-line": [
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 1,
+    "parts": 79
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 50
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 2,
+    "rule": "xy",
+    "name": "",
+    "name_why": "none",
+    "step": null,
+    "crops": 1,
+    "parts": 11
+   },
+   {
+    "drawing": 2,
+    "rule": "xy",
+    "name": "A WIDER TEST",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   }
+  ],
+  "bvl-04-who-is-bound": [
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 2,
+    "parts": 7
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 2,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 169
+   },
+   {
+    "drawing": 2,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 12
+   }
+  ],
+  "bvl-20-tenders": [
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 2,
+    "parts": 12
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 27
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 8
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 17
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 24
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 50
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 6,
+    "parts": 95
+   }
+  ],
+  "bvl-05-thirty-one-provinces": [
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 1,
+    "parts": 12
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 2,
+    "parts": 39
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 5
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "5",
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "5 Guizhou",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   }
+  ],
+  "bvl-06-vouchers": [
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 1,
+    "parts": 0
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 26
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 26
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 28
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "TWO RATES BY A TYPE OF COMPUTING FACILITY THAT THE RULE DOES NOT NAME: 1",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 8
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "BESIDE THE VOUCHER: FOR HOME-MADE COMPUTING ONLY",
+    "name_why": "a",
+    "step": "4",
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "FOUR RULES THAT CHANGED",
+    "name_why": "a",
+    "step": "5",
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 15
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 13
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "READ, BUT NOT COUNTED",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "WHAT BECAME OF THE 247 RULES, DRAFTS, GUIDES AND PLANS READ",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 11
+   }
+  ],
+  "bvl-07-state-media-burst": [
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 1,
+    "parts": 7
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 31
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 89
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 65
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 52
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 32
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 10
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 13
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 18
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 2,
+    "parts": 10
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 85
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 2,
+    "parts": 55
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 2,
+    "parts": 59
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 32
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 25
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 3,
+    "parts": 118
+   }
+  ],
+  "bvl-s3-the-companies": [
+   {
+    "drawing": 0,
+    "rule": "whole",
+    "name": "The time line at the head",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "A Shanghai government body says so",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "The Party\u2019s journal, a chip maker and a model maker say why",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "The orders",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "The pushing back",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "They reportedly went abroad for Nvidia chips, and one lab was reported to go back to them for training; other claims name home-made chips",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   }
+  ],
+  "bvl-08-in-their-own-words": [
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "which way the remarks point, by half-year",
+    "name_why": "c",
+    "step": "2",
+    "crops": 1,
+    "parts": 7
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 26
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 17
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 16
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 29
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 11
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 7
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 7
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "none",
+    "step": null,
+    "crops": 1,
+    "parts": 0
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 4
+   }
+  ],
+  "bvl-09-who-trained-on-what": [
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 1,
+    "parts": 7
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 5
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 9
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 2,
+    "parts": 13
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 2,
+    "parts": 11
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 2,
+    "parts": 11
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 2,
+    "parts": 10
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 3,
+    "parts": 12
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 2,
+    "parts": 15
+   }
+  ],
+  "bvl-10-offshore": [
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "none",
+    "step": "1",
+    "crops": 1,
+    "parts": 14
+   },
+   {
+    "drawing": 1,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 12
+   },
+   {
+    "drawing": 1,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 1,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "none",
+    "step": "6",
+    "crops": 1,
+    "parts": 13
+   },
+   {
+    "drawing": 2,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 8
+   }
+  ],
+  "bvl-s4-what-beijing-did": [
+   {
+    "drawing": 0,
+    "rule": "whole",
+    "name": "The time line at the head",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "boxes",
+    "name": "Companies told securities regulators that the state restricted purchases",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "boxes",
+    "name": "American officials, on the record",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "boxes",
+    "name": "The summer of 2025",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "boxes",
+    "name": "Orders, customs and data centres",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "boxes",
+    "name": "The result",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   }
+  ],
+  "bvl-11-who-inside-beijing": [
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 0
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 5
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 11
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": "5",
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "none",
+    "step": null,
+    "crops": 1,
+    "parts": 0
+   }
+  ],
+  "bvl-12-how-strong": [
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "A published order",
+    "name_why": "c",
+    "step": "2",
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "Approval withheld",
+    "name_why": "c",
+    "step": null,
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "Told to halt new orders",
+    "name_why": "c",
+    "step": null,
+    "crops": 1,
+    "parts": 5
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "Asked to justify",
+    "name_why": "c",
+    "step": null,
+    "crops": 1,
+    "parts": 5
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "Urged, discouraged",
+    "name_why": "c",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "Reported let in, the same months",
+    "name_why": "c",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "Asked, Beijing\u2019s spokespeople confirmed nothing",
+    "name_why": "c",
+    "step": null,
+    "crops": 1,
+    "parts": 10
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "none",
+    "step": null,
+    "crops": 1,
+    "parts": 0
+   }
+  ],
+  "bvl-13-nvidia-in-its-own-words": [
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 1,
+    "parts": 0
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "Aug 28, 2024",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "Nov 20, 2024",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "Feb 26, 2025",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "May 28, 2025",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 7
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "Aug 27, 2025",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 9
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "Nov 19, 2025",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 7
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "Feb 25, 2026",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 10
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "May 20, 2026",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 8
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "Aug 26, 2026",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 13
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "Nov 17, 2026",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 3
+   }
+  ],
+  "bvl-s5-the-numbers": [
+   {
+    "drawing": 0,
+    "rule": "whole",
+    "name": "The time line at the head",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "The H200, step by step: nine counts that are not one series",
+    "name_why": "b",
+    "step": "2",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "Nvidia\u2019s own revenue from customers based in China",
+    "name_why": "b",
+    "step": "3",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "Washington\u2019s licence table, by status on May 11, 2026",
+    "name_why": "b",
+    "step": "4",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "Nvidia\u2019s share in China",
+    "name_why": "b",
+    "step": "5",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "A Chinese chip maker\u2019s revenue",
+    "name_why": "b",
+    "step": "5",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "Customs figures",
+    "name_why": "b",
+    "step": "6",
+    "crops": 1,
+    "parts": 1
+   }
+  ],
+  "bvl-14-china-revenue": [
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 11
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 10
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": "5",
+    "crops": 1,
+    "parts": 25
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 7
+   }
+  ],
+  "bvl-16-washingtons-table": [
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 24
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 11
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 24
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 58
+   }
+  ],
+  "bvl-18-share-and-rise": [
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 5
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 13
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "5",
+    "crops": 1,
+    "parts": 7
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 10
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 8
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 8
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "Revenue three Chinese chip companies filed",
+    "name_why": "c",
+    "step": null,
+    "crops": 1,
+    "parts": 50
+   }
+  ],
+  "bvl-19-customs": [
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 2,
+    "parts": 11
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "Brought in and sent out",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "No public record was found that bears out the 600,000 chips reported stored in Hong Kong, or refutes them",
+    "name_why": "b",
+    "step": "5",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   }
+  ],
+  "bvl-s6-how-it-is-read": [
+   {
+    "drawing": 0,
+    "rule": "whole",
+    "name": "The time line at the head",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "Beijing was not one actor",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "Guidance and public warnings, not a published ban",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "Some purchases were reported approved, and Nvidia reported licensed sales",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "The companies had reasons of their own, and American curbs and conditions pushed too",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "rows",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 3,
+    "parts": 5
+   }
+  ],
+  "bvl-15-talks-and-acts": [
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "",
+    "name_why": "none",
+    "step": null,
+    "crops": 1,
+    "parts": 0
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "restrictive acts and words",
+    "name_why": "c",
+    "step": "2",
+    "crops": 1,
+    "parts": 14
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "meet in person",
+    "name_why": "c",
+    "step": null,
+    "crops": 1,
+    "parts": 23
+   },
+   {
+    "drawing": 0,
+    "rule": "bandsxy",
+    "name": "easing acts and words",
+    "name_why": "c",
+    "step": null,
+    "crops": 1,
+    "parts": 10
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "5",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "",
+    "name_why": "none",
+    "step": null,
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 2,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   }
+  ],
+  "bvl-21-washington-reads-beijing": [
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 7
+   },
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 5
+   },
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 8
+   },
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 6
+   },
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "bands",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 3
+   }
+  ],
+  "bvl-22-two-pushes": [
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 0
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 9
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 8
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "cuts",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 2,
+    "parts": 29
+   }
+  ],
+  "bvl-23-evidence-map": [
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "EVERY SOURCE, ONCE",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 646
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 10
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 167
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 164
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 59
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 44
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 53
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 239
+   }
+  ],
+  "bvl-24-luckeys-56-seconds": [
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "2",
+    "crops": 2,
+    "parts": 8
+   },
+   {
+    "drawing": 1,
+    "rule": "xy",
+    "name": "",
+    "name_why": "none",
+    "step": "3",
+    "crops": 2,
+    "parts": 20
+   }
+  ],
+  "bvl-26-the-case-against": [
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "\u201cChina doesn\u2019t want NVIDIA to sell GPUs to Chinese companies\u201d \u00b7 \u201c\u2026there are Chinese companies that want to buy Nvidia GPUs\u201d",
+    "name_why": "b",
+    "step": "1",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 8
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 5
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": "4",
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "boxes",
+    "name": "",
+    "name_why": "none",
+    "step": null,
+    "crops": 1,
+    "parts": 0
+   }
+  ],
+  "bvl-25-the-sentence": [
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "As reported, from unnamed people",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "As others read it",
+    "name_why": "b",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 0
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "1",
+    "crops": 2,
+    "parts": 8
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 4
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "",
+    "name_why": "dropped",
+    "step": "3",
+    "crops": 1,
+    "parts": 5
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "NOT TO BE SAID \u00b7 EIGHT FLAT CLAIMS, AND WHAT THE RECORD HOLDS INSTEAD",
+    "name_why": "a",
+    "step": "4",
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "NOT TO BE SAID",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "NOT TO BE SAID",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 1
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "NOT TO BE SAID",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 3
+   },
+   {
+    "drawing": 0,
+    "rule": "xy",
+    "name": "NOT TO BE SAID",
+    "name_why": "a",
+    "step": null,
+    "crops": 1,
+    "parts": 2
+   }
+  ]
+ },
+ "crops": {
+  "bvl-s0-start-here": [
+   [
+    "01_start_start-here-d0-s01.jpg",
+    82,
+    93769,
+    1619,
+    165,
+    0.781
+   ],
+   [
+    "01_start_start-here-d0-s02.jpg",
+    82,
+    93503,
+    1542,
+    139,
+    0.806
+   ],
+   [
+    "01_start_start-here-d0-s03.jpg",
+    82,
+    140375,
+    1066,
+    214,
+    0.568
+   ],
+   [
+    "01_start_start-here-d0-s04.jpg",
+    82,
+    57711,
+    1194,
+    140,
+    0.595
+   ],
+   [
+    "01_start_start-here-d0-s05.jpg",
+    50,
+    295975,
+    1916,
+    462,
+    0.926
+   ],
+   [
+    "01_start_start-here-d1-s06.jpg",
+    82,
+    183781,
+    2061,
+    194,
+    1.0
+   ],
+   [
+    "01_start_start-here-d2-s07.jpg",
+    50,
+    290833,
+    1825,
+    699,
+    0.893
+   ],
+   [
+    "01_start_start-here-d2-s08.jpg",
+    82,
+    98994,
+    323,
+    844,
+    0.893
+   ],
+   [
+    "01_start_start-here-d2-s09.jpg",
+    82,
+    64262,
+    289,
+    537,
+    0.806
+   ],
+   [
+    "01_start_start-here-d2-s10.jpg",
+    82,
+    64408,
+    319,
+    592,
+    0.893
+   ],
+   [
+    "01_start_start-here-d2-s11.jpg",
+    82,
+    64956,
+    289,
+    601,
+    0.806
+   ],
+   [
+    "01_start_start-here-d2-s12.jpg",
+    82,
+    94322,
+    289,
+    785,
+    0.806
+   ],
+   [
+    "01_start_start-here-d3-s13.jpg",
+    82,
+    154571,
+    1812,
+    222,
+    0.926
+   ]
+  ],
+  "bvl-s1-the-whole-story": [
+   [
+    "02_chapter-I_the-whole-story-d0-s01.jpg",
+    82,
+    183781,
+    2061,
+    194,
+    1.0
+   ],
+   [
+    "02_chapter-I_the-whole-story-d1-s02-1.jpg",
+    66,
+    282781,
+    1786,
+    463,
+    0.862
+   ],
+   [
+    "02_chapter-I_the-whole-story-d1-s02-2.jpg",
+    82,
+    137573,
+    1786,
+    236,
+    0.862
+   ],
+   [
+    "02_chapter-I_the-whole-story-d1-s02-3.jpg",
+    82,
+    300990,
+    1786,
+    431,
+    0.862
+   ],
+   [
+    "02_chapter-I_the-whole-story-d1-s03.jpg",
+    82,
+    111224,
+    1895,
+    178,
+    0.926
+   ]
+  ],
+  "bvl-00-the-board": [
+   [
+    "03_figure-00_the-board-d0-s01.jpg",
+    82,
+    73516,
+    623,
+    255,
+    0.833
+   ],
+   [
+    "03_figure-00_the-board-d0-s02.jpg",
+    82,
+    144501,
+    457,
+    441,
+    0.833
+   ],
+   [
+    "03_figure-00_the-board-d0-s03.jpg",
+    82,
+    188370,
+    457,
+    607,
+    0.833
+   ],
+   [
+    "03_figure-00_the-board-d0-s04.jpg",
+    82,
+    160808,
+    457,
+    560,
+    0.833
+   ],
+   [
+    "03_figure-00_the-board-d0-s05.jpg",
+    82,
+    32659,
+    623,
+    144,
+    0.833
+   ],
+   [
+    "03_figure-00_the-board-d0-s06.jpg",
+    82,
+    84134,
+    623,
+    293,
+    0.833
+   ],
+   [
+    "03_figure-00_the-board-d0-s07.jpg",
+    82,
+    101714,
+    457,
+    388,
+    0.833
+   ],
+   [
+    "03_figure-00_the-board-d0-s08.jpg",
+    82,
+    36462,
+    457,
+    178,
+    0.833
+   ],
+   [
+    "03_figure-00_the-board-d0-s09.jpg",
+    82,
+    33338,
+    457,
+    178,
+    0.833
+   ],
+   [
+    "03_figure-00_the-board-d0-s10.jpg",
+    82,
+    18963,
+    289,
+    77,
+    0.55
+   ],
+   [
+    "03_figure-00_the-board-d0-s11.jpg",
+    82,
+    20739,
+    288,
+    94,
+    0.55
+   ],
+   [
+    "03_figure-00_the-board-d0-s12.jpg",
+    82,
+    68187,
+    457,
+    290,
+    0.833
+   ],
+   [
+    "03_figure-00_the-board-d0-s13.jpg",
+    82,
+    105290,
+    305,
+    632,
+    0.833
+   ],
+   [
+    "03_figure-00_the-board-d0-s14.jpg",
+    82,
+    94758,
+    305,
+    560,
+    0.833
+   ]
+  ],
+  "bvl-01-the-pull": [
+   [
+    "04_figure-01_the-pull-d0-s01.jpg",
+    82,
+    63429,
+    1188,
+    81,
+    0.862
+   ],
+   [
+    "04_figure-01_the-pull-d0-s02.jpg",
+    82,
+    123199,
+    1624,
+    283,
+    0.926
+   ],
+   [
+    "04_figure-01_the-pull-d0-s03.jpg",
+    82,
+    222207,
+    1594,
+    333,
+    0.88
+   ],
+   [
+    "04_figure-01_the-pull-d0-s04.jpg",
+    82,
+    108927,
+    1113,
+    218,
+    0.88
+   ],
+   [
+    "04_figure-01_the-pull-d0-s05.jpg",
+    82,
+    124384,
+    1134,
+    218,
+    0.88
+   ],
+   [
+    "04_figure-01_the-pull-d0-s06.jpg",
+    82,
+    105293,
+    1556,
+    207,
+    0.88
+   ],
+   [
+    "04_figure-01_the-pull-d0-s07.jpg",
+    82,
+    79933,
+    1944,
+    223,
+    1.0
+   ]
+  ],
+  "bvl-02-four-chips": [
+   [
+    "05_figure-02_four-chips-d0-s01.jpg",
+    82,
+    16932,
+    228,
+    451,
+    0.919
+   ],
+   [
+    "05_figure-02_four-chips-d0-s02.jpg",
+    82,
+    108554,
+    1317,
+    242,
+    0.906
+   ],
+   [
+    "05_figure-02_four-chips-d0-s03.jpg",
+    82,
+    39114,
+    1181,
+    69,
+    0.992
+   ],
+   [
+    "05_figure-02_four-chips-d0-s04.jpg",
+    82,
+    52461,
+    919,
+    140,
+    0.906
+   ],
+   [
+    "05_figure-02_four-chips-d0-s05.jpg",
+    82,
+    50131,
+    327,
+    451,
+    0.919
+   ],
+   [
+    "05_figure-02_four-chips-d0-s06.jpg",
+    82,
+    14874,
+    228,
+    290,
+    0.919
+   ],
+   [
+    "05_figure-02_four-chips-d0-s07.jpg",
+    82,
+    17932,
+    959,
+    64,
+    0.906
+   ],
+   [
+    "05_figure-02_four-chips-d0-s08.jpg",
+    82,
+    17774,
+    876,
+    54,
+    0.992
+   ],
+   [
+    "05_figure-02_four-chips-d0-s09.jpg",
+    82,
+    60819,
+    1292,
+    173,
+    0.906
+   ],
+   [
+    "05_figure-02_four-chips-d0-s10.jpg",
+    82,
+    30607,
+    327,
+    290,
+    0.919
+   ],
+   [
+    "05_figure-02_four-chips-d0-s11.jpg",
+    82,
+    22681,
+    228,
+    754,
+    0.919
+   ],
+   [
+    "05_figure-02_four-chips-d0-s12.jpg",
+    82,
+    151064,
+    1330,
+    355,
+    0.906
+   ],
+   [
+    "05_figure-02_four-chips-d0-s13.jpg",
+    82,
+    48186,
+    761,
+    121,
+    0.992
+   ],
+   [
+    "05_figure-02_four-chips-d0-s14.jpg",
+    82,
+    102636,
+    1330,
+    277,
+    0.906
+   ],
+   [
+    "05_figure-02_four-chips-d0-s15.jpg",
+    82,
+    85702,
+    327,
+    754,
+    0.919
+   ],
+   [
+    "05_figure-02_four-chips-d0-s16.jpg",
+    82,
+    19479,
+    228,
+    558,
+    0.919
+   ],
+   [
+    "05_figure-02_four-chips-d0-s17.jpg",
+    82,
+    50612,
+    1328,
+    150,
+    0.906
+   ],
+   [
+    "05_figure-02_four-chips-d0-s18.jpg",
+    82,
+    3795,
+    261,
+    36,
+    1.0
+   ],
+   [
+    "05_figure-02_four-chips-d0-s19.jpg",
+    82,
+    129894,
+    1330,
+    380,
+    0.906
+   ],
+   [
+    "05_figure-02_four-chips-d0-s20.jpg",
+    82,
+    96203,
+    327,
+    558,
+    0.919
+   ]
+  ],
+  "bvl-17-two-gates": [
+   [
+    "06_figure-17_two-gates-d0-s01.jpg",
+    82,
+    105245,
+    1850,
+    161,
+    0.893
+   ],
+   [
+    "06_figure-17_two-gates-d0-s02.jpg",
+    82,
+    74181,
+    193,
+    483,
+    0.833
+   ],
+   [
+    "06_figure-17_two-gates-d0-s03.jpg",
+    82,
+    98113,
+    478,
+    483,
+    0.833
+   ],
+   [
+    "06_figure-17_two-gates-d0-s04.jpg",
+    82,
+    109919,
+    633,
+    483,
+    0.833
+   ],
+   [
+    "06_figure-17_two-gates-d0-s05.jpg",
+    82,
+    69007,
+    402,
+    483,
+    0.833
+   ],
+   [
+    "06_figure-17_two-gates-d0-s06.jpg",
+    74,
+    270131,
+    1850,
+    295,
+    0.893
+   ],
+   [
+    "06_figure-17_two-gates-d0-s07.jpg",
+    82,
+    176495,
+    1992,
+    319,
+    0.962
+   ]
+  ],
+  "bvl-s2-the-declared-line": [
+   [
+    "07_chapter-II_the-declared-line-d0-s01.jpg",
+    82,
+    185587,
+    2061,
+    194,
+    1.0
+   ],
+   [
+    "07_chapter-II_the-declared-line-d1-s02.jpg",
+    82,
+    191395,
+    1577,
+    290,
+    0.893
+   ],
+   [
+    "07_chapter-II_the-declared-line-d1-s03.jpg",
+    82,
+    237638,
+    1743,
+    271,
+    0.862
+   ],
+   [
+    "07_chapter-II_the-declared-line-d1-s04.jpg",
+    74,
+    290332,
+    1513,
+    422,
+    0.758
+   ],
+   [
+    "07_chapter-II_the-declared-line-d1-s05.jpg",
+    82,
+    237332,
+    1507,
+    292,
+    0.833
+   ]
+  ],
+  "bvl-03-xi-line": [
+   [
+    "08_figure-03_xi-line-d0-s01.jpg",
+    82,
+    241052,
+    1850,
+    329,
+    0.893
+   ],
+   [
+    "08_figure-03_xi-line-d0-s02.jpg",
+    82,
+    77922,
+    1727,
+    170,
+    0.833
+   ],
+   [
+    "08_figure-03_xi-line-d0-s03.jpg",
+    82,
+    85183,
+    1900,
+    152,
+    0.926
+   ],
+   [
+    "08_figure-03_xi-line-d0-s04.jpg",
+    82,
+    244085,
+    1850,
+    325,
+    0.893
+   ],
+   [
+    "08_figure-03_xi-line-d1-s05.jpg",
+    82,
+    173032,
+    1510,
+    300,
+    0.735
+   ],
+   [
+    "08_figure-03_xi-line-d2-s06.jpg",
+    82,
+    131370,
+    818,
+    469,
+    0.781
+   ],
+   [
+    "08_figure-03_xi-line-d2-s07.jpg",
+    82,
+    60429,
+    868,
+    122,
+    0.862
+   ]
+  ],
+  "bvl-04-who-is-bound": [
+   [
+    "09_figure-04_who-is-bound-d0-s01-1.jpg",
+    74,
+    264677,
+    1660,
+    476,
+    0.801
+   ],
+   [
+    "09_figure-04_who-is-bound-d0-s01-2.jpg",
+    58,
+    287449,
+    1660,
+    670,
+    0.801
+   ],
+   [
+    "09_figure-04_who-is-bound-d1-s02.jpg",
+    82,
+    260869,
+    1750,
+    302,
+    0.845
+   ],
+   [
+    "09_figure-04_who-is-bound-d2-s03.jpg",
+    82,
+    155932,
+    1456,
+    432,
+    0.926
+   ],
+   [
+    "09_figure-04_who-is-bound-d2-s04.jpg",
+    82,
+    73529,
+    428,
+    352,
+    0.862
+   ]
+  ],
+  "bvl-20-tenders": [
+   [
+    "10_figure-20_tenders-d0-s01-1.jpg",
+    82,
+    172796,
+    1919,
+    263,
+    0.926
+   ],
+   [
+    "10_figure-20_tenders-d0-s01-2.jpg",
+    74,
+    302345,
+    1919,
+    385,
+    0.926
+   ],
+   [
+    "10_figure-20_tenders-d0-s02.jpg",
+    82,
+    103006,
+    1919,
+    199,
+    0.926
+   ],
+   [
+    "10_figure-20_tenders-d0-s03.jpg",
+    82,
+    52236,
+    1735,
+    106,
+    0.926
+   ],
+   [
+    "10_figure-20_tenders-d0-s04.jpg",
+    82,
+    16649,
+    1475,
+    56,
+    0.735
+   ],
+   [
+    "10_figure-20_tenders-d0-s05.jpg",
+    82,
+    38418,
+    1755,
+    100,
+    0.862
+   ],
+   [
+    "10_figure-20_tenders-d0-s06.jpg",
+    82,
+    41372,
+    1901,
+    117,
+    0.926
+   ],
+   [
+    "10_figure-20_tenders-d0-s07-1.jpg",
+    82,
+    170567,
+    2072,
+    475,
+    1.0
+   ],
+   [
+    "10_figure-20_tenders-d0-s07-2.jpg",
+    82,
+    189222,
+    2072,
+    132,
+    1.0
+   ],
+   [
+    "10_figure-20_tenders-d0-s07-3.jpg",
+    74,
+    304189,
+    2072,
+    248,
+    1.0
+   ],
+   [
+    "10_figure-20_tenders-d0-s07-4.jpg",
+    82,
+    271647,
+    2072,
+    190,
+    1.0
+   ],
+   [
+    "10_figure-20_tenders-d0-s07-5.jpg",
+    82,
+    258687,
+    2072,
+    190,
+    1.0
+   ],
+   [
+    "10_figure-20_tenders-d0-s07-6.jpg",
+    74,
+    304368,
+    2072,
+    306,
+    1.0
+   ]
+  ],
+  "bvl-05-thirty-one-provinces": [
+   [
+    "11_figure-05_thirty-one-provinces-d0-s01.jpg",
+    74,
+    274216,
+    1850,
+    611,
+    0.893
+   ],
+   [
+    "11_figure-05_thirty-one-provinces-d0-s02-1.jpg",
+    50,
+    291556,
+    1892,
+    722,
+    0.926
+   ],
+   [
+    "11_figure-05_thirty-one-provinces-d0-s02-2.jpg",
+    82,
+    109239,
+    1892,
+    232,
+    0.926
+   ],
+   [
+    "11_figure-05_thirty-one-provinces-d0-s03.jpg",
+    82,
+    277433,
+    1786,
+    293,
+    0.862
+   ],
+   [
+    "11_figure-05_thirty-one-provinces-d1-s04.jpg",
+    82,
+    118127,
+    1471,
+    163,
+    0.893
+   ],
+   [
+    "11_figure-05_thirty-one-provinces-d1-s05.jpg",
+    82,
+    19119,
+    371,
+    100,
+    0.893
+   ]
+  ],
+  "bvl-06-vouchers": [
+   [
+    "12_figure-06_vouchers-d0-s01.jpg",
+    82,
+    122654,
+    1218,
+    201,
+    0.893
+   ],
+   [
+    "12_figure-06_vouchers-d0-s02.jpg",
+    82,
+    101116,
+    384,
+    681,
+    0.862
+   ],
+   [
+    "12_figure-06_vouchers-d0-s03.jpg",
+    82,
+    110075,
+    404,
+    681,
+    0.862
+   ],
+   [
+    "12_figure-06_vouchers-d0-s04.jpg",
+    82,
+    169421,
+    443,
+    760,
+    0.962
+   ],
+   [
+    "12_figure-06_vouchers-d0-s05.jpg",
+    82,
+    108692,
+    1274,
+    250,
+    0.926
+   ],
+   [
+    "12_figure-06_vouchers-d0-s06.jpg",
+    66,
+    305159,
+    1289,
+    824,
+    0.926
+   ],
+   [
+    "12_figure-06_vouchers-d0-s07.jpg",
+    82,
+    222932,
+    1274,
+    509,
+    0.926
+   ],
+   [
+    "12_figure-06_vouchers-d0-s08.jpg",
+    82,
+    79421,
+    604,
+    263,
+    0.893
+   ],
+   [
+    "12_figure-06_vouchers-d0-s09.jpg",
+    82,
+    100712,
+    604,
+    317,
+    0.893
+   ],
+   [
+    "12_figure-06_vouchers-d0-s10.jpg",
+    82,
+    119661,
+    604,
+    304,
+    0.893
+   ],
+   [
+    "12_figure-06_vouchers-d0-s11.jpg",
+    82,
+    144034,
+    604,
+    406,
+    0.893
+   ],
+   [
+    "12_figure-06_vouchers-d0-s12.jpg",
+    82,
+    92475,
+    604,
+    312,
+    0.893
+   ],
+   [
+    "12_figure-06_vouchers-d1-s13.jpg",
+    82,
+    275435,
+    623,
+    662,
+    0.926
+   ],
+   [
+    "12_figure-06_vouchers-d1-s14.jpg",
+    82,
+    255991,
+    647,
+    616,
+    0.926
+   ],
+   [
+    "12_figure-06_vouchers-d1-s15.jpg",
+    82,
+    240922,
+    633,
+    538,
+    0.926
+   ],
+   [
+    "12_figure-06_vouchers-d1-s16.jpg",
+    82,
+    111693,
+    611,
+    508,
+    0.893
+   ]
+  ],
+  "bvl-07-state-media-burst": [
+   [
+    "13_figure-07_state-media-burst-d0-s01.jpg",
+    82,
+    78789,
+    1919,
+    148,
+    0.926
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s02.jpg",
+    82,
+    56302,
+    2052,
+    116,
+    1.0
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s03.jpg",
+    82,
+    106452,
+    2072,
+    245,
+    1.0
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s04.jpg",
+    82,
+    98778,
+    2072,
+    264,
+    1.0
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s05.jpg",
+    82,
+    80864,
+    2068,
+    220,
+    1.0
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s06.jpg",
+    82,
+    45386,
+    2068,
+    124,
+    1.0
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s07.jpg",
+    82,
+    28082,
+    1841,
+    75,
+    1.0
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s08.jpg",
+    82,
+    62856,
+    1986,
+    152,
+    1.0
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s09.jpg",
+    82,
+    81008,
+    2052,
+    170,
+    1.0
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s10-1.jpg",
+    82,
+    138113,
+    1919,
+    300,
+    0.926
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s10-2.jpg",
+    66,
+    280738,
+    1919,
+    346,
+    0.926
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s11.jpg",
+    66,
+    293610,
+    1850,
+    484,
+    0.893
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s12-1.jpg",
+    82,
+    261366,
+    1231,
+    353,
+    0.893
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s12-2.jpg",
+    74,
+    268880,
+    1231,
+    449,
+    0.893
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s13-1.jpg",
+    82,
+    216848,
+    1228,
+    306,
+    0.893
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s13-2.jpg",
+    74,
+    290659,
+    1228,
+    481,
+    0.893
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s14.jpg",
+    82,
+    273785,
+    546,
+    802,
+    0.893
+   ],
+   [
+    "13_figure-07_state-media-burst-d0-s15.jpg",
+    82,
+    248080,
+    614,
+    720,
+    0.893
+   ],
+   [
+    "13_figure-07_state-media-burst-d1-s16-1.jpg",
+    82,
+    257690,
+    1933,
+    314,
+    0.933
+   ],
+   [
+    "13_figure-07_state-media-burst-d1-s16-2.jpg",
+    50,
+    304506,
+    1933,
+    314,
+    0.933
+   ],
+   [
+    "13_figure-07_state-media-burst-d1-s16-3.jpg",
+    82,
+    224394,
+    1933,
+    459,
+    0.933
+   ]
+  ],
+  "bvl-s3-the-companies": [
+   [
+    "14_chapter-III_the-companies-d0-s01.jpg",
+    82,
+    183797,
+    2061,
+    194,
+    1.0
+   ],
+   [
+    "14_chapter-III_the-companies-d1-s02.jpg",
+    82,
+    284669,
+    1232,
+    363,
+    0.694
+   ],
+   [
+    "14_chapter-III_the-companies-d1-s03.jpg",
+    82,
+    248139,
+    1550,
+    336,
+    0.862
+   ],
+   [
+    "14_chapter-III_the-companies-d1-s04.jpg",
+    82,
+    167138,
+    1196,
+    234,
+    0.694
+   ],
+   [
+    "14_chapter-III_the-companies-d1-s05.jpg",
+    82,
+    141390,
+    1535,
+    211,
+    0.862
+   ],
+   [
+    "14_chapter-III_the-companies-d1-s06.jpg",
+    82,
+    238375,
+    1378,
+    313,
+    0.758
+   ]
+  ],
+  "bvl-08-in-their-own-words": [
+   [
+    "15_figure-08_in-their-own-words-d0-s01.jpg",
+    82,
+    135866,
+    1966,
+    261,
+    0.962
+   ],
+   [
+    "15_figure-08_in-their-own-words-d0-s02.jpg",
+    82,
+    241312,
+    1823,
+    463,
+    0.893
+   ],
+   [
+    "15_figure-08_in-their-own-words-d0-s03.jpg",
+    82,
+    205418,
+    1825,
+    418,
+    0.893
+   ],
+   [
+    "15_figure-08_in-their-own-words-d0-s04.jpg",
+    82,
+    111979,
+    1817,
+    231,
+    0.893
+   ],
+   [
+    "15_figure-08_in-their-own-words-d0-s05.jpg",
+    82,
+    138596,
+    1769,
+    303,
+    0.893
+   ],
+   [
+    "15_figure-08_in-their-own-words-d0-s06.jpg",
+    82,
+    31647,
+    1716,
+    95,
+    0.926
+   ],
+   [
+    "15_figure-08_in-their-own-words-d0-s07.jpg",
+    82,
+    56938,
+    1531,
+    168,
+    0.833
+   ],
+   [
+    "15_figure-08_in-their-own-words-d0-s08.jpg",
+    82,
+    56127,
+    1566,
+    169,
+    0.822
+   ],
+   [
+    "15_figure-08_in-their-own-words-d0-s09.jpg",
+    82,
+    28740,
+    1716,
+    111,
+    0.926
+   ],
+   [
+    "15_figure-08_in-their-own-words-d0-s10.jpg",
+    82,
+    20182,
+    1638,
+    78,
+    0.926
+   ],
+   [
+    "15_figure-08_in-their-own-words-d0-s11.jpg",
+    82,
+    23207,
+    1598,
+    78,
+    0.926
+   ],
+   [
+    "15_figure-08_in-their-own-words-d0-s12.jpg",
+    82,
+    22018,
+    1529,
+    78,
+    0.926
+   ],
+   [
+    "15_figure-08_in-their-own-words-d0-s13.jpg",
+    82,
+    13854,
+    778,
+    78,
+    0.926
+   ],
+   [
+    "15_figure-08_in-their-own-words-d0-s14.jpg",
+    82,
+    16933,
+    1452,
+    47,
+    0.862
+   ],
+   [
+    "15_figure-08_in-their-own-words-d0-s15.jpg",
+    82,
+    37871,
+    1635,
+    60,
+    0.926
+   ]
+  ],
+  "bvl-09-who-trained-on-what": [
+   [
+    "16_figure-09_who-trained-on-what-d0-s01.jpg",
+    82,
+    202405,
+    1172,
+    332,
+    0.862
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s02.jpg",
+    82,
+    71674,
+    553,
+    321,
+    0.833
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s03.jpg",
+    58,
+    281805,
+    1750,
+    637,
+    0.845
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s04-1.jpg",
+    82,
+    275252,
+    1750,
+    418,
+    0.845
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s04-2.jpg",
+    82,
+    273996,
+    1750,
+    352,
+    0.845
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s05-1.jpg",
+    82,
+    187330,
+    1750,
+    237,
+    0.845
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s05-2.jpg",
+    66,
+    300143,
+    1750,
+    534,
+    0.845
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s06-1.jpg",
+    82,
+    294274,
+    1750,
+    392,
+    0.845
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s06-2.jpg",
+    82,
+    260079,
+    1750,
+    368,
+    0.845
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s07-1.jpg",
+    82,
+    293498,
+    1750,
+    354,
+    0.845
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s07-2.jpg",
+    66,
+    284196,
+    1750,
+    458,
+    0.845
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s08-1.jpg",
+    82,
+    278979,
+    1750,
+    349,
+    0.845
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s08-2.jpg",
+    82,
+    298526,
+    1750,
+    401,
+    0.845
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s08-3.jpg",
+    82,
+    123663,
+    1750,
+    134,
+    0.845
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s09-1.jpg",
+    58,
+    303163,
+    1660,
+    613,
+    0.801
+   ],
+   [
+    "16_figure-09_who-trained-on-what-d0-s09-2.jpg",
+    82,
+    289559,
+    1660,
+    330,
+    0.801
+   ]
+  ],
+  "bvl-10-offshore": [
+   [
+    "17_figure-10_offshore-d0-s01.jpg",
+    82,
+    234089,
+    1904,
+    331,
+    0.919
+   ],
+   [
+    "17_figure-10_offshore-d1-s02.jpg",
+    66,
+    284413,
+    1817,
+    567,
+    0.88
+   ],
+   [
+    "17_figure-10_offshore-d1-s03.jpg",
+    82,
+    165054,
+    1817,
+    204,
+    0.88
+   ],
+   [
+    "17_figure-10_offshore-d1-s04.jpg",
+    82,
+    190406,
+    1581,
+    528,
+    0.88
+   ],
+   [
+    "17_figure-10_offshore-d2-s05.jpg",
+    82,
+    255580,
+    1857,
+    239,
+    0.919
+   ]
+  ],
+  "bvl-s4-what-beijing-did": [
+   [
+    "18_chapter-IV_what-beijing-did-d0-s01.jpg",
+    82,
+    184291,
+    2061,
+    194,
+    1.0
+   ],
+   [
+    "18_chapter-IV_what-beijing-did-d1-s02.jpg",
+    82,
+    110681,
+    906,
+    335,
+    0.893
+   ],
+   [
+    "18_chapter-IV_what-beijing-did-d1-s03.jpg",
+    82,
+    288645,
+    869,
+    582,
+    0.862
+   ],
+   [
+    "18_chapter-IV_what-beijing-did-d1-s04.jpg",
+    82,
+    110608,
+    905,
+    299,
+    0.893
+   ],
+   [
+    "18_chapter-IV_what-beijing-did-d1-s05.jpg",
+    82,
+    162848,
+    777,
+    356,
+    0.758
+   ],
+   [
+    "18_chapter-IV_what-beijing-did-d1-s06.jpg",
+    82,
+    144886,
+    916,
+    335,
+    0.893
+   ],
+   [
+    "18_chapter-IV_what-beijing-did-d1-s07.jpg",
+    82,
+    196086,
+    950,
+    463,
+    0.926
+   ],
+   [
+    "18_chapter-IV_what-beijing-did-d1-s08.jpg",
+    82,
+    205162,
+    916,
+    462,
+    0.893
+   ]
+  ],
+  "bvl-11-who-inside-beijing": [
+   [
+    "19_figure-11_who-inside-beijing-d0-s01.jpg",
+    82,
+    22952,
+    1826,
+    55,
+    0.893
+   ],
+   [
+    "19_figure-11_who-inside-beijing-d0-s02.jpg",
+    82,
+    79120,
+    1890,
+    109,
+    0.919
+   ],
+   [
+    "19_figure-11_who-inside-beijing-d0-s03.jpg",
+    82,
+    38897,
+    1886,
+    74,
+    0.919
+   ],
+   [
+    "19_figure-11_who-inside-beijing-d0-s04.jpg",
+    82,
+    64752,
+    1889,
+    113,
+    0.919
+   ],
+   [
+    "19_figure-11_who-inside-beijing-d0-s05.jpg",
+    82,
+    70128,
+    1903,
+    126,
+    0.926
+   ],
+   [
+    "19_figure-11_who-inside-beijing-d0-s06.jpg",
+    82,
+    76905,
+    1889,
+    112,
+    0.919
+   ],
+   [
+    "19_figure-11_who-inside-beijing-d0-s07.jpg",
+    82,
+    53231,
+    1889,
+    103,
+    0.919
+   ],
+   [
+    "19_figure-11_who-inside-beijing-d0-s08.jpg",
+    82,
+    74255,
+    1900,
+    114,
+    0.926
+   ],
+   [
+    "19_figure-11_who-inside-beijing-d0-s09.jpg",
+    82,
+    41227,
+    1878,
+    81,
+    0.926
+   ],
+   [
+    "19_figure-11_who-inside-beijing-d0-s10.jpg",
+    82,
+    35091,
+    1878,
+    73,
+    0.926
+   ],
+   [
+    "19_figure-11_who-inside-beijing-d0-s11.jpg",
+    82,
+    120752,
+    1890,
+    231,
+    0.919
+   ],
+   [
+    "19_figure-11_who-inside-beijing-d0-s12.jpg",
+    82,
+    102602,
+    1867,
+    204,
+    0.919
+   ],
+   [
+    "19_figure-11_who-inside-beijing-d0-s13.jpg",
+    82,
+    207701,
+    1888,
+    320,
+    0.919
+   ],
+   [
+    "19_figure-11_who-inside-beijing-d0-s14.jpg",
+    82,
+    172180,
+    1837,
+    206,
+    0.926
+   ],
+   [
+    "19_figure-11_who-inside-beijing-d0-s15.jpg",
+    82,
+    13340,
+    1347,
+    46,
+    0.893
+   ]
+  ],
+  "bvl-12-how-strong": [
+   [
+    "20_figure-12_how-strong-d0-s01.jpg",
+    82,
+    132084,
+    1454,
+    175,
+    0.88
+   ],
+   [
+    "20_figure-12_how-strong-d0-s02.jpg",
+    82,
+    135208,
+    1781,
+    220,
+    0.88
+   ],
+   [
+    "20_figure-12_how-strong-d0-s03.jpg",
+    82,
+    67921,
+    1707,
+    122,
+    0.88
+   ],
+   [
+    "20_figure-12_how-strong-d0-s04.jpg",
+    82,
+    169049,
+    1484,
+    245,
+    0.88
+   ],
+   [
+    "20_figure-12_how-strong-d0-s05.jpg",
+    82,
+    217730,
+    1530,
+    409,
+    0.88
+   ],
+   [
+    "20_figure-12_how-strong-d0-s06.jpg",
+    82,
+    257634,
+    1726,
+    337,
+    0.88
+   ],
+   [
+    "20_figure-12_how-strong-d0-s07.jpg",
+    82,
+    118073,
+    1657,
+    203,
+    0.88
+   ],
+   [
+    "20_figure-12_how-strong-d0-s08.jpg",
+    82,
+    100464,
+    1904,
+    182,
+    0.919
+   ],
+   [
+    "20_figure-12_how-strong-d0-s09.jpg",
+    82,
+    76929,
+    1854,
+    139,
+    0.919
+   ],
+   [
+    "20_figure-12_how-strong-d0-s10.jpg",
+    74,
+    282954,
+    1904,
+    697,
+    0.919
+   ],
+   [
+    "20_figure-12_how-strong-d0-s11.jpg",
+    82,
+    14755,
+    1380,
+    48,
+    0.926
+   ]
+  ],
+  "bvl-13-nvidia-in-its-own-words": [
+   [
+    "21_figure-13_nvidia-in-its-own-words-d0-s01.jpg",
+    82,
+    64936,
+    1873,
+    100,
+    0.926
+   ],
+   [
+    "21_figure-13_nvidia-in-its-own-words-d0-s02.jpg",
+    82,
+    23867,
+    753,
+    72,
+    0.781
+   ],
+   [
+    "21_figure-13_nvidia-in-its-own-words-d0-s03.jpg",
+    82,
+    81706,
+    1557,
+    90,
+    0.772
+   ],
+   [
+    "21_figure-13_nvidia-in-its-own-words-d0-s04.jpg",
+    82,
+    48129,
+    1599,
+    78,
+    0.772
+   ],
+   [
+    "21_figure-13_nvidia-in-its-own-words-d0-s05.jpg",
+    82,
+    94935,
+    1554,
+    165,
+    0.772
+   ],
+   [
+    "21_figure-13_nvidia-in-its-own-words-d0-s06.jpg",
+    82,
+    143512,
+    1574,
+    204,
+    0.772
+   ],
+   [
+    "21_figure-13_nvidia-in-its-own-words-d0-s07.jpg",
+    82,
+    114974,
+    1599,
+    147,
+    0.772
+   ],
+   [
+    "21_figure-13_nvidia-in-its-own-words-d0-s08.jpg",
+    82,
+    164996,
+    1599,
+    262,
+    0.772
+   ],
+   [
+    "21_figure-13_nvidia-in-its-own-words-d0-s09.jpg",
+    82,
+    82678,
+    1599,
+    113,
+    0.772
+   ],
+   [
+    "21_figure-13_nvidia-in-its-own-words-d0-s10.jpg",
+    82,
+    211266,
+    1596,
+    314,
+    0.772
+   ],
+   [
+    "21_figure-13_nvidia-in-its-own-words-d0-s11.jpg",
+    82,
+    184614,
+    1671,
+    252,
+    0.806
+   ]
+  ],
+  "bvl-s5-the-numbers": [
+   [
+    "22_chapter-V_the-numbers-d0-s01.jpg",
+    82,
+    183781,
+    2061,
+    194,
+    1.0
+   ],
+   [
+    "22_chapter-V_the-numbers-d1-s02.jpg",
+    74,
+    282072,
+    1388,
+    637,
+    0.806
+   ],
+   [
+    "22_chapter-V_the-numbers-d1-s03.jpg",
+    82,
+    172522,
+    1563,
+    246,
+    0.893
+   ],
+   [
+    "22_chapter-V_the-numbers-d1-s04.jpg",
+    82,
+    183592,
+    1439,
+    270,
+    0.806
+   ],
+   [
+    "22_chapter-V_the-numbers-d1-s05.jpg",
+    82,
+    164980,
+    1509,
+    222,
+    0.862
+   ],
+   [
+    "22_chapter-V_the-numbers-d1-s06.jpg",
+    82,
+    101253,
+    1584,
+    215,
+    0.893
+   ],
+   [
+    "22_chapter-V_the-numbers-d1-s07.jpg",
+    82,
+    198651,
+    1482,
+    367,
+    0.833
+   ]
+  ],
+  "bvl-14-china-revenue": [
+   [
+    "23_figure-14_china-revenue-d0-s01.jpg",
+    82,
+    198157,
+    2056,
+    321,
+    0.992
+   ],
+   [
+    "23_figure-14_china-revenue-d0-s02.jpg",
+    82,
+    99640,
+    1919,
+    253,
+    0.926
+   ],
+   [
+    "23_figure-14_china-revenue-d0-s03.jpg",
+    58,
+    286476,
+    1824,
+    843,
+    0.88
+   ],
+   [
+    "23_figure-14_china-revenue-d1-s04.jpg",
+    82,
+    62738,
+    946,
+    264,
+    0.926
+   ]
+  ],
+  "bvl-16-washingtons-table": [
+   [
+    "24_figure-16_washingtons-table-d0-s01.jpg",
+    82,
+    79412,
+    1992,
+    160,
+    0.962
+   ],
+   [
+    "24_figure-16_washingtons-table-d0-s02.jpg",
+    82,
+    272110,
+    1904,
+    460,
+    0.919
+   ],
+   [
+    "24_figure-16_washingtons-table-d0-s03.jpg",
+    82,
+    155335,
+    1887,
+    333,
+    0.919
+   ],
+   [
+    "24_figure-16_washingtons-table-d0-s04.jpg",
+    82,
+    40060,
+    1992,
+    124,
+    1.0
+   ],
+   [
+    "24_figure-16_washingtons-table-d0-s05.jpg",
+    82,
+    190942,
+    1831,
+    514,
+    0.919
+   ],
+   [
+    "24_figure-16_washingtons-table-d0-s06.jpg",
+    82,
+    89233,
+    1826,
+    189,
+    0.926
+   ]
+  ],
+  "bvl-18-share-and-rise": [
+   [
+    "25_figure-18_share-and-rise-d0-s01.jpg",
+    82,
+    74874,
+    1018,
+    195,
+    0.833
+   ],
+   [
+    "25_figure-18_share-and-rise-d0-s02.jpg",
+    82,
+    75035,
+    1727,
+    126,
+    0.833
+   ],
+   [
+    "25_figure-18_share-and-rise-d0-s03.jpg",
+    82,
+    99156,
+    1727,
+    151,
+    0.833
+   ],
+   [
+    "25_figure-18_share-and-rise-d0-s04.jpg",
+    82,
+    208097,
+    1029,
+    546,
+    0.833
+   ],
+   [
+    "25_figure-18_share-and-rise-d0-s05.jpg",
+    82,
+    51459,
+    745,
+    144,
+    0.893
+   ],
+   [
+    "25_figure-18_share-and-rise-d0-s06.jpg",
+    82,
+    60792,
+    719,
+    147,
+    0.862
+   ],
+   [
+    "25_figure-18_share-and-rise-d0-s07.jpg",
+    82,
+    104050,
+    1698,
+    238,
+    0.926
+   ],
+   [
+    "25_figure-18_share-and-rise-d0-s08.jpg",
+    82,
+    197279,
+    1919,
+    409,
+    0.926
+   ]
+  ],
+  "bvl-19-customs": [
+   [
+    "26_figure-19_customs-d0-s01-1.jpg",
+    66,
+    281745,
+    2072,
+    460,
+    1.0
+   ],
+   [
+    "26_figure-19_customs-d0-s01-2.jpg",
+    82,
+    280141,
+    2072,
+    382,
+    1.0
+   ],
+   [
+    "26_figure-19_customs-d0-s02.jpg",
+    82,
+    87625,
+    631,
+    365,
+    0.926
+   ],
+   [
+    "26_figure-19_customs-d0-s03.jpg",
+    82,
+    100110,
+    705,
+    375,
+    1.0
+   ],
+   [
+    "26_figure-19_customs-d0-s04.jpg",
+    82,
+    85314,
+    631,
+    365,
+    0.926
+   ],
+   [
+    "26_figure-19_customs-d1-s05.jpg",
+    82,
+    112541,
+    621,
+    228,
+    0.862
+   ],
+   [
+    "26_figure-19_customs-d1-s06.jpg",
+    82,
+    104613,
+    1184,
+    276,
+    0.893
+   ]
+  ],
+  "bvl-s6-how-it-is-read": [
+   [
+    "27_chapter-VI_how-it-is-read-d0-s01.jpg",
+    82,
+    182061,
+    2061,
+    194,
+    1.0
+   ],
+   [
+    "27_chapter-VI_how-it-is-read-d1-s02.jpg",
+    82,
+    176638,
+    1767,
+    230,
+    0.893
+   ],
+   [
+    "27_chapter-VI_how-it-is-read-d1-s03.jpg",
+    82,
+    231767,
+    1792,
+    345,
+    0.893
+   ],
+   [
+    "27_chapter-VI_how-it-is-read-d1-s04.jpg",
+    66,
+    296656,
+    1727,
+    433,
+    0.833
+   ],
+   [
+    "27_chapter-VI_how-it-is-read-d1-s05.jpg",
+    82,
+    256330,
+    1428,
+    325,
+    0.694
+   ],
+   [
+    "27_chapter-VI_how-it-is-read-d1-s06-1.jpg",
+    66,
+    268313,
+    1833,
+    426,
+    0.893
+   ],
+   [
+    "27_chapter-VI_how-it-is-read-d1-s06-2.jpg",
+    82,
+    262398,
+    1833,
+    364,
+    0.893
+   ],
+   [
+    "27_chapter-VI_how-it-is-read-d1-s06-3.jpg",
+    58,
+    281480,
+    1833,
+    359,
+    0.893
+   ]
+  ],
+  "bvl-15-talks-and-acts": [
+   [
+    "28_figure-15_talks-and-acts-d0-s01.jpg",
+    82,
+    31004,
+    1633,
+    47,
+    0.926
+   ],
+   [
+    "28_figure-15_talks-and-acts-d0-s02.jpg",
+    82,
+    253562,
+    1904,
+    392,
+    0.919
+   ],
+   [
+    "28_figure-15_talks-and-acts-d0-s03.jpg",
+    82,
+    150305,
+    1954,
+    211,
+    0.977
+   ],
+   [
+    "28_figure-15_talks-and-acts-d0-s04.jpg",
+    82,
+    160993,
+    1763,
+    309,
+    0.919
+   ],
+   [
+    "28_figure-15_talks-and-acts-d1-s05.jpg",
+    82,
+    29490,
+    550,
+    188,
+    0.947
+   ],
+   [
+    "28_figure-15_talks-and-acts-d1-s06.jpg",
+    82,
+    126731,
+    1335,
+    201,
+    0.947
+   ],
+   [
+    "28_figure-15_talks-and-acts-d2-s07.jpg",
+    82,
+    66878,
+    779,
+    234,
+    0.862
+   ]
+  ],
+  "bvl-21-washington-reads-beijing": [
+   [
+    "29_figure-21_washington-reads-beijing-d0-s01.jpg",
+    82,
+    152189,
+    1117,
+    348,
+    0.856
+   ],
+   [
+    "29_figure-21_washington-reads-beijing-d0-s02.jpg",
+    82,
+    143710,
+    904,
+    379,
+    0.856
+   ],
+   [
+    "29_figure-21_washington-reads-beijing-d0-s03.jpg",
+    82,
+    128123,
+    1501,
+    316,
+    0.856
+   ],
+   [
+    "29_figure-21_washington-reads-beijing-d0-s04.jpg",
+    82,
+    193683,
+    980,
+    507,
+    0.856
+   ],
+   [
+    "29_figure-21_washington-reads-beijing-d0-s05.jpg",
+    82,
+    134870,
+    1391,
+    329,
+    0.856
+   ],
+   [
+    "29_figure-21_washington-reads-beijing-d0-s06.jpg",
+    82,
+    30666,
+    395,
+    126,
+    0.856
+   ],
+   [
+    "29_figure-21_washington-reads-beijing-d0-s07.jpg",
+    82,
+    38480,
+    396,
+    142,
+    0.856
+   ],
+   [
+    "29_figure-21_washington-reads-beijing-d0-s08.jpg",
+    82,
+    54796,
+    636,
+    181,
+    0.856
+   ],
+   [
+    "29_figure-21_washington-reads-beijing-d0-s09.jpg",
+    82,
+    58820,
+    557,
+    205,
+    0.856
+   ]
+  ],
+  "bvl-22-two-pushes": [
+   [
+    "30_figure-22_two-pushes-d0-s01.jpg",
+    82,
+    51842,
+    1015,
+    85,
+    0.61
+   ],
+   [
+    "30_figure-22_two-pushes-d0-s02.jpg",
+    82,
+    25437,
+    1784,
+    52,
+    0.862
+   ],
+   [
+    "30_figure-22_two-pushes-d0-s03.jpg",
+    82,
+    106370,
+    1750,
+    141,
+    0.845
+   ],
+   [
+    "30_figure-22_two-pushes-d0-s04.jpg",
+    82,
+    76356,
+    1739,
+    121,
+    0.845
+   ],
+   [
+    "30_figure-22_two-pushes-d0-s05.jpg",
+    82,
+    72884,
+    1750,
+    127,
+    0.845
+   ],
+   [
+    "30_figure-22_two-pushes-d0-s06.jpg",
+    82,
+    214972,
+    1733,
+    299,
+    0.845
+   ],
+   [
+    "30_figure-22_two-pushes-d0-s07.jpg",
+    82,
+    168232,
+    1750,
+    257,
+    0.845
+   ],
+   [
+    "30_figure-22_two-pushes-d0-s08.jpg",
+    82,
+    84628,
+    1750,
+    127,
+    0.845
+   ],
+   [
+    "30_figure-22_two-pushes-d0-s09-1.jpg",
+    58,
+    286913,
+    1786,
+    491,
+    0.862
+   ],
+   [
+    "30_figure-22_two-pushes-d0-s09-2.jpg",
+    82,
+    116831,
+    1786,
+    261,
+    0.862
+   ]
+  ],
+  "bvl-23-evidence-map": [
+   [
+    "31_figure-23_evidence-map-d0-s01.jpg",
+    74,
+    259945,
+    1919,
+    452,
+    0.926
+   ],
+   [
+    "31_figure-23_evidence-map-d0-s02.jpg",
+    82,
+    58506,
+    1671,
+    97,
+    0.806
+   ],
+   [
+    "31_figure-23_evidence-map-d0-s03.jpg",
+    82,
+    237166,
+    1671,
+    459,
+    0.806
+   ],
+   [
+    "31_figure-23_evidence-map-d0-s04.jpg",
+    82,
+    277033,
+    1671,
+    457,
+    0.806
+   ],
+   [
+    "31_figure-23_evidence-map-d0-s05.jpg",
+    82,
+    190551,
+    1671,
+    354,
+    0.806
+   ],
+   [
+    "31_figure-23_evidence-map-d0-s06.jpg",
+    74,
+    292893,
+    1671,
+    651,
+    0.806
+   ],
+   [
+    "31_figure-23_evidence-map-d0-s07.jpg",
+    82,
+    127939,
+    1671,
+    229,
+    0.806
+   ],
+   [
+    "31_figure-23_evidence-map-d0-s08.jpg",
+    58,
+    281204,
+    1671,
+    734,
+    0.806
+   ]
+  ],
+  "bvl-24-luckeys-56-seconds": [
+   [
+    "32_figure-24_luckeys-56-seconds-d0-s01-1.jpg",
+    82,
+    251096,
+    1774,
+    360,
+    0.856
+   ],
+   [
+    "32_figure-24_luckeys-56-seconds-d0-s01-2.jpg",
+    50,
+    302350,
+    1774,
+    542,
+    0.856
+   ],
+   [
+    "32_figure-24_luckeys-56-seconds-d1-s02-1.jpg",
+    82,
+    221097,
+    1947,
+    306,
+    0.94
+   ],
+   [
+    "32_figure-24_luckeys-56-seconds-d1-s02-2.jpg",
+    66,
+    303093,
+    1947,
+    421,
+    0.94
+   ]
+  ],
+  "bvl-26-the-case-against": [
+   [
+    "33_figure-26_the-case-against-d0-s01.jpg",
+    82,
+    76655,
+    1671,
+    129,
+    0.806
+   ],
+   [
+    "33_figure-26_the-case-against-d0-s02.jpg",
+    82,
+    103061,
+    1494,
+    167,
+    0.817
+   ],
+   [
+    "33_figure-26_the-case-against-d0-s03.jpg",
+    82,
+    66620,
+    1560,
+    90,
+    0.817
+   ],
+   [
+    "33_figure-26_the-case-against-d0-s04.jpg",
+    82,
+    161123,
+    1560,
+    222,
+    0.817
+   ],
+   [
+    "33_figure-26_the-case-against-d0-s05.jpg",
+    82,
+    83181,
+    1479,
+    107,
+    0.781
+   ],
+   [
+    "33_figure-26_the-case-against-d0-s06.jpg",
+    82,
+    95435,
+    1436,
+    127,
+    0.817
+   ],
+   [
+    "33_figure-26_the-case-against-d0-s07.jpg",
+    82,
+    63349,
+    1491,
+    102,
+    0.781
+   ],
+   [
+    "33_figure-26_the-case-against-d0-s08.jpg",
+    82,
+    80484,
+    1534,
+    118,
+    0.817
+   ],
+   [
+    "33_figure-26_the-case-against-d0-s09.jpg",
+    82,
+    62543,
+    1428,
+    128,
+    0.753
+   ],
+   [
+    "33_figure-26_the-case-against-d0-s10.jpg",
+    82,
+    101773,
+    1420,
+    151,
+    0.753
+   ],
+   [
+    "33_figure-26_the-case-against-d0-s11.jpg",
+    82,
+    92794,
+    1428,
+    128,
+    0.753
+   ],
+   [
+    "33_figure-26_the-case-against-d0-s12.jpg",
+    82,
+    102210,
+    989,
+    128,
+    0.55
+   ]
+  ],
+  "bvl-25-the-sentence": [
+   [
+    "34_figure-25_the-sentence-d0-s01.jpg",
+    82,
+    68169,
+    712,
+    176,
+    0.868
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s02.jpg",
+    82,
+    29185,
+    357,
+    130,
+    0.868
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s03.jpg",
+    82,
+    15420,
+    340,
+    97,
+    0.868
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s04.jpg",
+    82,
+    11697,
+    297,
+    84,
+    0.714
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s05-1.jpg",
+    82,
+    267251,
+    1639,
+    323,
+    0.791
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s05-2.jpg",
+    74,
+    276214,
+    1639,
+    395,
+    0.791
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s06.jpg",
+    82,
+    210056,
+    1639,
+    205,
+    0.791
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s07.jpg",
+    82,
+    224638,
+    1639,
+    315,
+    0.791
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s08.jpg",
+    82,
+    251556,
+    1639,
+    281,
+    0.791
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s09.jpg",
+    82,
+    126754,
+    1634,
+    156,
+    0.791
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s10.jpg",
+    82,
+    262071,
+    1639,
+    308,
+    0.791
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s11.jpg",
+    82,
+    60967,
+    1547,
+    115,
+    0.762
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s12.jpg",
+    82,
+    100364,
+    1470,
+    158,
+    0.71
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s13.jpg",
+    82,
+    21880,
+    421,
+    86,
+    0.71
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s14.jpg",
+    82,
+    34669,
+    701,
+    86,
+    0.71
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s15.jpg",
+    82,
+    40351,
+    444,
+    188,
+    0.55
+   ],
+   [
+    "34_figure-25_the-sentence-d0-s16.jpg",
+    82,
+    58513,
+    715,
+    164,
+    0.71
+   ]
+  ]
+ }
+}
