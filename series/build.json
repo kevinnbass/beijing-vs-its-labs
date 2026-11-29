@@ -1,5 +1,5 @@
 {
- "made_utc": "2026-11-28T22:24:40Z",
+ "made_utc": "2026-11-28T23:46:50Z",
  "note": "sha256 of each image's inputs (the figure page, its tagged page, PNG and JPG) and of the page image; a later build lends what has not changed",
  "images": [
   {
@@ -193,12 +193,12 @@
    "stem": "bvl-s4-what-beijing-did",
    "position": 18,
    "page": "18_chapter-IV_what-beijing-did.html",
-   "html": "c0eae5fddf0368cc6201941ce833bae3395f9243fda922170973aff10f659d2f",
-   "nav": "15308e9069d253f900b2d63bb408be7bfec0b7b78a30d0723b2df80f18f61cf7",
-   "png": "3b75c5a28ae3052c2ae9e2a6e9298faa7dab6695d8fd79624b42fd9179ced8b3",
-   "jpg": "4207eca20df19c5e0cd7c6820385de1f9abdf6f3d3c93add791756950cc5cef5",
+   "html": "82f30ea897b0418f9dd6da94866de1a0e0ca845893021f4c9e22b2a4cf9aea8c",
+   "nav": "a4868e625e7b7de5bcc4720c6ece31fe24d3385de98b94684f17d7678049a8d8",
+   "png": "39bf40864e077358a576c7c507f584e6faf046d8f330c77c0ae09f89128b0d15",
+   "jpg": "a392a9829b59d931c482fbab410c531271b0933ac63a0d64a735324258b90b1f",
    "geom": "g1",
-   "display": "bd7f78551967cc9f50fea8f280ecf0dbe4f1babda89ccc1c9c124f244c5b774c"
+   "display": "a837b3e027ef1f032a3142bfc05ded26274d22073e096706373fd9193fb293ac"
   },
   {
    "stem": "bvl-11-who-inside-beijing",

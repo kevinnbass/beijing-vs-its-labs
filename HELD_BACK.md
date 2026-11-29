@@ -16,9 +16,9 @@ The 34 images are in `series/` as their public edition was built: each image as 
 
 - The local viewer's reader pages: they show the text of saved articles round each passage an image rests on. 8692 files.
 - The scripts that build the series: their own checks hold, word for word, the names and phrases the images must not print, so publishing them would print what the images leave out. 41 scripts (and 408 earlier copies of them).
-- The series' working notes and data tables: instructions to the builders, decisions on wording, notes of each stage of revision, records of the edits to the argument and the figure, records of each check of a page by eye, and the tables the figures are drawn from. 63316 files.
+- The series' working notes and data tables: instructions to the builders, decisions on wording, notes of each stage of revision, records of the edits to the argument and the figure, records of each check of a page by eye, and the tables the figures are drawn from. 64749 files.
 - The figure pages and pictures the series is drawn from, and the local atlas pages that link them to the reader pages. 240 files.
-- Earlier builds of the public edition. 4218 files.
+- Earlier builds of the public edition. 4560 files.
 
 The saved copies of press articles were never part of this repository: `sources.csv` gives each one's address and hash.
 
