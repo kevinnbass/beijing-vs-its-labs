@@ -12,7 +12,7 @@ FILES
   records.tsv      the same 62 records, tab-separated (no field holds a tab or a line break)
   references.csv   the 643 sources of the argument (ARGUMENT_referenced.md), 8 columns
   quotes.tsv       saved id and the source's own words for each record: the input of the quotation check
-  tables/          44 plain tables copied from the project's tables folder (listed at the end)
+  tables/          45 plain tables copied from the project's tables folder (listed at the end)
   build.py         the script
 
 COLUMNS OF records.csv AND records.tsv
@@ -94,9 +94,9 @@ READ WITH CARE
   OFFICIAL_RECORD.md and TIER2_REPORTING.md.
 
 PLAIN TABLES (tables/)
-  These 44 tables were made from Nov 23 to Nov 26, 2026 by the AI agents that did the project's research, each from
+  These 45 tables were made from Nov 23 to Nov 26, 2026 by the AI agents that did the project's research, each from
   saved pages, and are the project's own (the folder tables/ beside the argument). They are copied here so that the
-  record can be read in a spreadsheet. All 44 are byte for byte the project's tables (build.py compares each copy's
+  record can be read in a spreadsheet. All 45 are byte for byte the project's tables (build.py compares each copy's
   sha256 with the project's after writing; each is given below). Nothing in them is changed here. Their quotations were
   checked by the agents who made them, not again here.
   The tables were made before the present version of the argument: a table can cite a saved copy that the project, or
@@ -167,6 +167,10 @@ PLAIN TABLES (tables/)
       What it is: Counts of eighteen words (home-made, chip, Nvidia, three share words and others) in 54 texts that the Ministry of Industry and Information Technology published on computing, AI, electronics and telecom, 2023 to 2026, one row per saved text.
       Columns: saved_id, chars, 国产_not_国产业, 自主可控, 安全可靠, 芯片, 算力芯片, 国产算力, 国产化, 本国产品, 信创, 英伟达, 替代, 不低于, 比例, %, ％, 算力, 安全, 占比
       Copy: byte for byte the project's table (sha256 03ffaa488b2752b59d644347291c5b490b150a1e72a6126bb1317d4e0b355497).
+  tables/mofcom_announcements_read.tsv   206 rows, 8 columns
+      What it is: The commerce ministry's own yearly lists of its announcements for 2024, 2025 and 2026 as its site showed them on Nov 29, 2026, one row an entry: each announcement's saved copy, the words of chips, processors, computers and servers and the words of a temporary measure or an import ban, limit, stop or licence that a search found in its text, and for each page with a goods word what the page is; the two controls that show the search could find a hit are rows of the table.
+      Columns: saved_id, list_year, date_listed, title_as_listed, address, goods_words_found, measure_words_found, what_it_is
+      Copy: byte for byte the project's table (sha256 1543a3ae3b1a71518690a0944ab46a271e833e62f2947dfdc4543926a5175f70).
   tables/numbers_first_reports.tsv   23 rows, 6 columns
       What it is: The numbers in the story: who first reported each among the saved pages, and how later reports changed it. In a column's name, the ledger is the project's ledger of numbers (the numbers ledger among the project's outputs).
       Columns (one to a line, since some names hold commas):

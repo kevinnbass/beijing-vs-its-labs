@@ -201,8 +201,9 @@ CELL_FIX = {}      # round 11 (core batch 13b, Nov 26, 2026): every entry of rou
 # Round 20 (core batch 18, Nov 27, 2026; helper O1 of session 7c8801b4): the batch put a saved id in brackets in twelve places (eleven
 # after a quotation) of six rows of tables/local_vouchers_more.tsv (rows B18-W1-P03, -P06, -P09, -P10, -P13, -P17, -P22, -P23). This page prints no
 # saved id in a cell's prose (the round-10 stop below), so each is shown without its id; the row's saved ids stay on the line, and each of the
-# eleven quotations was found in its saved copy by cn_has.py (11 of 11) before this was written. For the session: the same removal in the table
-# (or a ruling that the table keeps them), after which these entries stop the build and come out.
+# eleven quotations was found in its saved copy by cn_has.py (11 of 11) before this was written. RULED Nov 28, 2026 (core batch 20; the owner's
+# to overrule): the table KEEPS its bracketed saved ids (an id says which saved copy holds the quoted words), so these entries STAND as this
+# page's rendering of those cells; they are not waiting for a change of the table.
 CELL_FIX.update({
     ('local_vouchers_more.tsv', 73): [('copy', ' [cn-w18-w1-90-1]', '')],
     ('local_vouchers_more.tsv', 108): [('copy', ' [cn-ga31-vcityeastp2-2]', ''), ('date', ' [cn-ga31-vcityeastp2-2]', '')],
@@ -213,8 +214,8 @@ CELL_FIX.update({
 })
 # Round 21 (core batch 19, Nov 28, 2026; helper O3 of session 7c8801b4): the batch's cells point from one row to another by the table's
 # own row names ("row B228"), working words this page does not print (WORKING). Each is shown as plain words; every row named is a line of
-# this page (checked after the build: its document's name stands on the page). For the session: the same words in the table (or a ruling
-# that the table keeps its row names), after which these entries stop the build and come out.
+# this page (checked after the build: its document's name stands on the page). RULED Nov 28, 2026 (core batch 20; the owner's to overrule):
+# the table KEEPS its row names (its own header names rows by number), so these entries STAND as this page's rendering of those cells.
 CELL_FIX.update({
     ('local_vouchers_more.tsv', 159): [('document', 'the measures themselves are row B228, held in a full copy', 'the measures themselves have their own line on this page, held in a full copy'),
                                        ('copy', 'are row B228, in a full copy on 中国投资事务网', 'have their own line on this page, in a full copy on 中国投资事务网')],

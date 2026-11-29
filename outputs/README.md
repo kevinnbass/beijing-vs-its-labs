@@ -1,6 +1,6 @@
 # The 46 outputs
 
-Draft by Claude, Anthropic's model. First made public Nov 23, 2026; this version assembled Nov 28, 2026 (UTC). Each line: number, name, state, the file to open, and one line on what it is and its limit.
+Draft by Claude, Anthropic's model. First made public Nov 23, 2026; this version assembled Nov 29, 2026 (UTC). Each line: number, name, state, the file to open, and one line on what it is and its limit.
 On GitHub a page (.html) shows as source code: open it from the same list on the project's site, https://kevinnbass.github.io/beijing-vs-its-labs/everything.html, or download the file, or its folder, and open it in a browser.
 
 The series of 34 images that leads through the argument is in [../series/](../series/), and on the site at https://kevinnbass.github.io/beijing-vs-its-labs/.
@@ -45,7 +45,7 @@ The series of 34 images that leads through the argument is in [../series/](../se
 27. **The numbers ledger** (made). The numbers that bear on the question, each with who said it, when, on whose word, and what updates it; with Washington's licence table by status and Nvidia's revenue from direct customers headquartered in China and Hong Kong, by quarter. File: [numbers_ledger.html](A3_reference_pages/27_numbers_ledger/numbers_ledger.html)
 28. **The policy documents, searchable** (made). The 103 lines of a list of policy leads (on 83 saved pages), each with what a check of its saved copy found, and 266 lines from the project's tables: the 31 provincial-level governments, and 235 rows of its tables of local voucher and subsidy rules, each marked as in the project's count or not; with a search box. Two voucher rows are left out: their saved copies have no text layer. File: [policy_documents.html](A3_reference_pages/28_policy_documents/policy_documents.html)
 29. **The key Chinese passages side by side** (made). Original and our English for 61 passages, all taken from the argument; the English is the argument's own wherever it gives one. No native reader has checked it. File: [chinese_passages.html](A3_reference_pages/29_chinese_passages/chinese_passages.html)
-30. **The record as table files** (made). records.csv and records.tsv (62 records), references.csv (643 sources) and copies of the 44 plain tables of the project's tables folder, beside the README. File: [README.txt](A3_reference_pages/30_record_tables/README.txt)
+30. **The record as table files** (made). records.csv and records.tsv (62 records), references.csv (643 sources) and copies of the 45 plain tables of the project's tables folder, beside the README. File: [README.txt](A3_reference_pages/30_record_tables/README.txt)
 31. **A source repository** (made). This repository: the argument, the figure, the evidence files, the tables, the scripts, and the address and hash of every saved source but one (see HELD_BACK.md); the saved text of government documents only. File: [README.md](../README.md)
 32. **A page that is kept up to date** (made). The record newest first, with a dated log; a small command adds a record and refuses words not in the saved copy. File: [tracker.html](A9_repository_and_tracker/32_tracker/tracker.html)
 33. **The timeline as plain text** (made). The figure's 62 records as a dated list for pasting; timeline.md beside it is the same list. File: [timeline.txt](A1_writing_short/33_timeline_plain_text/timeline.txt)
