@@ -1,6 +1,6 @@
 # The 46 outputs
 
-Draft by Claude, Anthropic's model. First made public Nov 23, 2026; this version assembled Nov 29, 2026 (UTC). Each line: number, name, state, the file to open, and one line on what it is and its limit.
+Draft by Claude, Anthropic's model. First made public Nov 23, 2026; this version assembled Dec 1, 2026 (UTC). Each line: number, name, state, the file to open, and one line on what it is and its limit.
 On GitHub a page (.html) shows as source code: open it from the same list on the project's site, https://kevinnbass.github.io/beijing-vs-its-labs/everything.html, or download the file, or its folder, and open it in a browser.
 
 The series of 34 images that leads through the argument is in [../series/](../series/), and on the site at https://kevinnbass.github.io/beijing-vs-its-labs/.
