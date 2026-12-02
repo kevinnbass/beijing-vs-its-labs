@@ -10,9 +10,9 @@ choose UTF-8, or the Chinese will not show correctly.
 FILES
   records.csv      62 dated records, 18 columns, comma-separated
   records.tsv      the same 62 records, tab-separated (no field holds a tab or a line break)
-  references.csv   the 643 sources of the argument (ARGUMENT_referenced.md), 8 columns
+  references.csv   the 644 sources of the argument (ARGUMENT_referenced.md), 8 columns
   quotes.tsv       saved id and the source's own words for each record: the input of the quotation check
-  tables/          45 plain tables copied from the project's tables folder (listed at the end)
+  tables/          48 plain tables copied from the project's tables folder (listed at the end)
   build.py         the script
 
 COLUMNS OF records.csv AND records.tsv
@@ -43,7 +43,7 @@ COLUMNS OF records.csv AND records.tsv
   also_address   the address of that second source
 
 COLUMNS OF references.csv
-  number         the reference number in ARGUMENT_referenced.md, 1 to 643
+  number         the reference number in ARGUMENT_referenced.md, 1 to 644
   kind           one of: DOC, OFF, FIL, REC, PRESS, COUNT, CLIP, PUB, NAMED, ACCT, NOTICE
   kind_meaning   what each kind means, in the words that begin each reference of the argument's reference list:
                  DOC: Chinese state document
@@ -68,8 +68,8 @@ COUNTS (taken from the files by build.py, not typed)
   Records: 62. About Beijing, away from Nvidia: 25. About Beijing, toward Nvidia: 13.
   About the companies, toward Nvidia: 14. About the companies, away from Nvidia: 10.
   By kind: doc 22, rec 14, press 26. So 36 records are on the record and 26 are press reports citing unnamed people.
-  References: 643. DOC 180, OFF 80, FIL 108, REC 68, PRESS 81, COUNT 8, CLIP 9, PUB 44, NAMED 2, ACCT 14, NOTICE 49.
-  On the record: 545. Press reports citing unnamed people, counts, captions or machine transcripts: 98.
+  References: 644. DOC 181, OFF 80, FIL 108, REC 68, PRESS 81, COUNT 8, CLIP 9, PUB 44, NAMED 2, ACCT 14, NOTICE 49.
+  On the record: 546. Press reports citing unnamed people, counts, captions or machine transcripts: 98.
 
 CHECKS THE SCRIPT MADE BEFORE WRITING
   The two figure files hold the same 62 records, one to one, with the same line of ours.
@@ -94,9 +94,9 @@ READ WITH CARE
   OFFICIAL_RECORD.md and TIER2_REPORTING.md.
 
 PLAIN TABLES (tables/)
-  These 45 tables were made from Nov 23 to Nov 26, 2026 by the AI agents that did the project's research, each from
+  These 48 tables were made from Nov 23 to Dec 1, 2026 by the AI agents that did the project's research, each from
   saved pages, and are the project's own (the folder tables/ beside the argument). They are copied here so that the
-  record can be read in a spreadsheet. All 45 are byte for byte the project's tables (build.py compares each copy's
+  record can be read in a spreadsheet. All 48 are byte for byte the project's tables (build.py compares each copy's
   sha256 with the project's after writing; each is given below). Nothing in them is changed here. Their quotations were
   checked by the agents who made them, not again here.
   The tables were made before the present version of the argument: a table can cite a saved copy that the project, or
@@ -110,19 +110,23 @@ PLAIN TABLES (tables/)
   tables/carriers_own_notices.tsv   120 rows, 11 columns
       What it is: What the state telecom carriers' own notices, and others' accounts of the same purchases, say about the chips in the carriers' purchases of AI computing, 2023 to November 2026: each page classed by who states it, with counts of chip words on the page. Column first_reading_verdict gives a first reading's verdict on each finding, supported or partly, and the last column, claim_as_read, the finding as read, with that reading's correction where the verdict is partly.
       Columns: search_list_line, saved_id, date, who_states, first_reading_verdict, first_reading_quote_found_by_script, nvidia_words_on_page, homemade_words_on_page, ecosystem_labels, origin_clause, claim_as_read (the first reading's correction where partly)
-      Copy: byte for byte the project's table (sha256 06a05c8bb80802cb533a3cdd538f53e9ddc5151700f493dfacdd327bc49df86c).
+      Copy: byte for byte the project's table (sha256 21c28a90e52b09b449bfae4af601e46052874b990cf485c2b93b75e3ae251977).
   tables/chip_evaluations.tsv   180 rows, 5 columns
       What it is: The products in the security-and-reliability evaluation announcements saved from the China Information Technology Security Evaluation Center's site, one row per product per announcement.
       Columns: saved_id, title, page_date, category, cells
       Copy: byte for byte the project's table (sha256 fdea0be217ac8b324ecdd2bc0e96142ce502d1735bfecd302ddb6e7b1bfad8b5).
-  tables/computing_centre_plans.tsv   49 rows, 12 columns
+  tables/computing_centre_plans.tsv   48 rows, 12 columns
       What it is: Plans, filings, bond disclosures and tenders for computing centres in mainland China that name Nvidia chips or, for comparison, home-made ones, with the tier marked by the site that carries each page: 1 for government pages, company filings and institutions' own notices, 2 for trade or press accounts, including sites that reprint filings and tenders. Some official sites carry credited press reports. Rows with a page of each tier show both. Column chip_words gives the page's own words on the chips (each cell checked against its saved copy by script); number gives counts of chips, cards, servers, nodes, supernodes, sets, units, cabinets, racks or projects, computing power in P or PFLOPS, rack ratings in kW and percentage shares where stated, or says when a count is missing; state_linked_or_private, only what the page itself shows, and "not stated" otherwise.
       Columns: province, project, builder_as_the_page_names_it, money_as_the_page_says, date_on_page, chip_words, number, state_linked_or_private, page_kind, tier, saved_id, reached_before
-      Copy: byte for byte the project's table (sha256 45d9e1831e41e323b8fab89411ca48ce47e565aac7f8a5ba805558422776e4bb).
+      Copy: byte for byte the project's table (sha256 4fdd4eeaccf5994ba0158962522ae8bdba2c482c54b6bdf1ee668ad3d3bcbff2).
   tables/customs_and_tariff_texts_read.tsv   131 rows, 23 columns
       What it is: The pages a search read for a rule on importing a graphics processor, an AI accelerator or a server (114 of them whole when it ran, 17 saved and read afterwards): China's customs and tariff announcements of January 2024 to November 2026 and what was read beside them, each with counts of chip words, customs numbers and words for licences, inspections and holds.
       Columns: saved_id, search_list_rows, address, host, government_host, page_title_as_saved, characters, nvidia_or_model_words, nvidia_or_model_count, codes_8471_8473_8542, n_集成电路, n_芯片, n_显卡, n_图形处理器, n_服务器, n_自动数据处理, n_许可证, n_检验, n_查验, n_扣留, n_不予放行, n_加征关税, n_原产地
       Copy: byte for byte the project's table (sha256 49fb0df3c382c1b6c037710991dfe62dfaa1016fd53a3910ca3c346430d250b7).
+  tables/customs_announcements_read.tsv   625 rows, 17 columns
+      What it is: The customs administration's numbered announcements of 2024 to 2026, with its decrees and the last numbers of 2023, read as a series on Dec 1, 2026 in the copies that the commerce ministry's trade gazette prints of each with its full text, one row an item: the words of chips, processors, computers, servers and Nvidia and the words of an import ban, stop, suspension, limit, licence or permission that a search found in each, and for each page with a goods word what the page is. The table's first lines name what was not reached: the numbers that the gazette does not carry, the announcements after No. 136 of 2026 (Sept 8, 2026), attachments without a text layer and the annexes that the gazette leaves to the customs site.
+      Columns: saved_id, series, year, number, date_issued, date_in_gazette_list, title_as_saved, opening_sentence, address, goods_words_found, import_measure_words_found, what_it_is, how_read, same_as, attachments, annexes_only_on_customs_site, measure_words_first_round_list
+      Copy: byte for byte the project's table (sha256 bad15f6b40e64e4828e7c2f27723ffb3c0013ec8b2869ee4711cf1c95c253461).
   tables/house_licence_table.tsv   54 rows, 10 columns
       What it is: The table of licence applications for Nvidia's H200 and AMD's MI325X, with their status on May 11, 2026, from the Commerce Department's Bureau of Industry and Security (BIS), as the House Foreign Affairs Committee made it public on Nov 19, 2026; one row per application.
       Columns: row, page, date_submitted, exporter, consignee, value, chip_count, status, location, group
@@ -167,6 +171,10 @@ PLAIN TABLES (tables/)
       What it is: Counts of eighteen words (home-made, chip, Nvidia, three share words and others) in 54 texts that the Ministry of Industry and Information Technology published on computing, AI, electronics and telecom, 2023 to 2026, one row per saved text.
       Columns: saved_id, chars, 国产_not_国产业, 自主可控, 安全可靠, 芯片, 算力芯片, 国产算力, 国产化, 本国产品, 信创, 英伟达, 替代, 不低于, 比例, %, ％, 算力, 安全, 占比
       Copy: byte for byte the project's table (sha256 03ffaa488b2752b59d644347291c5b490b150a1e72a6126bb1317d4e0b355497).
+  tables/mofcom_announcements_outside_lists_read.tsv   70 rows, 16 columns
+      What it is: The commerce ministry's announcements that its own yearly lists (mofcom_announcements_read.tsv) do not give by number, and the items of its channel of orders and announcements that match no list entry, found and read on Dec 1, 2026, one row an item, each searched for the same words of goods and of import measures; column same_as gives the list entry or row an item proves to be, and the table's first lines name the numbers of the series found nowhere.
+      Columns: saved_id, source, year, number, date_issued, date_listed, title_as_saved, opening_sentence, address, goods_words_found, import_measure_words_found, what_it_is, how_read, same_as, attachments, measure_words_first_round_list
+      Copy: byte for byte the project's table (sha256 c974c997ff14025d88fd17202ea4c98056d549ea24b3007f8b7df9e11aad81c5).
   tables/mofcom_announcements_read.tsv   206 rows, 8 columns
       What it is: The commerce ministry's own yearly lists of its announcements for 2024, 2025 and 2026 as its site showed them on Nov 29, 2026, one row an entry: each announcement's saved copy, the words of chips, processors, computers and servers and the words of a temporary measure or an import ban, limit, stop or licence that a search found in its text, and for each page with a goods word what the page is; the two controls that show the search could find a hit are rows of the table.
       Columns: saved_id, list_year, date_listed, title_as_listed, address, goods_words_found, measure_words_found, what_it_is
@@ -182,22 +190,22 @@ PLAIN TABLES (tables/)
         - note
       Copy: byte for byte the project's table (sha256 aa29c7bb6aaf9684b5ad19c25cefaa7c00bea7cc33e295b01e1c08a0e4decd4b).
   tables/nvidia_china_revenue.tsv   28 rows, 7 columns
-      What it is: Nvidia's revenue from customers in China, Hong Kong included, period by period, in millions of US dollars (column value_musd), from its own filings: by the customer's billing location until its quarterly report for the quarter that ended Oct 26, 2025, and by the direct customer's headquarters from that report on, with earlier periods recast (column basis); not a count of chips that entered China.
+      What it is: Nvidia's revenue from customers in China, Hong Kong included, period by period, in millions of US dollars (column value_musd), from its own filings: by the customer's billing location until its quarterly report for the quarter that ended Oct 26, 2025, and by the direct customer's headquarters from that report on, with earlier periods recast (column basis); not a count of how many chips entered China.
       Columns: period, period_end, basis, value_musd, source, how, check
       Copy: byte for byte the project's table (sha256 666c0e2d1ebabec473e4a993efa1598fb87b54d1645ac728107f0937519ac285).
   tables/nvidia_wording_by_filing.tsv   113 rows, 8 columns
       What it is: Nvidia's own words on China, from its filings and results calls, and its executives' words and its statements as others carried them.
       Columns: date, period_end, document, saved_id, topic, speaker, words, note
-      Copy: byte for byte the project's table (sha256 c64d164979fc0c9b9269abda24ccb1563cf05aca03703b53bd202a82b219aa52).
+      Copy: byte for byte the project's table (sha256 9fe51df91c766c1c56a705829ffda8a21184a247e28155d43e3848fce4482a21).
   tables/other_listed_buyers.tsv   11 rows, 13 columns
       What it is: Other listed companies that in 2026 disclosed, or put out a tender for, a purchase or lease of servers with Nvidia chips, or a purchase of computing servers that was not completed.
       Columns: date, code, name, title, pdf, downloaded, text_chars, names_nvidia_hardware, sha256, saved_id, kind, what_the_filing_says, search_list_rows
-      Copy: byte for byte the project's table (sha256 93e1a1649da312760a10509d42eaa6fc1ef1e515cdab0428eb63641cb10f54f6).
+      Copy: byte for byte the project's table (sha256 4195faddf93fef4c37188faf42f95050c892d40da3e42b5866beefd470132eeb).
   tables/press_originals.tsv   54 rows, 10 columns
       What it is: For each press report that an earlier version of the argument cited: whether the copy held is the publisher's own page or another outlet's.
       Columns: ref, saved_id_cited, report, date_of_report, through_a_relay, copy_held, original_held, other_copies_held, best_copy_held, best_copy_available_and_note
-      Copy: byte for byte the project's table (sha256 7abc23df5d736cb6660d89101304cbe0d2f18f63ed857fb0f2fb8a45f711c678).
-      Read with care: 1 row(s) cite ms-bj-20260114-customs-h200-standard, a source the figure no longer cites; the figure cites cn-acts-reuters-customs-20260114 in its place; the argument itself still cites ms-bj-20260114-customs-h200-standard as reference 398.
+      Copy: byte for byte the project's table (sha256 9c2bba1823428c749a355291379496b9ef69f847d8682c875414121ed3a6b43b).
+      Read with care: 1 row(s) cite ms-bj-20260114-customs-h200-standard, a source the figure no longer cites; the figure cites cn-acts-reuters-customs-20260114 in its place; the argument itself still cites ms-bj-20260114-customs-h200-standard as reference 399.
       Read with care: its column "ref" gives the present reference numbers of the argument; 2 of the 54 rows keep a report the argument no longer cites (marked "not cited now"); press references added to the argument later are named in the table's own comment line.
   tables/procurement_notices_oct_nov_2026.tsv   27 rows, 11 columns
       What it is: Twenty-seven purchase notices for AI computing of Oct 13 to Nov 24, 2026, a reading sample: the chip words each prints, whether it names Nvidia, what it says on home-made products and imports, and whether it attaches a declaration on the home-made product standard.
@@ -240,7 +248,7 @@ PLAIN TABLES (tables/)
         - not saved (leads only: pages a search named that could not be saved)
         - note
       Copy: byte for byte the project's table (sha256 16d3c98274716ef27285796503a1e83499ab4ecdce2cf21e27d56cecb5ad0240).
-      Read with care: 1 row(s) cite ms-bj-20260114-customs-h200-standard, a source the figure no longer cites; the figure cites cn-acts-reuters-customs-20260114 in its place; the argument itself still cites ms-bj-20260114-customs-h200-standard as reference 398.
+      Read with care: 1 row(s) cite ms-bj-20260114-customs-h200-standard, a source the figure no longer cites; the figure cites cn-acts-reuters-customs-20260114 in its place; the argument itself still cites ms-bj-20260114-customs-h200-standard as reference 399.
   tables/results_calls_authority_counts.tsv   48 rows, 7 columns
       What it is: Counts from a search of 118 company texts (76 results-call transcripts and 42 records of four smaller companies) for the names of Chinese authorities beside a chip word: by group and word, the hits and the hits beside a chip word, with what each of those is.
       Columns: check, group, word, hits, hits_beside_a_chip_word, saved_ids_of_those, what_those_are
@@ -265,6 +273,10 @@ PLAIN TABLES (tables/)
       What it is: Every answer found in which a Chinese government spokesperson was asked about Nvidia chips, about American chips or about the sale of chips to China, December 2024 to September 2026, counted by one written rule: for the foreign ministry every regular press conference searched and the matching pages read twice, for the commerce ministry its regular briefings read and a search for its written answers, which is not a census.
       Columns: date, ministry, spokesperson, asked_by, question_words_zh_as_on_page_or_gist, answer_class, answer_words_zh, saved_id, already_in_record
       Copy: byte for byte the project's table (sha256 5e4ff035d0c8397521c9b57b3aeb0bc571b0258cbef51e2540b32ccd1517ce81).
+  tables/state_council_gazette_read.tsv   1269 rows, 11 columns
+      What it is: The State Council Gazette, every issue of 2024, 2025 and 2026 to date, read as a series on Dec 1, 2026: one row for each title in the issues' contents, each title searched for the same words of goods and of import measures, and the documents whose titles hold such a word, or a word of imports, customs, trade, sanctions or export control, opened and their full texts searched; the other titles were read as titles only.
+      Columns: saved_id, issue, position_in_contents, month_in_address, title, address, goods_words_found, import_measure_words_found, what_it_is, how_read, words_that_made_it_a_candidate
+      Copy: byte for byte the project's table (sha256 85e933c9d665e23d0561f9469a2df4667f6152e6384e002eba9c24cd0e9fc067).
   tables/state_media_baseline_2024_2025h1.tsv   174 rows, 13 columns
       What it is: A baseline for the state-media table: state and Party media items on Nvidia chips, January 2024 to June 2025, by the same rule; gathered by other routes, not a census, and not counted in that table. 14 of its rows are from papers of the People's Daily group that the state-media table never holds (their notes begin GROUP-PAPER), so a comparison with that table counts the other 160.
       Columns: date, outlet, kind, stance, speaker, key_sentence, saved_id, held, original, other_carriers, search_list_row, note, subject
@@ -276,13 +288,13 @@ PLAIN TABLES (tables/)
   tables/state_media_items.tsv   297 rows, 13 columns
       What it is: State and Party media items on Nvidia and its chips, July 2025 to November 2026, each with its stance and subject. The subject column distinguishes chips for AI computing from products with an Nvidia chip, Nvidia as a company and other topics.
       Columns: date, outlet, kind, stance, speaker, key_sentence, saved_id, held, original, other_carriers, search_list_row, note, subject
-      Copy: byte for byte the project's table (sha256 f8e910d2d043ab4822e5aabd0fab313e50bc2cec14d315255fbfc2fbbf47a757).
+      Copy: byte for byte the project's table (sha256 c8d40b21032d500b93351a8cb9767b763aeaafeb0534df658c22f1b8ed064de6).
       Read with care: 1 row(s) cite cn-media-yuyuan-thepaper, a source the figure no longer cites; the figure cites cn-le13-yuyuan-qq-20250810b in its place.
   tables/talks_and_acts.tsv   50 rows, 11 columns
       What it is: US-China trade meetings, May 2025 to November 2026, with what each side's readout says on chips, or that no written readout of that side was found, beside Beijing's dated acts and words on Nvidia chips.
       Columns: date_start, date_end, kind, event, cn_readout_on_chips, us_readout_on_chips, tier, saved_ids, checked_words, counted, note
-      Copy: byte for byte the project's table (sha256 b8af63bdf8d6c1330d6e3f71425eaaad3c2f1c7b9fe661495d5eaa0cf8b90515).
-      Read with care: 1 row(s) cite ms-bj-20260114-customs-h200-standard, a source the figure no longer cites; the figure cites cn-acts-reuters-customs-20260114 in its place; the argument itself still cites ms-bj-20260114-customs-h200-standard as reference 398.
+      Copy: byte for byte the project's table (sha256 80aa9fde8d274d8ff068992fe153ac9a344acc49a1d09fdab632f5b457af8995).
+      Read with care: 1 row(s) cite ms-bj-20260114-customs-h200-standard, a source the figure no longer cites; the figure cites cn-acts-reuters-customs-20260114 in its place; the argument itself still cites ms-bj-20260114-customs-h200-standard as reference 399.
   tables/trade_annual_summary.tsv   528 rows, 7 columns
       What it is: Yearly sums of monthly customs figures, series by series; column months_held gives how many months of the year each sum covers (127 of its 528 rows cover fewer than 12 months, every row of 2026 among them). No customs line counts Nvidia chips.
       Columns: series, measure, unit, year, months_held, sum, table
@@ -294,7 +306,7 @@ PLAIN TABLES (tables/)
   tables/us_officials_statements.tsv   35 rows, 11 columns
       What it is: Named American officials' words on China buying, blocking or bargaining over Nvidia chips. Words from caption tracks are machine-made and not checked by ear.
       Columns: date, official, role, venue, saved_ids, where, words, cuts, tier, argument_cites, note
-      Copy: byte for byte the project's table (sha256 462c3252e97e28ffb9b0fc0b8ece05adbca2dd1fe26cf197c0f3fea58778e8bf).
+      Copy: byte for byte the project's table (sha256 7e800918ffe54a35288033b747e712653084b4641642d6aedb5a0de938b47c6c).
       Read with care: its column "argument_cites" was recomputed against the present argument (the table's own comment line says how): 26 of the 35 rows name a source it cites, with the reference number.
   tables/wuhan_university_result_notices.tsv   81 rows, 7 columns
       What it is: Result notices (成交结果公告) of purchases by filed bidding (备案竞价) that Wuhan University's procurement centre published on its own site, June 2025 to November 2026, picked by titles on graphics cards, GPUs, servers and AI computing: 81 notices, each with its date, the price of the award, and the Nvidia words and home-made words found on the page.

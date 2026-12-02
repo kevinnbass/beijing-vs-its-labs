@@ -1,4 +1,4 @@
-# The tracker's state of play (build.py reads this file). Written Nov 23, 2026; dated Nov 24, 2026 in round 5 and Nov 25, 2026 in round 8; brought to core edits 8 and 8b in round 9, Nov 25, 2026, and to the core's batch of 22:33 UTC in round 10 (the 10-Q's last look, 22:16 UTC); dated Nov 26, 2026 in round 11, when a log line of that day was added (the argument's text that the items use did not change); in round 12 (Nov 26, 2026, the argument's first note "Revised Nov 26, 2026.") the foreign ministry's answer of Nov 18, 2026, as the argument's point 18 gives it, and the licence table's third exporter were added (see the log); in round 13 (Nov 26, 2026, after the core's batch of 08:57 UTC) the counts item says applications were returned without action, as the argument now does, and the Greer item says plainly what the captions leave open. Markup, one thing per line:
+# The tracker's state of play (build.py reads this file). Written Nov 23, 2026; dated Nov 24, 2026 in round 5 and Nov 25, 2026 in round 8; brought to core edits 8 and 8b in round 9, Nov 25, 2026, and to the core's batch of 22:33 UTC in round 10 (the 10-Q's last look, 22:16 UTC); dated Nov 26, 2026 in round 11, when a log line of that day was added (the argument's text that the items use did not change); in round 12 (Nov 26, 2026, the argument's first note "Revised Nov 26, 2026.") the foreign ministry's answer of Nov 18, 2026, as the argument's point 18 gives it, and the licence table's third exporter were added (see the log); in round 13 (Nov 26, 2026, after the core's batch of 08:57 UTC) the counts item says applications were returned without action, as the argument now does, and the Greer item says plainly what the captions leave open; in round 15 of the outputs (Dec 1, 2026) the log gained an entry of Dec 1 that changes no item here, and no saved copy of the commission's record of Nvidia's filings is newer than Nov 25, so the heading keeps Nov 27 and the line under it says the day in the heading, where it said the day of the last log entry. Markup, one thing per line:
 #   @title words                  the section's heading
 #   @sub words                    the line under it
 #   @src id | label | address     the link text for a saved id cited in [square brackets]; the address is optional
@@ -16,7 +16,7 @@
 # Dates (Nov 23, 2026) and times in a recording (1:06) are exempt from that rule; hidden checks back the ones that matter.
 
 @title State of play, Nov 27, 2026
-@sub Where the record stands on the day of the last log entry, from saved sources only. Each link opens the page whose saved copy holds the words quoted.
+@sub Where the record stood on the day in the heading, from saved sources only. Each link opens the page whose saved copy holds the words quoted.
 
 @src cn-le05-sec-submissions-20261123 | the commission's record of Nvidia's filings
 @src cn-ga06-sec-submissions-20261124 | the same record, fetched Nov 24

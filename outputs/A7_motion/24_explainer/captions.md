@@ -32,7 +32,7 @@ The video is explainer.mp4 in this folder. Each caption stays on screen while th
 - Reported: ordered by Chinese companies for 2026: "more than 2 million H200 chips". Reuters, Dec 31, 2025 [5]
 - Licensed by Washington for Nvidia: 579,868 chips, each application "Approved, not shipped". Licence table released by a House committee, status at May 11, 2026; our sum [10]
 - Reported: approved by Beijing, with conditions: "more than 400,000 H200 chips in total". Reuters, Jan 28, 2026 [11]
-- Reported: stored in Hong Kong, November 2026: "About 600,000". Reuters, Nov 5, 2026 [12]
+- Reported: stored in Hong Kong, November 2026: "About 600,000". Reuters, Nov 5, 2026, citing two people it did not name [12]
 
 **6.** **Limit 1 of 5.** Beijing was not one actor. Some local governments and units of the telecom carriers were also more open to Nvidia. The commerce minister told Nvidia's chief executive he hoped multinationals, Nvidia among them, would give Chinese customers high-quality, reliable products and services [13]. Reported: the commerce ministry "favoured imports" [14].
 
@@ -40,7 +40,7 @@ The video is explainer.mp4 in this folder. Each caption stays on screen while th
 - Reported, from unnamed people: Financial Times, Nov 13, 2026 [14]
 - From the project's referenced argument, points 5 and 17: the evidence on local governments and carriers.
 
-**7.** **Limit 2 of 5.** Warnings, unpublished guidance and published texts pressed for home-made computing. The 82 policy pages read yielded no published ban on buying Nvidia chips. Of 297 state and Party media items on Nvidia and its chips found from July 2025 to November 2026, 34 only warn (33 of them about the chips for AI computing; one, a report of a forum, about home-made software and hardware at large), and 23 of the 34 date from Jul 31 to Sept 24, 2025, and 6 from Dec 9, 2025 to Jan 14, 2026 in reports on the American easing for the H200.
+**7.** **Limit 2 of 5.** Warnings, unpublished guidance that the press reported and published texts pressed for home-made computing. The 82 policy pages read yielded no published ban on buying Nvidia chips. Of 297 state and Party media items on Nvidia and its chips found from July 2025 to November 2026, 34 only warn (33 of them about the chips for AI computing; one, a report of a forum, about home-made software and hardware at large), and 23 of the 34 date from Jul 31 to Sept 24, 2025, and 6 from Dec 9, 2025 to Jan 14, 2026 in reports on the American easing for the H200.
 
 - On the record: Beijing’s voucher pays one rate whatever the chip. Admitted providers must be able to offer computing on home-made chips with a home-made software stack [15]. Among the 82 pages read, the published 2023 review conclusion tells critical information infrastructure operators to stop buying Micron’s products [16].
 - Our own count, a sample of what the outlets printed and not a full count. The 23 run from Jul 31, 2025 (6 items that day, including Global Times on the summons [17]) to Sept 24 (Science and Technology Daily on a security forum [18]).
@@ -108,7 +108,7 @@ Each entry: its kind; what it is; the saved page's own title where the record ho
 
 [16] Chinese state document. Cybersecurity Review Office, conclusion of its review of Micron's products, published on the site of the Cyberspace Administration of China on May 21, 2023. Page title: 美光公司在华销售的产品未通过网络安全审查_中央网络安全和信息化委员会办公室. https://www.cac.gov.cn/2023-05/21/c_1686348043518073.htm Saved copy: cn-policy-micron-decision
 
-[17] Published commentary, report or statement (state media, industry body, research institute). Global Times, Jul 31, 2025 (Ma Tong), news report of the summons quoting the telecom industry expert Xiang Ligang. Page title: China's cyberspace regulator summons Nvidia over potential security risks in H20 chips. https://www.globaltimes.cn/page/202507/1339752.shtml Saved copy: cn-ga02-gt-cac-summons-news-202507
+[17] Published commentary, report or statement (state media, industry body, research institute). Global Times, Jul 31, 2025 (Ma Tong), news report of the cyberspace regulator's summons of Nvidia, quoting the telecom industry expert Xiang Ligang. Page title: China's cyberspace regulator summons Nvidia over potential security risks in H20 chips. https://www.globaltimes.cn/page/202507/1339752.shtml Saved copy: cn-ga02-gt-cac-summons-news-202507
 
 [18] Published commentary, report or statement (state media, industry body, research institute). Science and Technology Daily, report of a forum on information security, Sept 24, 2025. The sentence relied on is the reporter's summary of what academician Shen Changxiang stressed. Page title: 第九届国家信息安全与自主可控战略高层论坛在京举行. https://www.stdaily.com/web/gdxw/2025-09/24/content_406839.html Saved copy: cn-media-stdaily-security-forum
 
@@ -152,6 +152,6 @@ Each entry: its kind; what it is; the saved page's own title where the record ho
 
 [38] Caption track or machine transcript, not checked by ear. US Trade Representative Jamieson Greer, interview on Bloomberg Television posted May 15, 2026 ("Greer: US, China Willing to Continue Trade Truce"): the video's English caption track (its maker is not stated; it is not YouTube's automatic track), not checked by ear; the words quoted are at 5:59. https://www.youtube.com/watch?v=ckzJQyMyCoE Saved copy: cn-le01-greer-bbg-20260515-subs-ttml
 
-[39] Press report citing unnamed people. Reuters, relaying the Financial Times, Aug 18, 2026, as carried by Investing.com: report, from two people the paper does not name, on imports of the H200 into mainland China. Internet Archive capture of Sept 8, 2026. https://web.archive.org/web/20260908131431/https://www.investing.com/news/stock-market-news/nvidia-h200-chips-reach-china-in-small-shipments-ft-reports-4866385 Saved copy: cn-tolerate-reutersaug26-relay1-wayback
+[39] Press report citing unnamed people. Reuters, relaying the Financial Times, Aug 18, 2026 by that site's time, as carried by Investing.com: report, from two people the paper does not name, on imports of the H200 into mainland China. Internet Archive capture of Sept 8, 2026. https://web.archive.org/web/20260908131431/https://www.investing.com/news/stock-market-news/nvidia-h200-chips-reach-china-in-small-shipments-ft-reports-4866385 Saved copy: cn-tolerate-reutersaug26-relay1-wayback
 
 Build check: 16 quotations, and 67 passages that back statements made without quoting, were looked for in the saved copies of 39 sources and all were found; a made-up quotation, put in as a test, was not found. 31 sources are documents, filings or named people on the record, or published commentaries, reports or statements of state media, industry bodies or research institutes, institutions' own notices and named outlets' accounts of documents; 8 are press reports citing unnamed people, counts or machine transcripts. A quotation that is found shows what the source says, not that it is true.

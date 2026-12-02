@@ -426,7 +426,7 @@ ES Xinhua
 @ BL cn-le17-whuf-134391
 T 武汉大学发布采购两张英伟达RTX PRO 6000D的公告，北京航空航天大学7月11日发布采购四张的公告，供应商须符合政府采购法规定的条件；武汉大学要求"国行合规RTX PRO 6000D型号"
 S 武汉大学采购公告（另有北航7月11日的公告，以及武汉大学2026年8月13日公布的一张卡的成交结果）
-ET Wuhan University publishes a notice to buy two of Nvidia's RTX PRO 6000D cards, and Beihang one for four on Jul 11, with suppliers held to the government procurement law's rules; Wuhan asks for the compliant China-market model
+ET Wuhan University publishes a notice to buy two of Nvidia's RTX PRO 6000D cards, and Beihang one for four on Jul 11, with suppliers held to the government procurement law's conditions for suppliers; Wuhan asks for the compliant China-market model
 ES Wuhan University purchase filing (also Beihang's notice of Jul 11 and a Wuhan award of one card, published Aug 13, 2026)
 
 @ BL cn-acts-mofcom-20261117

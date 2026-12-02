@@ -1,10 +1,10 @@
 {
- "captured_utc": "2026-11-27T15:38:33Z",
+ "captured_utc": "2026-12-01T06:37:38Z",
  "page": "explainer.html",
- "page_sha256": "d7ff49c3845c8717fd55715aca66e6caf9c0e734236664ae0cf9b92fcb7307ae",
+ "page_sha256": "3663b4867a0a241ac17b024c2cf77f479f007dd4107e0c2f5d81c275ad0a0105",
  "mp4": "explainer.mp4",
- "mp4_sha256": "94a345a30a35d812aa176f471fefe29464a4cf88530f170b6af4cec3ff3dbdbe",
- "frames": 9055,
+ "mp4_sha256": "1f3049b3931cb68015c79d98f4454c899695df4986a5b2301cfae78b3186db4b",
+ "frames": 9080,
  "fps": 25,
  "fonts": [
   "Inter 400",
@@ -24,20 +24,20 @@
   ]
  },
  "made_from": {
-  "../../../figure/figure_data.txt": "750a0fbef63721ea8b20a025ebfb5cb90fb7fd5d1eb7b2f0cc89ca45081b0e3b",
-  "../../../figure/figure_events.tsv": "bdce8edf6d6e9025e32a7d850fdcbac18aa5fd253807dd3b32a9d761b0e9e727",
-  "../../../figure/beijing_vs_labs.html": "effa0a1efe094a12745125027f6204914bfbfa3aa3a685ea5544364aa12d2a4c",
+  "../../../figure/figure_data.txt": "bb0c71dc26524c9a22840f706f0db5050c4710946496ad3c75292c3220b9dcd7",
+  "../../../figure/figure_events.tsv": "a1ea802c2c4698b818e117587bc1e9a92bf112fa5ffa1d588633e88e4cd0f8d8",
+  "../../../figure/beijing_vs_labs.html": "5a1a903b173050c56b064903f2d26cf820c30df9149784dee784d4dce399ce0b",
   "../../../figure/template.html": "9ca14954afa50d3b17525af8075192f6482460d8f88a91a6ad736539a0865b05",
-  "../../../ARGUMENT_referenced.md": "4005cba895f74a17b6d2f6d751a3033ff4cfcb0487a6cf3e95289a646506725d",
+  "../../../ARGUMENT_referenced.md": "70e54ec7e6f3224bea49b1c37c1ae2970e74d11cdb0b365b22fb30a1a769fdac",
   "../../../tables/house_licence_table.tsv": "bd06920e873e9cf93a82190ee40374c699ced2cde9a2cf6c927ac0c59813f78b",
-  "../../../tables/state_media_items.tsv": "f8e910d2d043ab4822e5aabd0fab313e50bc2cec14d315255fbfc2fbbf47a757",
+  "../../../tables/state_media_items.tsv": "c8d40b21032d500b93351a8cb9767b763aeaafeb0534df658c22f1b8ed064de6",
   "../a7lib.py": "becb0e52d08ccb662450582011d4656142851b77beb511f15c01b783391a86b1",
-  "build.py": "facfb505c60f16c35e30e24603a3daf095e70564b3045afd9ed8ae6d6fd67999",
-  "captions_base.txt": "1d4c7d6aaa1344f0089631ce69e4546616393f11fdc2b964dac5c80e65df71e3",
+  "build.py": "65e83d832a1518971a7c5f53c3cd46091f76f006586ac282edb13b59bd24e3c2",
+  "captions_base.txt": "915a97fab7f6a0139d12c2c6ec10e4530d145e172ae48fb5dbe2ec49cf131649",
   "extra_refs.tsv": "883571a845f89417330b907bbd3b04cb3900920a734d9c4493ba597613b68187",
-  "captions.md": "08ae06f7b1adf6d887554b3b820740f53d18c2a14f8b1f6821f22bf8c6ff6e01",
+  "captions.md": "e0cf17357de8465e17e4203fc1ffc5df9dbcd9c000c8afbe9c13c4f9d542bed4",
   "chapters.tsv": "fe07eadb009fd51fad688a52b29762c2e4033489bf6aa38e6860033068cf1c45",
   "quotes.tsv": "a8a0f38023e575ab62168e91a23837bae6c436c1c9365a0b86215ec9e772a70d",
-  "explainer.html": "d7ff49c3845c8717fd55715aca66e6caf9c0e734236664ae0cf9b92fcb7307ae"
+  "explainer.html": "3663b4867a0a241ac17b024c2cf77f479f007dd4107e0c2f5d81c275ad0a0105"
  }
 }

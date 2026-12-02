@@ -133,6 +133,17 @@ RETIRED_WORDS = ['four limits', 'four cautions', '20 points', '750,000', 'more t
 R14 = ['461 sources', APPROVAL_WORDS, 'some chips came in', 'some were approved', 'some came in',
        'some chips got in', 'some chips also came in']
 RETIRED_WORDS += R14
+# Round 15 of the outputs (fix round 21, core batches 23 and 23b, Dec 1, 2026): the old source count; limit 2 without "reported" (point 18's
+# heading is now "Public warnings and reported guidance, not a published ban"); the rows' old words for point 21, the answer and record 30
+# (both apostrophes: figure_data.txt has ' and figure_events.tsv, which the timeline prints, has ’); and two wordings of 08 this round replaced.
+R21 = ['643 sources', 'warnings and guidance, not a published ban', 'states a motive for the unpublished guidance',
+       'as unpublished guidance and as published texts', "procurement law's rules", 'procurement law’s rules',
+       'august 2026 on deliveries', 'looked for from nov 23 to nov 25']
+RETIRED_WORDS += R21
+# Round 16 of the outputs (core batches 23e and 23f, Dec 1, 2026; the session's ruling G-19 on reports from unnamed people): 04 gave
+# Bloomberg's report of Sept 27, 2024 without its unnamed people, and nowhere else; it now says "from people it did not name".
+R22 = ["bloomberg's report of september 2024 called", 'bloomberg’s report of september 2024 called']
+RETIRED_WORDS += R22
 RETIRED_IDS = {ln.split('\t')[0] for ln in (PROJ / 'loose_ends' / 'hkexnews_saved_ids.tsv').read_text(encoding='utf-8').splitlines() if ln.strip()}
 if len(RETIRED_IDS) < 10: fail('control: the do-not-cite list is shorter than expected')
 RETIRED_IDS |= {'cn-le08-moore-final-prospectus', 'cn-le29-sensetime-2025-annual-en', 'cn-media-yuyuan-thepaper', 'cn-factions-tencent-reuters-20261120-relay1',
@@ -202,5 +213,21 @@ seen14 = {w for line in old14 for w in retired_matches(line.lower(), RETIRED_WOR
 miss14 = [w for w in R14 if w not in seen14]
 print(f'control: {len(R14) - len(miss14)} of the {len(R14)} phrases retired in round 14 are found in the old wording')
 if miss14: fail(f'control: round 14 phrases not found in the old wording: {miss14}')
+# Round 15 control (Dec 1, 2026): this round's before-copies (<item>/archive_before_r21/*_base.txt) and the old words of the core batches'
+# rows (atlas/core_edit/b23*/ROWS.jsonl, which changed some of these files before this round began) hold every phrase retired in it.
+import json
+old21 = ' '.join(p.read_text(encoding='utf-8').lower() for p in HERE.glob('*/archive_before_r21/*_base.txt'))
+_rowfiles = sorted((PROJ / 'atlas' / 'core_edit').glob('b23*/ROWS.jsonl'))
+for _rf in _rowfiles:
+    old21 += ' ' + ' '.join(json.loads(ln).get('old', '').lower() for ln in _rf.read_text(encoding='utf-8').splitlines() if ln.strip())
+seen21 = [w for w in R21 if w in old21]
+print(f'control: {len(seen21)} of the {len(R21)} phrases retired in round 15 are found in its before-copies and the old words of {len(_rowfiles)} rows files')
+if len(seen21) != len(R21): fail(f'control: round 15 phrases not found in the old wording: {[w for w in R21 if w not in seen21]}')
+# Round 16 control: this round's before-copies (<item>/archive_before_r22/*_base.txt) hold the phrase retired in it, in one of its two
+# apostrophe forms (the base texts use the straight one).
+old22 = ' '.join(p.read_text(encoding='utf-8').lower() for p in HERE.glob('*/archive_before_r22/*_base.txt'))
+seen22 = [w for w in R22 if w in old22]
+print(f'control: {len(seen22)} of the {len(R22)} forms of the phrase retired in round 16 are found in its before-copies (one form is enough)')
+if not seen22: fail(f'control: the round 16 phrase is not found in its before-copies: {R22}')
 print('result: the folder agrees with the core in what it copies, and the retired wording is gone' if ok else 'result: FAILED')
 sys.exit(0 if ok else 1)

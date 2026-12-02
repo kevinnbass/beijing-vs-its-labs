@@ -491,10 +491,14 @@ def main():
         tip[num[s]] = dict(w=B.KIND[refs[s]['kind']], l=f'rung {rung[s]}', t=C.smart(label[s]), q='', e='', s='', k='')
     for r in recs:
         q, e = r['Q'][0]; tip[r['n']].update(q=C.inner_quotes(q), e=e)
+    # Round 15 (Dec 1, 2026, fix round 21): the argument's answer no longer names the guidance bare; it says "unpublished guidance
+    # that the press reported" (argument_base.txt line 13, and the sentence that survives all five limits). The headline takes the
+    # same words; the build stops if the argument drops them.
+    assert 'as unpublished guidance that the press reported' in ' '.join(base), 'the argument no longer says "unpublished guidance that the press reported": reword the headline'
     page = C.page(
         title='Ladder Of Evidence',
         eyebrow=f'China · Nvidia chips · how each source reached us · {total} sources of the referenced argument',
-        h1='The direction of Beijing’s policy, toward home-made chips, rests on documents and filings. The unpublished guidance rests mostly on unnamed people.',
+        h1='The direction of Beijing’s policy, toward home-made chips, rests on documents and filings. The unpublished guidance that the press reported rests mostly on unnamed people.',
         deck=f'The {total} sources behind the argument, sorted onto five rungs by how each statement reached us. {on} are documents, filings or named people on the record (including institutional notices, published commentary, reports and statements, and named outlets’ accounts of documents or acts). '
              f'{off} are press reports citing unnamed people, figures from research firms, brokers or research groups, and unchecked captions or transcripts: they carry who told whom, and {t5} of the {t_all} sources behind the numbers.',
         key=key, figure=figure, below=below, css=CSS, tipjson=json.dumps(tip, ensure_ascii=False).replace('</', '<\\/'))

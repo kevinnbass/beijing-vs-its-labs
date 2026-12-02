@@ -12,7 +12,7 @@ Flip through all 34 images at https://kevinnbass.github.io/beijing-vs-its-labs/s
 
 <a href="https://kevinnbass.github.io/beijing-vs-its-labs/series/02_chapter-I_the-whole-story.html"><img src="series/thumbs/02_chapter-I_the-whole-story.jpg" width="320" alt="The map of chapter I"></a>
 
-China’s declared policy pressed AI firms away from Nvidia chips; they used Nvidia and home-made chips.
+China’s declared policy and regulators pressed AI firms off Nvidia; they used Nvidia and home-made chips.
 
 - [Figure 00 · The board](https://kevinnbass.github.io/beijing-vs-its-labs/series/03_figure-00_the-board.html): Who acts on whom: two governments, Nvidia, China’s AI companies and China’s chip makers, with the strongest record on every link.
 - [Figure 01 · The pull](https://kevinnbass.github.io/beijing-vs-its-labs/series/04_figure-01_the-pull.html): Every dated record by which way each act pulled, round what Washington allowed and what Nvidia sold.
@@ -49,7 +49,7 @@ The companies used Nvidia and home-made chips; Chinese sources explain why they 
 Beijing’s regulators opened a case and summoned Nvidia; press reports describe instructions to stop buying.
 
 - [Figure 11 · Who inside Beijing](https://kevinnbass.github.io/beijing-vs-its-labs/series/19_figure-11_who-inside-beijing.html): A lane per state body: who held Nvidia back, who was more open to it.
-- [Figure 12 · How strong](https://kevinnbass.github.io/beijing-vs-its-labs/series/20_figure-12_how-strong.html): The reported instructions on a ladder of six rungs, from urging to approval withheld; no published order found.
+- [Figure 12 · How strong](https://kevinnbass.github.io/beijing-vs-its-labs/series/20_figure-12_how-strong.html): The reported instructions on a ladder of six rungs, from urging to “withheld approval”; no published order found.
 - [Figure 13 · Nvidia in its own words](https://kevinnbass.github.io/beijing-vs-its-labs/series/21_figure-13_nvidia-in-its-own-words.html): Nvidia’s sentence on the Chinese government, filing by filing, beside what it says of Washington.
 
 ### V. The numbers
@@ -61,7 +61,7 @@ The numbers count different things: reported orders, Washington’s licences, re
 - [Figure 14 · Nvidia’s China revenue](https://kevinnbass.github.io/beijing-vs-its-labs/series/23_figure-14_china-revenue.html): Nvidia’s revenue from customers based in China, quarter by quarter, and what the line is not.
 - [Figure 16 · Washington’s table](https://kevinnbass.github.io/beijing-vs-its-labs/series/24_figure-16_washingtons-table.html): Washington’s table of licence applications, one by one.
 - [Figure 18 · Share and rise](https://kevinnbass.github.io/beijing-vs-its-labs/series/25_figure-18_share-and-rise.html): Nvidia’s reported share in China and Chinese chip makers’ revenue.
-- [Figure 19 · The customs lines](https://kevinnbass.github.io/beijing-vs-its-labs/series/26_figure-19_customs.html): What trade figures can and cannot show, set beside the 600,000 chips Reuters reported in Hong Kong.
+- [Figure 19 · The customs lines](https://kevinnbass.github.io/beijing-vs-its-labs/series/26_figure-19_customs.html): What trade figures can and cannot show, set beside the 600,000 chips that Reuters, citing two people it did not name, reported in Hong Kong.
 
 ### VI. How it is read, and how far the evidence goes
 

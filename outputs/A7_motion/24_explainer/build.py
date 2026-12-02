@@ -73,7 +73,7 @@ EXTRA_CSS = """
 .cap.long .txt { font-size:20px; }
 .cap ul { list-style:none; padding:0; }
 .cap .src { margin-top:7px; font-size:13.5px; line-height:1.4; color:var(--ink2); }
-#cap7 .txt { font-size:18px; line-height:1.21; }
+#cap7 .txt { font-size:17.5px; line-height:1.21; }
 #cap7 .src { margin-top:5px; line-height:1.18; }
 .cap .src li { display:flex; align-items:baseline; gap:7px; }
 .cap .src i.tier { display:inline-block; flex:none; width:10px; height:10px; border-radius:50%; border:2px solid var(--ink2); transform:translateY(1px); }

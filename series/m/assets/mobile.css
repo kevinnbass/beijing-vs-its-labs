@@ -178,3 +178,666 @@ ol.cards .nq{font-size:16px;line-height:1.4;margin-top:4px}ol.cards .nq i{displa
 ol.cards em{font-style:normal;font-size:15px;color:var(--faint);font-weight:700}
 @media (prefers-reduced-motion:no-preference){.sheet:not([hidden]){animation:up .18s ease-out}@keyframes up{from{transform:translateY(24px);opacity:.6}to{transform:none;opacity:1}}}
 @media (min-width:700px){.frame{margin:0;padding:0}}
+
+/* THE PHONE KIT (scripts/cn_phone_kit.py): the native drawings of a slide's scenes. One place for all 34 pages. */
+.ph-scene{margin:34px 0 8px;border-top:2px solid var(--ink);padding-top:12px}
+.ph-h{margin:0 0 14px;font-size:20px;line-height:1.26;font-weight:800;letter-spacing:-.2px}
+.ph-hl{display:flex;gap:10px;align-items:flex-start}.ph-hl+.ph-hl{margin-top:8px}
+.ph-ring{flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:15px;font-weight:800;line-height:1;margin-top:0}
+.ph-ring.ph-rlt{background:#fff;color:var(--ink)}
+.ph-cap{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:700;line-height:1.35}
+.ph-head{display:flex;align-items:center;gap:8px;margin:20px 0 8px}
+.ph-sub{display:flex;gap:9px;align-items:center;font-size:17px;font-weight:700;margin:18px 0 6px;line-height:1.3}
+a.ph-pt.ph-sub,a.ph-pt.ph-head{display:flex;min-height:44px}
+.ph-band{display:block;margin:22px 0 6px;min-height:44px}a.ph-pt.ph-band{display:block;position:relative;padding-right:18px}
+.ph-grp+.ph-grp>.ph-band:first-child,.ph-spine+.ph-band,.ph-spine+a.ph-band{margin-top:40px}      /* k14 (bvl-21 (3)): air between one band and the next, as the slide's panels stand apart */
+.ph-band .bn{display:block;border-left:5px solid var(--ink);padding-left:9px;font-size:18px;font-weight:800;line-height:1.3}
+.ph-band .bp{display:block;padding-left:14px;font-size:14px;color:var(--mut);line-height:1.4;margin-top:3px}
+a.ph-pt.ph-band::after{content:"";position:absolute;right:4px;top:12px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-tx{font-size:16px;line-height:1.5;margin:6px 0}
+.ph-note,.ph-scene p.ph-note{font-size:14px;line-height:1.45;color:var(--mut);margin:6px 0 10px}
+a.ph-pt.ph-note{display:flex;align-items:center;min-height:44px;margin:2px 0 6px}
+a.ph-pt{display:block;color:inherit;text-decoration:none;-webkit-tap-highlight-color:rgba(237,161,0,.18)}
+a.ph-pt:active,a.ph-pt.sel{background:#f2e6c4 !important}
+.ph-grp+.ph-grp{margin-top:6px}
+/* notes */
+ul.ph-notes{list-style:none;margin:4px 0 8px;padding:0}
+ul.ph-notes li{border-top:1px solid var(--grid)}ul.ph-notes li:first-child{border-top:0}
+ul.ph-notes .it,ul.ph-notes a.ph-pt.it{display:flex;gap:10px;align-items:flex-start;padding:10px 2px;min-height:44px;font-size:15.5px;line-height:1.48}
+ul.ph-notes .bu{flex:none;width:6px;height:6px;border-radius:50%;background:var(--mut);margin-top:9px}
+ul.ph-notes a.ph-pt.it{position:relative;padding-right:22px}
+a.ph-pt.it::after,a.ph-sr.item::after,a.ph-tray::after,a.ph-r::after,a.ph-pt.br::after,a.ph-pt.qq::after,a.ph-pt.nb::after,a.ph-pt.ri::after,a.ph-pt.sk::after{content:"";position:absolute;right:4px;top:18px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+/* trays of unit dots */
+.ph-trays{position:relative}
+.ph-trays.arr{padding-left:20px}
+.ph-trays.arr::before{content:"";position:absolute;left:6px;top:8px;bottom:12px;width:2px;background:#c3c2b7}
+.ph-trays.arr::after{content:"";position:absolute;left:1px;bottom:0;border-left:6px solid transparent;border-right:6px solid transparent;border-top:12px solid #c3c2b7}
+.ph-trays .ph-zone{margin:22px 0 8px}.ph-trays .ph-zone:first-child{margin-top:4px}
+a.ph-tray,a.ph-pt.ph-tray{position:relative;display:flex;flex-direction:column;background:#f2efe8;border-radius:10px;padding:12px 26px 14px 12px;margin:0 0 10px}
+.ph-tray .tq{font-size:14px;color:var(--mut);font-weight:600;line-height:1.3}
+.ph-tray .tnum{font-size:28px;font-weight:800;letter-spacing:-.7px;line-height:1.12}
+.ph-tray .td{font-size:15.5px;font-weight:600;line-height:1.38;margin:3px 0 6px}
+.ph-tray .tsrc{display:flex;gap:7px;align-items:flex-start;font-size:14px;color:var(--mut);line-height:1.38}.ph-tray .tsrc .mk{flex:none;margin-top:3px}
+.ph-tray .dots{display:block;margin:12px 0 0;max-width:100%;height:auto}
+a.ph-gate,a.ph-pt.ph-gate{display:flex;align-items:center;justify-content:center;min-height:50px;margin:16px 0 18px;background:var(--ink);color:#fff;border-radius:6px;font-size:14px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;text-align:center;padding:6px 10px}
+/* the spine */
+.ph-spine{margin:6px 0 4px}
+.ph-sr,a.ph-pt.ph-sr{display:grid;grid-template-columns:minmax(0,var(--cl)) 28px minmax(0,var(--cr));column-gap:10px;align-items:stretch;position:relative}
+.ph-spine.one .ph-sr,.ph-spine.one a.ph-pt.ph-sr{grid-template-columns:28px minmax(0,1fr)}
+.ph-sr>.c{position:relative;display:flex;justify-content:center;align-items:flex-start;background:linear-gradient(#c3c2b7,#c3c2b7) center/2px 100% no-repeat}
+.ph-sr>.c .mk{position:relative;margin-top:10px;z-index:1}
+.ph-sr>.l{text-align:right}
+.ph-sr.hd{font-size:15px;font-weight:700;line-height:1.3;padding-bottom:10px}
+.ph-sr.hd>.c{background:linear-gradient(#c3c2b7,#c3c2b7) center bottom/2px 10px no-repeat}
+.ph-sr.hd .hn{display:block;font-weight:400;font-size:13px;color:var(--mut);line-height:1.4;margin-top:3px}
+.ph-sr.tick{min-height:24px}.ph-sr.tick .tk{display:inline-block;font-size:13px;color:var(--mut);line-height:24px}.ph-sr.tick .tk.ph-tkb{font-weight:700;color:var(--ink2)}
+.ph-sr.tick>.c i{position:absolute;top:11.5px;left:50%;width:10px;height:1.5px;margin-left:-5px;background:#c3c2b7}
+a.ph-sr.item{min-height:44px}
+.ph-sr .it{display:block;padding:8px 0 12px}
+.ph-sr .it .dt{display:block;font-size:13px;color:var(--mut);line-height:1.35}
+.ph-sr .it .w{display:block;font-size:15px;line-height:1.38}
+.ph-sr.sl .it .w{font-weight:400;font-size:15px}      /* k39 (S8 (3)): a label's weight is the same left and right, alone or paired: weight is no encoding of the slides */
+.sq{display:flex;flex-wrap:wrap;gap:2.4px;margin:3px 0 8px}.sq i{display:block;width:10px;height:10px;border-radius:2px;background:var(--sq,var(--ink2))}
+.sq.fr{display:block;width:calc(var(--k) * 12.4px + 1.6px);max-width:100%;height:14px;border:1.3px dashed var(--sq,var(--ink2));border-radius:3px}
+.ph-sr .it.dark{background:var(--ink);color:#f7f4ee;border-radius:8px;padding:10px 12px 12px;margin:4px 0 10px}
+.ph-sr .it.dark .dt{color:#fff;font-weight:700;font-size:14px}.ph-sr .it.dark .w{color:#e8e6df}
+.ph-sr .it .tg{display:block;font-size:13px;color:var(--mut)}
+a.ph-sr.item.sr::after{top:20px}a.ph-sr.item.sr .it{padding-right:18px}a.ph-sr.item.sr .it.dark{margin-right:16px;padding-right:12px}
+/* k11: the stem as a band, shaded spans, dashed ticks, items on the spine, a rule beside an item, two items of one date in one row */
+.ph-sr>.c.ph-stb{background:linear-gradient(var(--stem),var(--stem)) center/8px 100% no-repeat}
+.ph-sr.sp{background:var(--spc)}
+.ph-sr.tick.da{background-image:repeating-linear-gradient(to right,var(--ink2) 0 5px,transparent 5px 9px);background-size:100% 1.5px;background-position:0 11.5px;background-repeat:no-repeat}
+.ph-sr.tick.da .tk{background:var(--bg);padding:0 4px;position:relative}.ph-sr.tick.da.sp .tk{background:var(--spc)}
+.ph-sr.sc>.c{grid-column:2;grid-row:1;z-index:0}.ph-spine.one .ph-sr.sc>.c{grid-column:1}
+.ph-sr.sc>.cstrip{grid-column:1 / -1;grid-row:1;z-index:1;margin:6px 0}
+.ph-sr.sc .cstrip{position:relative;display:flex;align-items:center;justify-content:center;gap:9px;background:var(--cb);color:var(--cf);border-radius:7px;padding:9px 26px 10px 12px;min-height:40px;text-align:center}
+.ph-sr.sc .cstrip .cm{flex:none;display:flex}.ph-sr.sc .cstrip .cw{min-width:0}
+.ph-sr.sc .cstrip .dt{display:block;font-size:13px;font-weight:700;opacity:.85;line-height:1.35}.ph-sr.sc .cstrip .w{display:block;font-size:15px;font-weight:600;line-height:1.38}
+a.ph-sr.item.sc::after{top:50%;margin-top:-4px;right:10px;z-index:2}
+.ph-sr .it.rl{position:relative;padding-left:12px}
+.ph-sr .it.rl::before{content:"";position:absolute;left:0;top:9px;bottom:12px;width:4px;border-radius:2px;background:linear-gradient(var(--r1) 50%,var(--r2) 50%)}
+.ph-sr.sl .it.rl{padding-left:0;padding-right:12px}.ph-sr.sl .it.rl::before{left:auto;right:0}      /* a left lane's words end at the spine: the bar stands beside them there */
+.ph-sr.pair{min-height:44px}
+.ph-sr.pair a.ph-pl,.ph-sr.pair a.ph-pr,.ph-sr.pair div.ph-pl,.ph-sr.pair div.ph-pr{display:flex;gap:6px;align-items:flex-start;min-height:44px;color:inherit;text-decoration:none}
+.ph-sr.pair .ph-pl{justify-content:flex-end;text-align:right}.ph-sr.pair .pm{flex:none;margin-top:10px}
+.ph-sr.pair>.c i{position:absolute;top:17px;left:50%;width:14px;height:2px;margin-left:-7px;background:#8c8e84}
+/* rows on rails */
+.ph-rt{margin:4px 0 0}
+.ph-rch{display:flex;flex-direction:column;gap:3px;margin:0 0 10px;font-size:13px;color:var(--mut);line-height:1.4}
+.ph-rch span:not(:last-child){font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.ph-rch span:last-child{font-style:italic}
+.ph-rh{position:sticky;top:0;z-index:3;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;min-height:44px;padding:8px 0;background:var(--bg);border-bottom:1px solid var(--rule)}
+.ph-rh .ph-rrn{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+.ph-rh .ph-rrn i{display:inline-block;width:11px;height:11px;border-radius:50%}
+.ph-jump{display:flex;flex-wrap:wrap;align-items:center;margin:0 0 6px;font-size:16px}
+.ph-jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 2px;color:var(--link);font-weight:650}
+.ph-jump a+a::before{content:"·";color:var(--mut);font-weight:400;padding:0 10px}
+.ph-rgh{scroll-margin-top:52px}
+.ph-rg{position:relative}
+.ph-rgh{display:grid;grid-template-columns:74px minmax(0,1fr);column-gap:6px;font-size:15px;font-weight:800;letter-spacing:.04em}
+.ph-rgh .yr{display:block;padding:12px 0 6px;border-top:2px solid var(--ink2)}
+a.ph-r,a.ph-pt.ph-r{position:relative;display:grid;grid-template-columns:74px minmax(0,1fr);column-gap:6px;min-height:58px}
+.ph-rs{position:relative;display:block;background:var(--strip)}
+.ph-rs .mkp{position:absolute;width:18px;height:18px}.ph-rs .mkp .mk{display:block}
+.ph-rs .th{position:absolute;width:3px;background:var(--ink);opacity:.9}
+.ph-rs .th.da{width:0;background:none;border-left:2px dashed var(--ink)}
+.ph-rs .tn{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--ink)}
+.ph-rs .tn.da{background:var(--bg);box-shadow:inset 0 0 0 2px var(--ink)}
+.ph-rs .ar{position:absolute}
+.ph-rw{display:block;padding:9px 22px 14px 0;border-top:1px solid var(--grid)}
+.ph-rw .dt{display:block;font-size:13px;font-weight:600;color:var(--mut);line-height:1.35}
+.ph-rw .tt{display:block;font-size:17px;font-weight:700;line-height:1.3;margin:1px 0 3px}
+.ph-rw .who{display:flex;gap:7px;align-items:flex-start;font-size:14px;color:var(--ink2);line-height:1.4}.ph-rw .who .mk{flex:none;margin-top:4px}
+.ph-rw .ml{display:block;font-size:14px;font-weight:700;margin-top:6px}
+.ph-rw .cl{display:block;font-size:15.5px;line-height:1.46;margin-top:8px}
+.ph-rw .ca{display:block;font-size:14px;line-height:1.45;color:var(--ink2);font-style:italic;margin-top:5px}
+.ph-rw.tl{font-size:14px;font-weight:600;line-height:1.35;padding:8px 0}.ph-rw.tl span{display:block}
+a.ph-r.thl{min-height:44px}a.ph-r.thl::after{display:none}
+/* ladder, flow, quotations, bars, numbers, key, struck claims, folds */
+.ph-ladder .rung{background:var(--rg,rgba(235,104,52,calc(var(--sh) * .22)));border-left:5px var(--rs,solid) var(--re,rgba(201,80,31,calc(.35 + var(--sh) * .65)));border-radius:0 8px 8px 0;margin:0 0 8px;padding:8px 10px 6px}
+.ph-ladder .rung.hm .rh{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:9px;align-items:start}.ph-ladder .rung.hm .rh .rmk{grid-row:1 / span 3}.ph-ladder .rung.hm .rh>span:not(.rmk){grid-column:2}
+/* k49 C2 */ .ph-ladder .rung.ph-rol{border:2px dashed var(--ro);border-radius:8px}.ph-ladder .rung .ph-rhold{margin:10px 0 2px}.ph-ladder .rung .ph-rhold>:last-child{margin-bottom:0}
+.ph-ladder.ends{position:relative;padding-left:22px}
+.ph-ladder.ends::before{content:"";position:absolute;left:7px;top:30px;bottom:30px;width:2px;background:#9d9f96}
+.ph-ladder.ends::after{content:"";position:absolute;left:2px;border-left:6px solid transparent;border-right:6px solid transparent}
+.ph-ladder.ends.up::after{top:22px;border-bottom:11px solid #9d9f96}.ph-ladder.ends.dn::after{bottom:22px;border-top:11px solid #9d9f96}
+.ph-ladder .lde{display:flex;align-items:center;min-height:26px;margin:0 0 6px}.ph-ladder .lde.ph-ldb{margin:2px 0 0}
+.ph-ladder a.ph-pt.rh{position:relative;padding-right:18px}.ph-ladder a.ph-pt.rh::after{content:"";position:absolute;right:4px;top:14px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-ladder .rh{display:block;padding:2px 0 6px}.ph-ladder a.rh,.ph-ladder a.ph-pt.rh{min-height:44px}.ph-ladder .ph-lrn{display:block;font-size:17px;font-weight:700}.ph-ladder .rnn{display:block;font-size:14px;color:var(--ink2)}.ph-ladder .rnf{display:block;font-size:13px;font-weight:700;color:var(--mut)}
+.ph-ladder a.ri,.ph-ladder a.ph-pt.ri{position:relative;display:flex;gap:9px;align-items:flex-start;padding:8px 18px 8px 0;border-top:1px solid rgba(0,0,0,.07);font-size:15px;line-height:1.42;min-height:44px}.ph-ladder .ri .mk{flex:none}
+ol.ph-flow{list-style:none;margin:4px 0;padding:0}
+ol.ph-flow .st{display:block;background:#f2efe8;border-radius:8px;padding:10px 12px;font-size:15.5px;line-height:1.42;min-height:44px}
+ol.ph-flow .fa{display:flex;align-items:center;gap:8px;padding:2px 0 2px 14px;font-size:14px;color:var(--mut)}
+.ph-qs{margin:6px 0 14px}
+.ph-qs .qh{display:block;padding:2px 0 6px;min-height:44px}
+.ph-qs .hd{display:block;border-left:5px solid var(--ink);padding-left:9px;font-size:16px;font-weight:700;line-height:1.35}
+.ph-qs .ld{display:block;font-size:14.5px;color:var(--mut);line-height:1.45;margin-top:6px}
+.ph-qs a.qq{position:relative;display:block;padding:10px 20px 10px 0;border-top:1px solid var(--grid)}
+.ph-qs .qz{display:block;font-size:19px;font-weight:500;line-height:1.45}
+.ph-qs .en{display:block;font-size:14.5px;line-height:1.45;color:var(--ink2);margin-top:4px}
+.ph-bars a.br,.ph-bars div.br{position:relative;display:block;padding:10px 20px 12px 0;border-top:1px solid var(--grid)}
+.ph-bars .tw{position:relative;display:block}
+.ph-bars .ph-btr i.gl{width:1.5px;background:#fff;z-index:0}      /* k39 (bvl-14 (c)): the scale's lines run under the fills, not through them */.ph-bars .ph-btr i.ph-bf,.ph-bars .ph-btr i.ph-bf2,.ph-bars .ph-btr i.ph-btk{z-index:1}
+.ph-bars .tw i.rl{position:absolute;top:-5px;bottom:-5px;width:0;border-left:2px dashed var(--ink);z-index:3}
+.ph-bars .tw i.pt2{position:absolute;top:0;width:10px;height:10px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 1.5px var(--bg);z-index:3}
+.ph-bars .bpl,.ph-bars .gi{position:relative;display:block;height:22px;margin-top:3px}.ph-bars .bpl.n2,.ph-bars .gi.n2{height:40px}.ph-bars .bpl.n3,.ph-bars .gi.n3{height:58px}
+.ph-bars .gx{position:absolute;top:2px;font-size:13px;line-height:18px;color:var(--mut);white-space:nowrap}.ph-bars .gx.r2{top:20px}.ph-bars .gx.r3{top:38px}
+.ph-bars .brl{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ink2);margin:2px 0 8px}.ph-bars .brl i{flex:none;width:0;height:18px;border-left:2px dashed var(--ink)}
+.ph-bars .gx.ac{transform:translateX(-50%)}.ph-bars .gx.ar{transform:translateX(-100%)}
+.ph-bars .bpl .gx{color:var(--ink2)}
+.ph-bars .bgrid{padding:0 20px 0 0;margin:0 0 6px}
+.ph-bars.big .bv{font-size:26px;font-weight:800;letter-spacing:-.5px;line-height:1.15;margin:3px 0 7px}
+.ph-bars .br>.ph-l{margin-top:8px}
+.ph-bars .bt{display:block;font-size:15px;line-height:1.35}.ph-bars .wh{color:var(--mut);font-size:14px}
+.ph-bars .bv{display:block;font-size:15px;font-weight:600;margin:2px 0 6px}
+.ph-bars .ph-btr{position:relative;display:block;height:10px;border-radius:5px;overflow:hidden}
+.ph-bars .ph-btr i{position:absolute;top:0;bottom:0;left:0;display:block}.ph-bars .ph-btr .ph-bf.ol{background:var(--bg);border:2px solid;box-sizing:border-box}.ph-bars .ph-btr .ph-bf{border-radius:5px}.ph-bars .ph-btr .ph-bf2{opacity:.55}.ph-bars .ph-btr .ph-btk{width:3px}
+.ph-num{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;margin:12px 0}
+.ph-num .nb{position:relative;display:block;padding:4px 14px 4px 0;min-height:44px}
+.ph-num .n{display:block;font-weight:800;font-size:26px;letter-spacing:-.6px;line-height:1.12;overflow-wrap:normal}.ph-num .n small{font-size:17px;color:var(--mut)}
+.ph-num .t{display:block;font-size:14.5px;color:var(--mut);line-height:1.38;margin-top:3px}
+.ph-key{display:flex;flex-direction:column;gap:7px;margin:6px 0 10px;font-size:15px;line-height:1.4}
+.ph-key>span{display:flex;gap:9px;align-items:flex-start}.ph-key .mk{flex:none;margin-top:2px}.ph-key em{font-style:normal;color:var(--mut)}
+.ph-struck a.sk{position:relative;display:block;padding:10px 18px 10px 0;border-top:1px solid var(--grid)}
+.ph-struck .cl{display:block;font-size:18px;font-weight:700;color:var(--mut);text-decoration-thickness:2px}
+.ph-struck .in{display:flex;gap:8px;align-items:flex-start;font-size:15px;line-height:1.42;margin-top:4px}.ph-struck .in svg{flex:none;margin-top:5px}
+.ph-mult .ph-panel{border-top:1px solid var(--rule);padding:10px 0 6px}
+.ph-mult a.mp,.ph-mult a.ph-pt.mp{position:relative;display:block;min-height:44px}
+.ph-mult .mt{display:block;font-size:16px;font-weight:700;line-height:1.3;padding-right:18px}.ph-mult .ms{display:block;font-size:15px;color:var(--ink2);margin:2px 0 4px}
+.ph-mult .ph-chart{display:block;width:100%;height:auto;margin:4px 0}
+.ph-mult .mn{display:block;font-size:13px;color:var(--mut);line-height:1.4}.ph-mult .mv{display:block;font-size:15px;line-height:1.42;margin-top:4px}
+.ph-mult a.mvt,.ph-mult a.ph-pt.mvt{position:relative;display:block;min-height:44px;padding:4px 16px 4px 0}
+a.ph-pt.mp::after,a.ph-pt.mvt::after{content:"";position:absolute;right:4px;top:14px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+details.ph-fold{margin:2px 0 8px}
+details.ph-fold>summary{display:flex;align-items:center;min-height:44px;color:var(--link);font-size:16px;cursor:pointer;list-style:none;border-top:1px solid var(--grid)}
+details.ph-fold>summary::-webkit-details-marker{display:none}
+details.ph-fold[open]>summary{display:none}
+.ph-ul{text-decoration-line:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.ph-ul-solid{text-decoration-color:var(--ink)}.ph-ul-orange{text-decoration-color:#eda100}.ph-ul-open{text-decoration-style:double;text-decoration-color:var(--ink2)}.ph-ul-dotted{text-decoration-style:dotted;text-decoration-color:#6250d6}
+/* k7: one part of several lines (lines(), block()) */
+.ph-l{display:block;min-width:0}
+.ph-l>span{display:block}
+.ph-l .l-time{font-size:13.5px;font-weight:600;color:var(--mut);line-height:1.35}
+.ph-l .l-title{font-size:17px;font-weight:700;line-height:1.3;margin:1px 0 3px}
+.ph-l .l-tag{display:flex;gap:7px;align-items:center;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);line-height:1.35;margin:4px 0 2px}
+.ph-l .l-tag .mk,.ph-l .l-src .mk{flex:none}
+.ph-l .l-head{font-size:16px;font-weight:700;line-height:1.38;margin:5px 0 2px}
+.ph-l .l-body{font-size:16px;font-weight:400;line-height:1.5;margin:5px 0}
+.ph-l .l-q{border-left:3px solid var(--lc,var(--ink2));padding:1px 0 2px 11px;margin:9px 0}
+.ph-l .l-q .qz{display:block;font-size:18.5px;font-weight:500;line-height:1.45}
+.ph-l .l-q .en{display:block;font-size:15px;font-weight:400;line-height:1.45;color:var(--ink2);margin-top:3px}
+.ph-l .l-src{display:flex;gap:7px;align-items:flex-start;font-size:14px;font-weight:400;color:var(--ink2);line-height:1.42;margin:3px 0}.ph-l .l-src .mk{margin-top:2px}
+.ph-l .l-note{font-size:14px;font-weight:400;color:var(--mut);line-height:1.45;margin:4px 0}
+.ph-l .l-word{font-size:13.5px;font-weight:400;color:var(--mut);line-height:1.35;margin:2px 0}
+.ph-l>span:first-child{margin-top:0}
+.ph-l .l-name{font-size:20px;font-weight:800;line-height:1.25;letter-spacing:-.2px;margin:2px 0 3px}
+.ph-l .l-sub{font-size:15px;font-weight:400;color:var(--ink2);line-height:1.42;margin:2px 0}
+.ph-blk.bk-dk .ph-l .l-sub{color:#e8e6df}
+.ph-l .l-num{display:flex;gap:9px;align-items:center;font-size:28px;font-weight:800;letter-spacing:-.6px;line-height:1.15;margin:0 0 6px}.ph-l .l-num .mk{flex:none}
+.ph-rowh,a.ph-pt.ph-rowh{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;margin:30px 0 10px;padding:12px 20px 4px 0;border-top:1.5px solid var(--ink2);min-height:44px}
+.ph-rowh .rhm{grid-row:1 / span 2;padding-top:5px}.ph-rowh .rhn,.ph-rowh .rhd{grid-column:2}
+.ph-rowh:not(:has(.rhm)) .rhn,.ph-rowh:not(:has(.rhm)) .rhd{grid-column:1 / -1}
+.ph-rowh .rhn{display:block;font-size:24px;font-weight:800;line-height:1.2;letter-spacing:-.4px}
+.ph-rowh .rhd{display:block;font-size:15px;color:var(--ink2);line-height:1.42;margin-top:4px}
+a.ph-pt.ph-rowh::after{content:"";position:absolute;right:4px;top:22px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-scene>.ph-rowh:first-of-type{margin-top:8px}
+.ph-blk.ph-actor{margin:12px 0 6px}
+/* k20 (bvl-18's prototype): rows on a scale, a stacked bar, a table of cells */
+.ph-scg{margin:4px 0 14px}.ph-scg .ph-gh{display:block;padding:12px 0 4px;border-top:2px solid var(--ink2)}
+.ph-scg .ph-gn{display:block;font-size:17px;font-weight:800;line-height:1.3}.ph-scg .ph-gs{display:block;font-size:13px;color:var(--mut);line-height:1.35}
+svg.ph-sax{display:block;margin:4px 0 0;width:calc(100% - 20px)}      /* the rows' tracks stand inside a 20 px right padding: the axis too */
+a.ph-pt.ph-scr,.ph-scr{position:relative;display:block;min-height:44px;padding:9px 20px 4px 0;border-top:1px solid var(--grid);font-size:15px;line-height:1.4}
+.ph-scr .ph-scv{font-weight:800;color:var(--ink)}.ph-scr .ph-scw{color:var(--ink2)}.ph-scr .ph-scs{display:block;font-size:14px;color:var(--mut);line-height:1.42;margin-top:3px}
+.ph-scr.ph-nomark{padding-bottom:10px}.ph-scr svg.ph-trk{display:block;margin:2px 0 0}
+a.ph-pt.ph-scr::after,a.ph-pt.ph-sg::after,a.ph-pt.ph-ce::after{content:"";position:absolute;right:4px;top:18px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-stk{margin:8px 0 16px}.ph-sth{display:flex;align-items:center;min-height:44px}.ph-sth .ph-sh{font-size:16px;font-weight:400;line-height:1.35;color:var(--mut)}.ph-sth .ph-sh .ty-b{color:var(--ink)}
+svg.ph-sbar{display:block;margin:4px 0 6px}
+ul.ph-segs{list-style:none;margin:0;padding:0}ul.ph-segs li{border-top:1px solid var(--grid)}
+a.ph-pt.ph-sg{position:relative;display:flex;gap:10px;align-items:flex-start;min-height:44px;padding:11px 20px 8px 0;font-size:15px;line-height:1.4}
+.ph-segs .ph-sw{flex:none;display:inline-block;width:16px;height:16px;border-radius:4px;margin-top:2px}
+.ph-segs .ph-sw.ph-ht{background:repeating-linear-gradient(45deg,#e6e2d7 0 3px,#bdbbb0 3px 5.2px);border:1px solid #8c8e84}
+.ph-cells .ph-cr{padding:8px 0 4px;border-top:1px solid var(--grid)}.ph-cells .ph-crh{font-size:13px;font-weight:700;color:var(--mut);line-height:1.35;margin:0 0 4px}
+.ph-cells .ph-cc{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}
+a.ph-pt.ph-ce{position:relative;display:flex;flex-direction:column;min-height:44px;padding:5px 6px 6px 7px;background:#f2efe8;border-radius:7px}
+a.ph-pt.ph-ce::after{display:none}      /* a cell is a panel: at 320 to 360 px its company's name needs the width a chevron would take */
+.ph-cells .ph-cn{display:flex;gap:5px;align-items:center;font-size:13px;color:var(--mut);line-height:1.3}.ph-cells .ph-cn .mk{flex:none}
+.ph-cells .ph-cv{font-size:15px;font-weight:700;line-height:1.3;overflow-wrap:anywhere}.ph-cells .ph-cu{font-size:13px;color:var(--mut);line-height:1.3}
+/* k21 (bvl-10's prototype): ribbons, ribbon key, links, places */
+.ph-rbs{margin:8px 0 6px}
+a.ph-pt.ph-rb{position:relative;display:block;min-height:44px;font-weight:400}
+.rb-head{display:flex;gap:10px;align-items:flex-start;padding:6px 18px 10px 0}.rb-hm{flex:none;display:inline-flex;margin-top:1px}.rb-hl{display:block;min-width:0}
+a.ph-pt.ph-rb.rb-only-head{border-top:1px solid var(--grid)}
+.rb-row{display:grid;grid-template-columns:var(--pw) 8px minmax(0,1fr);align-items:end;min-height:44px}
+.rb-pl{display:flex;flex-direction:column;align-items:flex-end;justify-content:flex-end;padding:6px 8px 0 0;text-align:right;min-width:0;align-self:stretch}
+.rb-pw{display:flex;flex-direction:column;align-items:flex-end;font-size:14px;line-height:1.3;color:var(--ink2);margin-bottom:6px}
+.rb-pw b{font-size:15px;color:var(--ink)}
+.rb-pw svg.mk{margin-bottom:3px}
+.rb-gh{display:block;align-self:stretch;opacity:.55;margin:0 -8px 10px 0}
+.rb-gate .rb-gt{align-self:stretch;background:var(--gc)}
+.rb-border .rb-gt{align-self:end;display:flex;justify-content:center}.rb-border .rb-gt i{display:block;width:6.5px;border-radius:3px;background:var(--gc);margin-bottom:4px}
+.rb-rr{display:flex;flex-direction:column;padding:8px 0 0 8px;min-width:0}
+.rb-lab{display:block;font-size:14.2px;line-height:1.36;color:var(--ink2);padding-right:18px;margin-bottom:6px;text-transform:none;letter-spacing:0;font-weight:400}
+.rb-num{font-size:15.5px;color:var(--ink);font-weight:700;margin-right:1px}
+.rb-bd{display:block;margin:0 0 10px -8px}
+.rb-bd.rb-ol{border:2.3px solid;box-sizing:border-box;margin-left:0}
+.rb-ea{display:block;text-align:right;font-size:13px;color:var(--mut);margin:-4px 0 6px}
+.ph-rkey{display:flex;flex-direction:column;gap:8px;margin:14px 0 10px}
+.rk-row{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--ink2)}
+.rk-row i{display:block;flex:none;width:34%}
+.rk-nt{font-size:14px;color:var(--mut);line-height:1.45}
+.ph-links{margin:0 0 4px}
+a.ph-pt.ph-lk{position:relative;display:block;min-height:44px;padding:4px 20px 4px 0;border-top:1px solid var(--grid)}
+.lk-row{display:flex;align-items:center;gap:6px;min-height:36px;font-size:15px;font-weight:700;line-height:1.3}
+.lk-a,.lk-b{display:inline-flex;align-items:center;gap:6px;flex:0 1 auto;min-width:0}
+.lk-body{display:block;margin:2px 0 6px}
+.lk-ln{display:block;flex:1 1 auto;min-width:26px;height:0}.lk-hd{flex:none;margin-left:-6px}
+/* k49 (bvl-10 (A), the session as keeper, Dec 1): an end never shrinks under its words; a row too narrow for both ends and the least line sets its b end on a line of its own at the right */ .lk-row{flex-wrap:wrap;row-gap:2px}.lk-a,.lk-b{flex:0 0 auto;max-width:100%}.lk-b{margin-left:auto}
+/* k49 (bvl-10 F23-17-1): a place-only row: mark and bold name on one line, the count whole under them, the tap's sign beside the words (not at the row's far right) */ .rb-pwo .rb-pn{display:inline-flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:3px 6px;max-width:100%}.rb-pwo .rb-pn svg.mk{margin-bottom:0}a.ph-pt.ph-rb.rb-pot::after{display:none}a.ph-rb.rb-pot .rb-pn{position:relative;padding-right:14px}a.ph-rb.rb-pot .rb-pn::after{content:"";position:absolute;right:1px;bottom:7px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-places{display:grid;grid-template-columns:repeat(var(--pc),minmax(0,1fr));gap:0 12px;margin:6px 0 8px}
+a.ph-pt.ph-pc{position:relative;display:flex;align-items:center;gap:8px;min-height:44px;padding:2px 16px 2px 0;border-top:1px solid var(--grid);font-size:15px;font-weight:600}
+.pc-mk{flex:none;display:inline-flex}
+.pc-nms{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px;min-width:0}
+.pc-jn{display:inline-block;width:14px;height:1.5px;background:var(--mut)}
+.ph-rb svg.mk,.ph-lk svg.mk,.ph-pc svg.mk{flex:none}
+a.ph-pt.ph-rb::after,a.ph-pt.ph-lk::after,a.ph-pt.ph-pc::after{content:"";position:absolute;right:4px;top:18px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+/* k22 (bvl-26's prototype): gates crossed by strands, the strands' ends, a closing paragraph set large */
+.ph-gates,.ph-ends{position:relative;padding-left:48px}
+.ph-gates>i.sd,.ph-ends .ph-strs i.sd{position:absolute;top:0;bottom:0;width:4px;background:var(--ink);border-radius:1px}
+.ph-gate1,.ph-end1{position:relative;border-top:1px solid var(--rule);padding:14px 0 6px}
+.ph-gate1>svg.gb{position:absolute;left:-48px;top:-6px}
+a.ph-pt.gw,a.ph-pt.ew{position:relative;display:block;padding:0 20px 6px 0;min-height:44px}
+a.ph-pt.gw::after,a.ph-pt.ew::after{content:"";position:absolute;right:4px;top:10px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-gates .gh{display:flex;gap:10px;align-items:flex-start}.ph-gates .gh .mk{flex:none}
+.ph-gates .gt{font-size:18px;font-weight:800;line-height:1.3;letter-spacing:-.2px;padding-top:1px}
+.ph-gates .gx,.ph-ends .ex{display:block;font-size:15.5px;line-height:1.48;margin-top:8px}
+.ph-gates .gn,.ph-ends .en2{display:block;font-size:13.5px;font-style:italic;color:var(--mut);line-height:1.45;margin-top:6px}
+.ph-gates .gl{display:block;margin-top:10px;padding-top:8px;border-top:1px dashed var(--rule)}
+.ph-gates .glw{display:block;font-size:16px;font-weight:700;line-height:1.35;margin-top:2px}
+.ph-gates .ph-mtg,.ph-ends .ph-mtg{margin:0}.ph-mtg.il .ph-mtx{margin:0 0 0 6px;font-size:13px}
+.ph-ends .ph-strs{position:absolute;left:-48px;top:0;bottom:0;width:48px}
+.ph-ends .ph-strs svg.sa{position:absolute;left:0;top:0}
+.ph-ends .eh{display:block;font-size:21px;font-weight:800;line-height:1.25;letter-spacing:-.3px;padding-top:9px}
+.ph-end1:first-child{border-top:0}
+.ph-end1.apart .ex{margin-top:6px}.ph-end1.apart .ph-cap,.ph-gates .gl .ph-cap{display:block}
+p.ph-close{font-size:18px;font-weight:700;line-height:1.42;margin:16px 0 6px;padding-top:14px;border-top:1px solid var(--rule)}
+/* k23 (bvl-06): rows of rates on a small scale */
+.ph-rates{margin:4px 0 8px}
+.ph-rtg{margin:0 0 14px}
+.ph-rth,.ph-rtl{display:grid;grid-template-columns:minmax(0,1fr) minmax(116px,140px) 50px;column-gap:8px;align-items:center}
+.ph-rth{padding:12px 20px 2px 0;border-top:2px solid var(--ink2);scroll-margin-top:12px}.ph-rth .ph-rtn{grid-column:1 / -1;font-size:16px;font-weight:800;line-height:1.3}
+.ph-rth .rs{grid-column:2;grid-row:2;margin-top:2px}
+.ph-rates>.ph-jump{flex-direction:column;align-items:flex-start}.ph-rates>.ph-jump a+a::before{content:none}
+a.ph-pt.ph-rtr,div.ph-rtr{position:relative;display:block;min-height:44px;padding:5px 20px 5px 0;border-top:1px solid var(--grid)}
+.ph-rtl{min-height:34px}.ph-rtl .ph-rtn{font-size:14.5px;line-height:1.3}.ph-rtl .ph-rtn b{display:inline;margin:0}.ph-rtl .rsub{color:var(--mut);font-size:13px;white-space:nowrap}
+/* k49 (bvl-16 sep=True) */ .ph-rtl .ph-rtn.ph-rtns{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:13px;overflow:hidden}.ph-rtns>b{min-width:0}.ph-rtns>.rsub{position:relative}.ph-rtns .rsd{position:absolute;left:-9px;top:0;font-style:normal}
+.ph-rtl .rv{font-size:14.5px;font-weight:700;text-align:right;line-height:1.25}
+svg.ph-rtk{display:block;width:100%;height:auto;min-width:116px}
+.ph-rtr.full>.ph-l{margin:4px 0 4px}
+a.ph-pt.ph-rtr::after{content:"";position:absolute;right:4px;top:18px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-sr .it svg.ph-rtk{max-width:140px;margin:4px 0 2px}
+.ph-rtg.wide .ph-rth,.ph-rtg.wide .ph-rtl{grid-template-columns:minmax(0,1fr) auto}
+.ph-rtg.wide .ph-rth .rs,.ph-rtg.wide .ph-rtl .rs{grid-column:1 / -1;grid-row:2}.ph-rtg.wide .ph-rtl .rv{grid-column:2;grid-row:1}
+.ph-rtg.wide svg.ph-rtk{min-width:0;max-width:none}.ph-rth .ph-rtn .jh-sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px}
+.ph-num .nb:only-child{grid-column:1 / -1}      /* k34 (bvl-16): a lone big number at the full width */
+.ph-sr .it .inl{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}.ph-sr .it .inl .dt.di{display:inline;font-size:13.5px;color:var(--ink2);font-weight:600}
+.ph-sr .it .inl svg,.ph-sr .it .inl .sq{margin:0}
+/* k26 (bvl-05): a map as bands, north to south, west to east */
+.ph-tmap{margin:8px 0 10px}
+.ph-tmap .tm-b{display:flex;flex-wrap:wrap;gap:4px;padding:4px 0;border-top:1px dotted var(--rule)}.ph-tmap .tm-b:first-child{border-top:0}
+.ph-tile,a.ph-pt.ph-tile{display:flex;flex-direction:column;justify-content:center;min-height:44px;min-width:44px;padding:4px 7px 5px;border-radius:5px;background:var(--tf);color:var(--ti,var(--ink));flex:0 1 auto}
+.ph-tile.tm-da,a.ph-pt.ph-tile.tm-da{background:var(--bg);outline:1.6px dashed var(--tf);outline-offset:-1.6px}
+.ph-tile .tm-n{display:flex;align-items:center;gap:4px;font-size:14px;font-weight:600;line-height:1.2;letter-spacing:-.1px}.ph-tile .tm-m{display:inline-flex;gap:2px}
+.ph-tile .tm-v{display:block;font-size:18px;font-weight:800;letter-spacing:-.4px;line-height:1.1;margin-top:1px}
+.ph-tmap .tm-b{gap:3px}
+/* k27 (bvl-24): a clip as a bar of time down the page */
+.ph-clip{position:relative;margin:14px 0 18px 0}
+.ph-clip .cb-sg{position:absolute;left:52px;width:22px;border-radius:2px}
+.ph-clip .cb-sg.cut{border-top:1.5px solid var(--bg)}
+.ph-clip .cb-tk{position:absolute;left:0;width:76px;height:0}
+.ph-clip .cb-tk i{position:absolute;left:44px;top:0;width:34px;height:1px;background:var(--axis,#c3c2b7)}
+.ph-clip .cb-tk b{position:absolute;right:36px;top:-9px;font-size:13px;font-weight:400;color:var(--mut);line-height:18px;white-space:nowrap}
+.ph-clip .cb-w{position:absolute;left:84px;right:0;transform:translateY(-50%);font-size:13px;color:var(--ink2);line-height:1.2}
+/* k28 (bvl-19): a panel's head as the slide sets it */
+.ph-mult .mpl{display:block;margin:0 0 2px}.ph-mult .msb{display:block;font-size:14px;color:var(--mut);line-height:1.4;margin:1px 0 2px}
+.ph-mult .mbig{display:block;font-size:28px;font-weight:800;letter-spacing:-.6px;line-height:1.15;margin:4px 0 2px}
+.ph-mult .ms+.ms{margin-top:0}
+/* k30: a dashed spine, its tail and its head; unit squares filled and outlined, in colours, with a count at the left; pills; quote_set's rule and whole */
+.ph-sr>.c.da{background:repeating-linear-gradient(to bottom,#9d9f96 0 5px,transparent 5px 9px) center/2px 100% no-repeat}
+.ph-sr.tail{min-height:30px}.ph-sr.tail>.c{background:repeating-linear-gradient(to bottom,#9d9f96 0 5px,transparent 5px 9px) center/2px 100% no-repeat}
+.ph-spine.hd-ar{position:relative;padding-top:14px}
+.ph-spine.hd-ar::before{content:"";position:absolute;top:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:11px solid #9d9f96;left:8px}
+.ph-spine.hd-ar::after{content:"";position:absolute;top:10px;height:6px;width:2px;background:#9d9f96;left:13px}
+.ph-spine.two.hd-ar::before,.ph-spine.two.hd-ar::after{display:none}
+.sq i.ph-sqo{background:transparent;box-shadow:inset 0 0 0 1.6px var(--sq,var(--ink2))}
+.sqr{display:flex;align-items:center;gap:8px}.sqr .sql{flex:none;font-size:14px;font-weight:700;min-width:22px;text-align:right}.sqr .sq{margin:3px 0}
+.ph-qs .hd{border-left-color:var(--qr,var(--ink))}
+.ph-qs.ph-qwh a.qall,.ph-qs.ph-qwh div.qall{position:relative;display:block;padding:2px 20px 8px 0;min-height:44px}
+.ph-qs .qw1{display:block;padding:8px 0 2px;margin-top:6px;border-top:1px solid var(--grid)}
+.ph-qs.ph-qwh a.qall::after{content:"";position:absolute;right:4px;top:12px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-pills,a.ph-pt.ph-pills{position:relative;display:block;min-height:44px;padding:6px 20px 8px 0;margin:4px 0}
+.ph-pills .pl-h{display:block;font-size:14px;font-weight:700;color:var(--ink2);margin:0 0 6px}
+.ph-pills .pl-w{display:flex;flex-wrap:wrap;gap:6px}
+.ph-pills .pl1{display:inline-block;border:1.6px solid var(--pc,var(--ink2));border-radius:999px;padding:2px 10px;font-size:15px;line-height:1.35}
+.ph-pills .pl1.pl-f{background:var(--pc,var(--ink2));color:#fff;font-weight:600}
+/* k39 (bvl-03 (11)): a pair's tick as a tap */
+.ph-sr.pair>.c a.ph-pt.ph-ptk{display:block;position:relative;width:28px;min-height:44px;margin:0 auto}
+.ph-sr.pair>.c a.ph-pt.ph-ptk i{position:absolute;top:17px;left:50%;width:16px;height:3px;margin-left:-8px;background:var(--ink2)}
+/* k39 (S7): a run of empty ticks on one row */
+.ph-sr.tick.ph-trun>.l,.ph-sr.tick.ph-trun>.r{display:block;line-height:24px;padding:0}
+.ph-sr.tick.ph-trun .tk{display:inline;line-height:24px}
+.ph-sr.tick.ph-trun .ph-tsep::before{content:"·";color:var(--mut);padding:0 2px;font-size:13px}
+.ph-sr>.c svg.mk{flex:none;max-width:none}      /* k42 (bvl-11 (5)): a mark wider than the spine's column (a haloed ring) keeps its size, centred on the line */
+.ph-rnum{display:inline-block;min-width:26px;text-align:right;font-size:18px;font-weight:800;line-height:1.3}      /* k42 (bvl-23): a row's number in block(mark=) */
+.ph-tbar .tb{display:inline-block;white-space:nowrap}.ph-tbar .tb b{font-size:17px}.ph-tbar .tb svg+b{font-size:14px;color:var(--ink2)}      /* k42 (bvl-23): a total, its split bar and "N not" on one line */
+a.ph-pt.ph-pills::after{content:"";position:absolute;right:4px;top:16px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+/* k30 (bvl-25): a sentence clause by clause; an underline in a key's style never touches the next line */
+.ph-cls .cl-m{border-top:1.5px solid var(--ink2);padding:6px 0 4px}.ph-cls .cl-m.first{border-top:0}
+a.ph-pt.ph-cl,div.ph-cl{position:relative;display:block;min-height:44px;padding:8px 20px 6px 0}
+.ph-cl.ind,.ph-clc.ind{margin-left:18px}
+.ph-cl .cl-c{display:block;font-size:19px;font-weight:800;line-height:1.75;letter-spacing:-.2px}
+.ph-cl .cl-t .mk{margin-right:6px}.ph-cl .cl-l .mk{margin-right:0}
+.ph-cl .cl-t{display:block;font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);line-height:1.35;margin:6px 0 4px}
+.ph-cl .cl-t .mk{flex:none}.ph-cl .cl-l{display:inline-flex;flex-wrap:wrap;align-items:center;gap:3px}
+.ph-cl .cl-n{display:block;font-size:15.5px;line-height:1.5;margin-top:4px}
+a.ph-pt.ph-clc,div.ph-clc{position:relative;display:flex;align-items:center;min-height:44px;font-size:14px;color:var(--mut);line-height:1.4;padding:0 20px 0 0}
+a.ph-pt.ph-cl::after,a.ph-pt.ph-clc::after{content:"";position:absolute;right:4px;top:18px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-ul-open{text-decoration-thickness:1.5px;text-underline-offset:4px}
+.ph-l .l-title:has(.ph-ul),.ph-l .l-head:has(.ph-ul),.ph-l .l-body:has(.ph-ul),ul.ph-notes .it:has(.ph-ul),.ph-tx:has(.ph-ul),.ph-key>span:has(.ph-ul){line-height:1.85}
+/* k32: numbered mark taps, flags and bands in a strip; a fold that keeps the spine; jump heads; muted cells */
+.ph-mt.ph-mtn,a.ph-pt.ph-mt.ph-mtn{flex-direction:column;gap:1px;width:34px}.ph-mt .mtn{display:block;font-size:13px;line-height:1;color:var(--ink2);font-weight:600}
+.ph-mtw>a.ph-pt.ph-mtf,.ph-mtw>.ph-mtf{flex:1 0 100%;display:flex;align-items:center;flex-wrap:wrap;gap:0 6px;min-height:44px;border-top:1.5px dashed var(--ink2);padding:4px 18px 4px 0;font-size:14px;line-height:1.35;position:relative}
+.ph-mtf .fl-d{font-weight:800}.ph-mtf .fl-w{color:var(--ink2)}
+a.ph-pt.ph-mtbh,.ph-mtbh{display:flex;align-items:center;min-height:44px;margin:6px 0 0;padding:6px 20px 6px 10px;background:var(--bd);border-radius:6px 6px 0 0;font-size:15px;font-weight:700;line-height:1.35;position:relative}
+.ph-mtr.bd{background:var(--bd)}
+a.ph-pt.ph-mtbh::after,a.ph-pt.ph-mtf::after{content:"";position:absolute;right:6px;top:50%;margin-top:-4px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-jump.col{flex-direction:column;align-items:flex-start}.ph-jump.col a+a::before{content:none}
+details.ph-sfold>summary{list-style:none;cursor:pointer;min-height:44px;align-items:stretch}details.ph-sfold>summary::-webkit-details-marker{display:none}
+details.ph-sfold>summary .r{color:var(--link);font-size:16px;display:flex;align-items:center}details.ph-sfold[open]>summary{display:none}
+.ph-jh,a.ph-pt.ph-jh{position:relative;display:block;min-height:44px;margin:22px 0 6px;padding:10px 20px 4px 0;border-top:2px solid var(--ink2);scroll-margin-top:12px}
+.ph-jh .jh-n{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:800;line-height:1.3}.ph-jh .jh-sw{flex:none;width:12px;height:12px;border-radius:3px}
+.ph-jh .jh-s{display:block;font-size:14px;color:var(--mut);line-height:1.4;margin-top:2px}
+a.ph-pt.ph-jh::after{content:"";position:absolute;right:4px;top:18px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+a.ph-pt.ph-ce.mu .ph-cv,.ph-ce.mu .ph-cv{color:var(--mut);font-weight:400}
+/* k35 (bvl-22, bvl-13): rails_table's path, its dotted step, a quiet landing date; words on a wash */
+.ph-rs .pth{position:absolute;width:2.5px;z-index:1}
+.ph-rs .pth.da{width:0;background:none;border-left:2px dashed}.ph-rs .pth.ph-pdh{height:0;background:none;border-top:2px dashed}
+.ph-rs .mkp{z-index:2}
+div.ph-r.pdot{min-height:40px}div.ph-r.pdot .ph-rw{border-top:0}
+.ph-rw .dt.ld{margin:-1px 0 3px}
+.ty-hl{font-weight:700;background:var(--hl);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 3px;border-radius:2px}
+/* k37 (the plates (2)): a time line that is one part; a span's label */
+a.ph-pt.ph-spk{display:block;position:relative;padding-right:14px}
+a.ph-pt.ph-spk::after{content:"";position:absolute;right:2px;top:14px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-sr.spl .tk{line-height:26px}
+/* k37 (bvl-20 (7)): a scene heading that is a part */
+.ph-h a.ph-pt.ph-hk{display:flex;align-items:center;min-height:44px;margin:-9px 0;color:inherit;position:relative;padding-right:16px}
+.ph-h a.ph-pt.ph-hk::after{content:"";position:absolute;right:2px;top:50%;margin-top:-4px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+/* k37 (bvl-01): a span alone on a bar's track; a note beside one bar */
+.ph-bars .ph-btr .ph-bf.sp{border-radius:5px}
+.ph-bars a.ph-pt.bnote,.ph-bars div.bnote{position:relative;display:flex;align-items:center;min-height:44px;margin:-6px 0 4px;padding:0 20px 4px 14px;font-size:14px;font-weight:600;color:var(--ink2);line-height:1.38}
+.ph-bars a.ph-pt.bnote::after{content:"";position:absolute;right:4px;top:50%;margin-top:-4px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+/* k38 (bvl-23's prototype): mark_strip's dense taps, band, big count and fold; a table row; a group head; a side's head */
+.ph-mts.mtd .ph-mt,.ph-mts.mtd a.ph-pt.ph-mt{width:var(--mw)}
+.ph-mtr.bd{margin:0 -6px;padding:0 6px}
+.ph-mtr .ph-mtl{padding:4px 0}
+.ph-trow .ph-mtr .ph-mtl{font-size:13px;font-weight:650;line-height:1.24;padding:3px 0}
+.ph-mtr .ph-mtl.bgn,.ph-mtr a.ph-pt.ph-mtl.bgn{flex-direction:column;align-items:flex-start;justify-content:center;position:relative;padding:6px 16px 8px 0}
+.ph-mtl .mgb{display:block;font-size:28px;font-weight:800;letter-spacing:-.6px;line-height:1.1;color:var(--ink);margin-bottom:3px}
+.ph-mtr a.ph-pt.ph-mtl{position:relative;padding-right:16px}
+.ph-mtr a.ph-pt.ph-mtl::after{content:"";position:absolute;right:3px;top:14px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-mtw details.ph-fold.ph-mtfo{flex-basis:100%;margin:0}.ph-mtw details.ph-fold.ph-mtfo>summary{border-top:0;font-size:15px;min-height:44px}
+.ph-trow{border-top:1.5px solid var(--rule);margin:0;padding:6px 0 4px}
+.ph-trow .ph-trin{padding:0 0 6px}
+.ph-trow.tn .ph-trin{background:var(--rg);border-radius:8px;padding:0 8px 8px;margin:0 -8px}
+.ph-trow .ph-trin>.ph-blk:first-child{border-top:0;margin:0;padding-bottom:4px}
+.ph-trow .ph-mts{margin:2px 0 4px}
+.ph-ghd{margin:26px 0 6px;scroll-margin-top:12px}
+.ph-side{margin:22px 0 6px;padding-bottom:5px;border-bottom:2px solid var(--ink)}.ph-side.ds{border-bottom-style:dashed}
+/* k17: marks that are each a part (mark_taps, mark_strip) */
+.ph-mtg{margin:8px 0 12px}
+.ph-mth,a.ph-pt.ph-mth{display:flex;align-items:center;min-height:44px;font-size:15px;font-weight:700;line-height:1.35;position:relative;padding-right:18px}
+a.ph-pt.ph-mth::after{content:"";position:absolute;right:4px;top:50%;margin-top:-4px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-mtw{display:flex;flex-wrap:wrap;align-items:center}
+.ph-mt,a.ph-pt.ph-mt{display:flex;align-items:center;justify-content:center;width:32px;height:44px;flex:none;border-radius:6px}
+.ph-mt.ph-mtna{opacity:.9}
+.ph-mtx{font-size:14px;color:var(--mut);line-height:1.42;margin:4px 0 0}
+.ph-mts{margin:6px 0 12px}.ph-mtsh{font-size:15px;font-weight:700;margin:0 0 4px}
+.ph-mtr{display:grid;grid-template-columns:var(--lw) minmax(0,1fr);column-gap:8px;align-items:start;border-top:1px solid var(--grid)}
+.ph-mtr .ph-mtl,.ph-mtr a.ph-pt.ph-mtl{display:flex;align-items:center;min-height:44px;font-size:13.5px;font-weight:700;color:var(--ink2);line-height:1.25}
+/* k9: marked records (notes with their own marks), arrows */
+ul.ph-notes .ph-nmk{flex:none;display:flex;align-items:center;justify-content:center;min-width:16px;min-height:23px;margin-top:-2px}
+.ph-arw,a.ph-pt.ph-arw{position:relative;display:flex;align-items:stretch;gap:10px;min-height:52px;margin:2px 0}
+.ph-arw.bare{min-height:40px}
+.ph-arw .ph-ash{flex:none;position:relative;width:26px}
+.ph-arw .ph-ash::before{content:"";position:absolute;left:50%;margin-left:calc(var(--aw) / -2);width:var(--aw);top:2px;bottom:12px;background:var(--ac)}
+.ph-arw .ph-ash::after{content:"";position:absolute;left:50%;margin-left:-8px;bottom:0;border-left:8px solid transparent;border-right:8px solid transparent;border-top:13px solid var(--ac)}
+.ph-arw.up .ph-ash::before{top:12px;bottom:2px}
+.ph-arw.up .ph-ash::after{top:0;bottom:auto;border-top:0;border-bottom:13px solid var(--ac)}
+.ph-arw.da .ph-ash::before{width:0;background:none;border-left:var(--aw) dashed var(--ac)}
+.ph-arw .aw{display:flex;flex-direction:column;justify-content:center;gap:2px;padding:8px 20px 8px 0;min-width:0}
+.ph-arw .ac{display:block;font-size:15px;font-weight:700;line-height:1.35}
+.ph-arw .at{display:block;font-size:14px;color:var(--mut);line-height:1.38}
+a.ph-pt.ph-arw::after{content:"";position:absolute;right:5px;top:50%;margin-top:-4px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-blk,a.ph-pt.ph-blk{position:relative;display:flex;gap:10px;align-items:flex-start;min-height:44px;margin:8px 0;padding:10px 22px 12px 0;border-top:1px solid var(--grid)}
+.ph-blk .bm{flex:none;margin-top:2px}.ph-blk>.ph-l{flex:1 1 auto}
+.ph-blk.bk-ed,a.ph-pt.ph-blk.bk-ed{border-top:0;border-left:5px var(--bs,solid) var(--be);padding-left:12px}
+.ph-blk.bk-gr,a.ph-pt.ph-blk.bk-gr{border-top:0;background:var(--bg2);border-radius:0 8px 8px 0;padding:12px 24px 13px 12px}
+.ph-blk.bk-gr:not(.bk-ed),a.ph-pt.ph-blk.bk-gr:not(.bk-ed){border-radius:8px}
+.ph-blk.bk-dk,a.ph-pt.ph-blk.bk-dk{border-top:0;background:var(--ink);color:#f7f4ee;border-radius:8px;padding:12px 26px 14px 14px}
+.ph-blk.bk-dk.bk-ed{border-radius:0 8px 8px 0}
+.ph-blk.bk-dk .ph-l .l-time,.ph-blk.bk-dk .ph-l .l-tag,.ph-blk.bk-dk .ph-l .l-note,.ph-blk.bk-dk .ph-l .l-word{color:#cfccc2}
+.ph-blk.bk-dk .ph-l .l-q .en,.ph-blk.bk-dk .ph-l .l-src{color:#e8e6df}.ph-blk.bk-dk .ph-l .l-q{border-left-color:var(--lc,#e8e6df)}
+a.ph-pt.ph-blk::after{content:"";position:absolute;right:5px;top:18px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+a.ph-pt.ph-blk.bk-dk::after{border-color:#9d9f96}
+.ph-sr .it.dark .ph-l .l-time,.ph-sr .it.dark .ph-l .l-tag,.ph-sr .it.dark .ph-l .l-note,.ph-sr .it.dark .ph-l .l-word{color:#cfccc2}.ph-sr .it.dark .ph-l .l-src,.ph-sr .it.dark .ph-l .l-q .en{color:#e8e6df}
+.ph-sr .it .ph-l{margin-top:1px}
+svg.mk{vertical-align:middle}      /* k8: a mark set inside a line of words sits on the line (bvl-05 (4)); in a flex row it is unaffected */
+.ty-i{font-style:italic}.ty-b{font-weight:700}.ty-g{color:#666960}.ty-du{color:var(--mut);text-decoration:underline dotted;text-decoration-thickness:1.5px;text-underline-offset:3px}
+/* the page round the scenes */
+.ph-about{margin:34px 0 10px;border-top:2px solid var(--ink);padding-top:12px}
+.ph-ab-h{margin:0 0 10px;font-size:20px;line-height:1.26;font-weight:800}
+.ph-about p.deck{color:var(--ink2)}.ph-wide{display:block;font-size:14px;font-style:italic;color:var(--mut);margin:0 0 4px}.ph-about .card.how{margin-top:12px}
+.ph-tapline{font-size:15px;color:var(--mut);margin:18px 0 4px;border-top:2px solid var(--ink);padding-top:8px}
+.ph-legend .legend{display:flex;flex-wrap:wrap;align-items:center;gap:3px 12px;margin:4px 0 6px;font-size:14px;line-height:1.35}      /* k24 (PAGE keeper; the session, 04:41Z): the key as a WRAP */
+.ph-legend .legend>span,.ph-legend .legend>a.pt{display:inline-flex;align-items:center;gap:6px;max-width:100%;min-width:0}      /* an item whole: mark and words together */
+.ph-legend .legend>a.pt{min-height:44px;padding:0;margin:0;text-decoration:none;color:inherit}.ph-legend .legend>a.pt>span{display:inline-flex;align-items:center;gap:6px}
+.ph-legend .legend .ph-kbr{flex-basis:100%;height:0;margin:0}      /* a group label ("Washington’s bar:", "The readings:") starts a new line */
+.ph-legend .cline{font-size:15px;line-height:1.45;margin:2px 0 10px}.ph-legend .cline b{margin-right:10px}      /* k14 (bvl-21 (2)): the colour line's gap, as the slide sets it */
+.ph-legend .legend i{flex:none;display:inline-block;margin-top:0}
+.ph-legend .legend .dot{width:16px;height:16px;border-radius:50%}.ph-legend .legend .ring{width:16px;height:16px;border-radius:50%;border:2.5px solid;background:var(--bg)}
+.ph-legend .legend .sw{width:16px;height:16px;border-radius:4px}.ph-legend .legend .ln{width:26px;height:0;border-top:4px solid;margin-top:0}.ph-legend .legend .dash{width:26px;height:0;border-top:3px dotted;margin-top:0}
+.ph-legend .legend em{font-style:normal;color:var(--mut)}.ph-legend .legend svg{flex:none}
+/* k49 (bvl-07 (2), the session as keeper, Dec 1): a legend of the slide inside the second level (How this was checked) set as the key above the figure: the mark at the left with its gap, level with the first line, the words at one left edge */ .fold .second>.legend{margin:6px 0 10px;font-size:14px;line-height:1.35}.fold .second>.legend>span{display:flex;align-items:flex-start;gap:8px}.fold .second>.legend>span>svg{flex:none;margin-top:-2.5px}.fold .second>.legend>span>span{min-width:0}
+.where .pos2{display:flex;justify-content:flex-end;margin-top:0}.where .pos2 a.desk{display:inline-flex;align-items:center;min-height:44px;font-size:15px}
+main.m a:not([class]),main.m a.pt:not(.ph-pt){padding:calc(23px - .58em) 0;margin:calc(.58em - 23px) 0}
+/* k15 (PAGE keeper; bvl-20's Sources links, 42 px): a link inside running text is 44 px high or more at any type size: its box is the
+   font's content area (1.16 to 1.4 em by font) plus 46 px less 1.16 em of padding, which takes no room in the line */
+main.m .kp a.pt.ph-kp{display:block;color:inherit;text-decoration:none;min-height:44px}
+.ph-num .nbm{display:flex;flex-direction:column;gap:2px}.ph-num .nbm .nbp .n+.t{margin-top:3px}
+.ph-second{margin:8px 0 4px}
+.ph-scene p.ph-hsub{margin:-8px 0 12px;font-size:14px;line-height:1.45;color:var(--mut)}      /* k41 (PAGE keeper; S9 (4)): the rest of a long scene heading */
+/* k24 (PAGE keeper): the block of words true only of the wide drawing; a part shown again without its tap; a tap that holds a block
+   (the plates' time strip wrapped whole) set as a block; a one-word tap in running text 24 px wide; the interface line close to the figure */
+.ph-wideonly{margin:22px 0 6px;padding:8px 0 2px;border-top:1px solid var(--rule)}
+.ph-wo-h{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:700;margin:0 0 4px}.ph-wo{font-size:14px;line-height:1.45;color:var(--mut);margin:0 0 6px}
+a.ph-pt.ph-again{color:inherit;text-decoration:none;cursor:default}a.ph-pt.ph-again::after{display:none}
+main.m a.pt:not(.ph-pt):has(div),main.m a.pt:not(.ph-pt):has(section){display:block;position:relative;padding:0 18px 0 0;margin:0;color:inherit;text-decoration:none}
+main.m a.pt:not(.ph-pt):has(div)::after,main.m a.pt:not(.ph-pt):has(section)::after{content:"";position:absolute;right:4px;top:16px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+main.m a.pt.ph-short{display:inline-block;min-width:24px;text-align:center;padding:calc(23px - .58em) 3px;margin:calc(.58em - 23px) 0;line-height:inherit}
+p.ph-iface{margin:10px 0 0}p.ph-iface+.ph-scene{margin-top:20px}
+.ph-legend-at{margin:2px 0 10px}
+/* k29 (PAGE keeper; the brief's point 7): the arc page (index.html) as plain as the slides: each slide a row under its chapter's rule, as
+   the contents sheet sets it, no white boxes with shadows (the cards had a picture of the slide; native slides have none) */
+main.m a.pt.ph-wlong:not(.ph-pt),main.m a.pt.ph-wblk:not(.ph-pt){text-decoration:none;color:inherit}      /* k36 (PAGE keeper): the page's own wrapper taps only (never a kit tap, a.ph-pt: k31's "ph-blk" met the kit's block() and emptied its dark blocks) */      /* k31 (PAGE keeper; S2): a part that is a whole block or over 140 characters */
+main.m a.pt.ph-wblk:not(.ph-pt){display:block;position:relative;padding:0 18px 0 0;margin:0}
+main.m a.pt.ph-wblk:not(.ph-pt)::after{content:"";position:absolute;right:4px;top:8px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+main.m a.pt.ph-wlong:not(.ph-pt)::after{content:"";display:inline-block;width:7px;height:7px;margin:0 2px 1px 8px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+/* k31 (PAGE keeper; the plates (1), S3): links to another slide's phone page */
+.ph-figs{display:flex;flex-direction:column;gap:2px;margin:4px 0}
+a.ph-fig{position:relative;display:flex;align-items:center;gap:10px;min-height:44px;padding:4px 20px 4px 0;color:inherit;text-decoration:none}
+a.ph-fig::after{content:"";position:absolute;right:4px;top:50%;margin-top:-4px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-fig .fn{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:24px;padding:0 5px;border-radius:4px;background:var(--ink);color:#fff;font-weight:800;font-size:14px}
+.ph-fig .fw{display:flex;flex-direction:column;min-width:0}.ph-fig .fw b{font-size:16px;font-weight:700;color:var(--link);line-height:1.3}.ph-fig .fq{font-size:15px;font-weight:700;line-height:1.35}.ph-fig .fs{font-size:14px;color:var(--mut);line-height:1.4}
+.ph-fig.ph-fig-s .fw{font-size:16px;color:var(--link);line-height:1.4}
+.ph-also{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;font-size:14px;color:var(--mut)}.ph-also a.ph-fig{display:inline-flex;gap:6px;padding-right:18px;color:var(--link)}
+.ph-wo-k .legend{margin:0}
+body.arc ol.cards li.card{background:none;box-shadow:none;border:0;border-radius:0;padding:0;margin:0}
+body.arc .card.on>a{background:none;box-shadow:none;border-radius:0;border-bottom:1px solid var(--grid);margin:0;padding:12px 18px 14px 0;position:relative}
+body.arc .card.on>a::after{content:"";position:absolute;right:4px;top:18px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+body.arc ol.cards .f{font-size:18px;line-height:1.3}body.arc ol.cards .n{font-size:14px}body.arc ol.cards .nq{font-size:15px}body.arc .qa .sent{font-size:16px;line-height:1.55}
+@media (min-width:600px){.ph-rch{flex-direction:row;flex-wrap:wrap;gap:4px 18px}}
+.ph-spine.two .ph-sr.tick.da>.l{display:flex}      /* k43 (S9 (2)): a dashed tick's label on ONE line where the row allows: against the spine where its lane holds it, else from the lane's start on over the spine (the rule beside it), never past the row (--dlw) */
+.ph-spine.two .ph-sr.tick.da>.l>.tk{flex:none;margin-left:auto;width:max-content;max-width:var(--dlw,calc(200% + 40px));z-index:1}
+.ph-sr.hd>.l:has(>svg.mk:first-child),.ph-sr.hd>.r:has(>svg.mk:first-child){display:flex;align-items:center;gap:5px;font-size:clamp(13px,3.9vw,15px)}      /* k43 (S9 (3)): a lane head never wraps under its swatch: the swatch beside its words, the words 13 to 15 px with the width */
+.ph-sr.hd>.l>svg.mk:first-child,.ph-sr.hd>.r>svg.mk:first-child{flex:none}.ph-sr.hd>.l>svg.mk:first-child{margin-left:auto}
+.ph-bars a.br.ph-bcp,.ph-bars div.br.ph-bcp{padding:8px 20px 9px 0}      /* k43 (S9 (5a)): bars(compact=True): name and value on one line, the bar under them */
+.ph-bars .ph-bcp .ph-bhd{display:flex;align-items:baseline;justify-content:space-between;gap:2px 12px;margin:0 0 5px}
+.ph-bars .ph-bcp .ph-bhd .bt{flex:1 1 auto;min-width:0}.ph-bars .ph-bcp .ph-bhd .bv{flex:none;margin:0;white-space:nowrap}
+.ph-bars .ph-bcp .ph-btr{height:11px;border-radius:5.5px}.ph-bars .ph-bcp .ph-btr .ph-bf{border-radius:5.5px}
+.ph-rh.ph-rh3{align-items:flex-start;gap:4px 10px}      /* k43 (S9 (5b)): three rail names share the width side by side, each breaking only between its own words, never under its dot */
+.ph-rh.ph-rh3 .ph-rrn{flex:1 1 0;min-width:min-content;align-items:flex-start;gap:6px;letter-spacing:.02em;line-height:1.25}.ph-rh.ph-rh3 .ph-rrn i{flex:none;margin-top:calc(.625em - 5.5px)}
+/* k49 C11 (bvl-22, the session as keeper, Dec 1): under 340 px three one-word rail names keep ONE row in rail order (about 9 px wanted at 320) */ @media (max-width:340px){.ph-rh.ph-rh3{column-gap:6px}.ph-rh.ph-rh3 .ph-rrn{gap:4px}}
+.ph-sr.pair .pm{display:flex;align-items:center;height:17.55px;margin-top:8px}.ph-sr.pair>.c i{top:15.8px}.ph-sr.pair>.c a.ph-pt.ph-ptk i{top:15.3px}      /* k43 (S10-3): a pair's marks (and its tick) level with their dates' line, as in single rows */
+.ph-sr.pair a.ph-pr{position:relative;padding-right:18px}.ph-sr.pair a.ph-pl{position:relative;padding-left:14px}      /* k43 (S10-2): a pair's two taps carry the chevron of a tap, as single rows do */
+.ph-sr.pair a.ph-pr::after,.ph-sr.pair a.ph-pl::after{content:"";position:absolute;top:18px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}.ph-sr.pair a.ph-pr::after{right:4px}.ph-sr.pair a.ph-pl::after{left:2px}
+.ph-figs-top a.ph-fig{align-items:flex-start}.ph-figs-top a.ph-fig::after{top:11.5px;margin-top:0}      /* k43 (S10-5): fig_links(align='top'): the number box and the chevron level with the first line */
+.ph-bars .gx.r4{top:56px}.ph-bars .gx.r5{top:74px}.ph-bars .gx.r6{top:92px}.ph-bars .bpl.n4,.ph-bars .gi.n4{height:76px}.ph-bars .bpl.n5,.ph-bars .gi.n5{height:94px}.ph-bars .bpl.n6,.ph-bars .gi.n6{height:112px}      /* k43 (S10-1): a scale's fourth to sixth line where a word space needs them */
+.legend .dash.ph-kring,.ph-legend .legend i.dash.ph-kring{width:22px;height:22px;box-sizing:border-box;border:2px dashed;border-radius:50%;background:var(--bg);margin-top:0}      /* k43 (S10-7): the key's sample of a dashed ring (legend kind 'dash ph-kring'; the desktop's own sheet still reads it as kind dash) */
+.ph-sr.tick .tk{line-height:18px;padding:3px 0}.ph-sr.tick.da .tk{padding:3px 4px}.ph-sr.tick.ph-trun .tk{padding:0;white-space:nowrap}.ph-sr.tick.spl .tk{line-height:20px}      /* k43 (S10-6): a tick label that wraps keeps the items' line spacing; one line keeps its 24 px (26 for a span's label) and its place */
+/* ---- k46 (fourth keeper; FIX22.txt's K points) ---- */
+main.m nav.ph-jump a{position:relative;padding:0 2px;margin:0}      /* K9: a jump keeps its own 44 px: the page's rule for links in running text (k15: padding that takes no room, a negative margin) stacked them 24 px apart */
+nav.ph-jump{overflow:hidden;column-gap:22px}nav.ph-jump a+a::before{content:"·";position:absolute;left:-13px;top:50%;transform:translateY(-50%);padding:0;color:var(--mut);font-weight:400;line-height:1}      /* K23 and K1: the separator stands in the gap, out of the link's flow (never underlined), and the one before a line's first jump falls outside the line and is not shown */
+.ph-sr.hd{position:sticky;top:0;z-index:4;background:var(--bg);box-shadow:0 1px 0 var(--grid)}      /* K15: a spine's lane heads stay at the top of the screen while their spine is on it (CONTRACT B: no row depends on a head scrolled away) */
+/* K11 (with K3, K5, K17): ONE SIGN OF A TAP. A tap that is a block of its own: a chevron at its right edge, level with its first line. A tap
+   inside running text: the dotted underline, no chevron. A row on the LEFT of a spine: its chevron at the end of its own words, on the
+   spine's side (left rows' words end at the spine), level with their first line. Taps that are one mark, a cell or a tile stay unsigned
+   (their width; the line above the figure says any part can be tapped). */
+a.ph-pt.ph-note,a.ph-pt.ph-sub,a.ph-pt.ph-head,a.ph-pt.ph-sth{position:relative;align-items:flex-start;padding-right:20px}
+a.ph-pt.ph-note{padding-top:12px;padding-bottom:6px}a.ph-pt.ph-sub{padding-top:11px;padding-bottom:4px}a.ph-pt.ph-head{padding-top:13px;padding-bottom:4px}a.ph-pt.ph-sth{padding-top:11px;padding-bottom:4px}
+.ph-qs a.ph-pt.qh{position:relative;padding-right:20px}a.ph-pt.ph-gate{position:relative;padding-right:24px;padding-left:24px}
+a.ph-pt.ph-note::after,a.ph-pt.ph-sub::after,a.ph-pt.ph-head::after,a.ph-pt.ph-sth::after,.ph-qs a.ph-pt.qh::after,a.ph-pt.ph-gate::after,main.m a.ph-r.thl::after{content:"";display:block;position:absolute;right:4px;top:18px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-qs a.ph-pt.qh::after{top:9px}a.ph-pt.ph-gate::after{right:12px;top:50%;margin-top:-4px;border-color:#9d9f96}main.m a.ph-r.thl::after{top:14px}
+a.ph-sr.item.sc::after{top:20px;margin-top:0}
+.ph-mtw>a.ph-pt.ph-mtf{align-items:flex-start;padding-top:12px}a.ph-pt.ph-mtf::after{top:18px;margin-top:0}
+a.ph-pt.ph-mtbh{align-items:flex-start;padding-top:12px}a.ph-pt.ph-mtbh::after{top:18px;margin-top:0}
+a.ph-fig{align-items:flex-start;padding-top:10px;padding-bottom:10px}a.ph-fig::after{top:18px;margin-top:0}.ph-fig .fn{margin-top:-1px}
+a.ph-sr.item.sl::after,.ph-sr.pair a.ph-pl::after{display:none}.ph-sr.pair a.ph-pl{padding-left:0}
+a.ph-sr.item.sl>.l>.it,.ph-sr.pair a.ph-pl>.it{position:relative;padding-right:16px}
+a.ph-sr.item.sl>.l>.it::after,.ph-sr.pair a.ph-pl>.it::after{content:"";position:absolute;right:3px;top:14px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+a.ph-sr.item.sl>.l>.it.dark{padding-right:22px}a.ph-sr.item.sl>.l>.it.dark::after{right:9px;top:16px;border-color:#9d9f96}
+main.m .ph-legend .legend>a.pt{position:relative;align-items:flex-start;padding:12px 18px 6px 0;margin:0;text-decoration:none}
+main.m .ph-legend .legend>a.pt::after{content:"";position:absolute;right:4px;top:18px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+main.m a.pt.ph-wlong:not(.ph-pt):not(:has(div,section)){color:inherit;text-decoration:underline dotted;text-decoration-color:rgba(28,92,171,.75);text-underline-offset:3px;text-decoration-thickness:1.5px}main.m a.pt.ph-wlong:not(.ph-pt):not(:has(div,section))::after{content:none;display:none}      /* K3: a long part inside a paragraph is underlined like a short one; no chevron inside a paragraph */
+main.m div.stack>a.pt:not(.ph-pt){display:block;position:relative;min-height:44px;padding:4px 18px 4px 0;margin:0;text-decoration:none;color:inherit}
+main.m div.stack>a.pt:not(.ph-pt)::after{content:"";display:block;position:absolute;right:4px;top:12px;width:7px;height:7px;margin:0;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}
+.ph-bars a.ph-pt.bnote,.ph-bars div.bnote{margin-top:0}
+a.ph-pt.ph-arw .aw{justify-content:flex-start;padding-top:12px}.ph-l>.l-body:first-child>.ph-pills:first-child{padding-top:0;margin-top:0}main.m a.pt:not(.ph-pt):has(div)::after,main.m a.pt:not(.ph-pt):has(section)::after{top:8px}a.ph-pt.ph-clc{align-items:flex-start;padding-top:12px}a.ph-pt.ph-clc::after{top:18px;margin-top:0}a.ph-pt.ph-arw::after{top:18px;margin-top:0}.ph-mult a.ph-pt.mp:has(>.mpl)::after{top:5px}      /* K9's test: the note under a bar no longer overlaps the bar's tap */
+/* K5: big numbers: a long note takes the whole width (page_body sets .ph-nbw); the captions of a pair start on one line; the sign inside its cell */
+.ph-num{column-gap:30px}.ph-num>.nbm{grid-row:span 2}.ph-num>.nb{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0;align-content:start}.ph-num>.ph-nbw{grid-column:1 / -1}
+.ph-num>.nb>.t{align-self:start}a.ph-pt.nb{padding-right:18px}a.ph-pt.nb::after{right:3px;top:15px}
+/* K4 */ .ph-ul,.ty-du{text-decoration-skip-ink:none}
+/* K1: balanced heads; no lone last word in running text */
+.where .q,.kicker,.where .pos .ch,.ph-h,.ph-ab-h{text-wrap:balance}main.m{text-wrap:pretty}
+.ph-nw{white-space:nowrap}      /* K13 (a form's name), K21 (a short Chinese term): kept whole */
+.ph-sr.tick.ph-trun>.l,.ph-sr.tick.ph-trun>.r{display:flex;flex-wrap:wrap;align-items:center;column-gap:15px;overflow:hidden}.ph-sr.tick.ph-trun>.l{justify-content:flex-end}
+.ph-sr.tick.ph-trun .ph-tsep{display:none}.ph-sr.tick.ph-trun>.r .tk{position:relative}.ph-sr.tick.ph-trun>.l .tk{position:relative}
+.ph-sr.tick.ph-trun>.r .ph-tsep+.tk::before{content:"·";position:absolute;left:-10px;color:var(--mut)}.ph-sr.tick.ph-trun>.l .tk:has(+.ph-tsep)::after{content:"·";position:absolute;right:-10px;color:var(--mut)}      /* K1: a run of ticks wraps with no separator left at a line's start or end */
+.story>.lb:has(.ph-lbsub){display:block}.story>.lb:has(.ph-lbsub)>.step{display:inline-flex;vertical-align:middle;margin-right:8px}      /* K1, PL-3: a story box's sub-line runs on after its label, in the label's type */
+/* K6 */ .ph-legend .legend .ph-ks{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;width:var(--ksw)}.ph-key .ph-ks{flex:none;display:inline-flex;justify-content:center;width:var(--ksw)}
+/* K8: the foot */ .flip.v2{grid-template-columns:1fr}.flip .sib{flex-direction:column;flex-wrap:nowrap;gap:0}
+.flip .sib a{display:flex;align-items:baseline;min-height:44px;padding:10px 0;line-height:1.4;border-top:1px solid var(--grid)}.flip .sib a i{flex:none;min-width:2.4em;margin-right:0}
+/* K12 */ .docs .dk b{min-width:1.9em;text-align:right}
+main.m a:not([class]),main.m a.pt:not(.ph-pt){position:relative}main.m .ph-tw{position:relative;z-index:1}      /* K9 more: a link of running text keeps k15's 44 px box; its WORDS stand in a layer over every such box (page_body wraps them), so a tap on a part's own words opens that part */
+main.m p.whole a{padding:0;margin:0}      /* K9's test: the two links at the foot keep their own 44 px (k15's running-text rule stacked them when they wrap) */
+/* K16 */ .ph-hstop{color:transparent}      /* the stop stays in the text a reader's tools read (cn_atlas_mobile_test's words), unseen */
+/* K18 */ .second .s2h{display:block;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:700;line-height:1.35;margin:18px 0 4px}.second .s2h:first-child,.second .sh+.s2h{margin-top:6px}
+/* K22 */ .ph-sr>.c svg.ph-mks{background:var(--bg);border-radius:50%}
+/* K62 */ .ph-scene .ph-spine+p.ph-note,.ph-scene .ph-spine+*{margin-top:14px}
+/* K63 */ .ph-l .l-body+.l-tag,.ph-l .l-note+.l-tag,.ph-l .l-q+.l-tag,.ph-l .l-src+.l-tag{margin-top:12px}
+/* K64 */ .ph-bars .ph-btr i.ph-brest{background:var(--bg);border:2px solid;box-sizing:border-box;border-radius:5px;z-index:1}
+/* K65 */ .ph-struck div.sk{position:relative;display:block;padding:10px 18px 10px 0;border-top:1px solid var(--grid)}.ph-struck .cl{line-height:1.35}
+/* K67 */ .ph-wo-k .legend .ph-ks,.ph-wo-k .legend>span>i:first-child,.ph-wo-k .legend>span>svg:first-child{display:none}
+/* K69 */ .ph-sr.hd>.c{background:none}
+/* K46 */ .ph-cl .cl-t .cl-l{text-transform:none;letter-spacing:0;font-weight:400;margin-left:6px}
+/* K51 */ .ph-sr .it .inl{align-items:flex-start}.ph-sr .it .inl .dt.di{margin-top:2.5px}.ph-sr:has(.inl)>.c .mk{margin-top:12px}
+/* K5 more: a big number's sign beside its number, inside its own cell */ a.ph-pt.nb::after{display:none}a.ph-pt.nb>.n::after{content:"";display:inline-block;width:7px;height:7px;margin:0 2px 0 9px;vertical-align:middle;border-top:2px solid #7d8077;border-right:2px solid #7d8077;transform:rotate(45deg) translateY(-2px)}a.ph-pt.nb{padding-right:4px}
+.ph-h a.ph-pt.ph-hk{align-items:flex-start;padding-top:9px;padding-bottom:9px}.ph-h a.ph-pt.ph-hk::after{top:17px;margin-top:0}
+/* K6 mend */ .ph-legend .legend.ph-k2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;align-items:start}.ph-legend .legend.ph-k2>.ph-kw{grid-column:1 / -1}.ph-legend .legend.ph-k2>.ph-kbr{display:none}
+/* K48 */ .ph-num>.nbm{grid-column:1 / -1}.ph-num .nbm .nbt{display:block;font-size:14.5px;color:var(--mut);line-height:1.45;margin:4px 0 0}
+/* K45 */ .ph-cells .ph-cch{position:sticky;top:0;z-index:3;background:var(--bg);padding:8px 0 6px;border-bottom:1.5px solid var(--ink2)}.ph-cells .ph-cch .ph-cn{font-weight:700;color:var(--ink2)}.ph-cells .ph-ccu{font-size:13px;color:var(--mut);margin-top:3px}
+.ph-cells.ph-cellh a.ph-pt.ph-ce{justify-content:center;background:none;border-radius:0;padding:5px 4px}.ph-cells.ph-cellh .ph-cr{border-top:1px solid var(--grid)}
+.ph-cells .ph-cch .ph-cn{flex-direction:column;align-items:flex-start;gap:2px;min-width:0}.ph-cells .ph-cch .ph-cn>span{min-width:0;max-width:100%;overflow-wrap:anywhere;hyphens:manual}
+/* K11 more: a tapped row label of a mark strip: its chevron on the label's own outer side, never between the label and its marks */
+.ph-mtr:has(>.ph-mtw>*)>a.ph-pt.ph-mtl,.ph-mtr:has(>.ph-mtw>*)>a.ph-pt.ph-mtl.bgn{padding-left:14px;padding-right:4px}.ph-mtr:has(>.ph-mtw>*)>a.ph-pt.ph-mtl::after{right:auto;left:1px}
+/* K37 */ .ph-arw.ph-arail .ph-ash{margin-left:var(--ax)}
+/* K31: a chevron that reads on its ground (#7d8077 on the page's ground and on pale grounds, a light one on dark) and never over words */
+main.m a.ph-pt:not(.bk-dk):not(.ph-gate)::after,main.m a.ph-fig::after,main.m div.stack>a.pt::after,main.m .ph-legend .legend>a.pt::after,main.m a.pt.ph-wblk::after,main.m a.pt:not(.ph-pt):has(div)::after,main.m a.ph-sr.item.sl>.l>.it:not(.dark)::after,main.m .ph-sr.pair a.ph-pl>.it::after{border-color:#7d8077 !important}
+.ph-mult .mpl,.ph-mult .msb,.ph-mult .mbig,.ph-mult .ms{padding-right:18px}
+/* K25 */ .ph-sr.item.ph-cont .it{padding-top:0}.ph-sr.item.ph-cont>.c .mk{margin-top:2px}.ph-sr.item:has(+.ph-sr.item.ph-cont) .it{padding-bottom:3px}a.ph-sr.item.ph-cont::after{top:7px}a.ph-sr.item.ph-cont>.l>.it::after{top:6px}
+/* K26 */ .ph-about .callout{display:block;margin:8px 0 4px;padding:4px 0 4px 12px;border-left:5px solid var(--ink);color:var(--ink);font-weight:700;font-size:18px;line-height:1.38}
+/* K34 */ .ph-sr>.c.ph-stb{background:none}.ph-sr>.c.ph-stb::before{content:"";position:absolute;left:50%;width:8px;margin-left:-4px;top:0;bottom:-1px;background:var(--stem)}
+/* K33 */ .sq i.ph-sqp,.sq.ph-sqpl i{box-shadow:inset 0 0 0 1px #8c8e84}.ph-tile,a.ph-pt.ph-tile{box-shadow:inset 0 0 0 1px var(--te,transparent)}
+/* K27d */ .ph-bars:has(>.bgrid:last-child)+*{margin-top:20px}
+/* K28c */ .ph-blk.bk-ol,a.ph-pt.ph-blk.bk-ol{border:1.6px dashed var(--bo);border-radius:6px;padding:10px 22px 12px 12px}
+/* K28a */ div.ph-r.pdot .ph-rw{padding:6px 22px 8px 0}div.ph-r.pdot .ph-rw .cl{margin-top:2px}
+/* K36 */ .ph-mtr>.ph-mtl,.ph-mtr>a.ph-pt.ph-mtl{position:sticky;top:0;z-index:2}
+/* K19 */ .ph-bars .ph-btr .ph-bf.ol.olm{min-width:10px}
+/* K1 */ .ph-num>.nb{container-type:inline-size}.ph-num .n[style*="--nw"]{font-size:max(19px,min(26px,calc(2600cqi / var(--nw))))}
+/* K6 more */ .ph-legend .legend.ph-kcol{flex-direction:column;align-items:flex-start}
+.ph-tapline{margin-top:12px}p.ph-iface{margin-top:8px}      /* k46: 8 px less above the figure on every page (a key one item a line, K6, costs some pages a line) */
+/* K35: a reading ring on the head it marks inside a scene */ .ph-ghd.ph-rhd{gap:10px}.ph-ghd.ph-rhd .ph-ring,.ph-mkh .ph-ring{flex:none}
+.ph-mkd{margin:18px 0 10px}.ph-mkh{display:flex;align-items:center;gap:10px;margin:0 0 6px;font-size:17px;font-weight:800;line-height:1.3}.ph-scene.ph-sc-in{padding-top:12px}
+/* K7: the strands of gates() run on unbroken through the heading of the scene of strand_ends() that follows (the ring and words over them) */
+.ph-scene:has(>.ph-gates:last-child)+.ph-scene:has(>h2+.ph-ends)>h2{position:relative;padding-left:48px}
+.ph-scene:has(>.ph-gates:last-child)+.ph-scene:has(>h2+.ph-ends)>h2::before{content:"";position:absolute;left:0;width:34px;top:-48px;bottom:-14px;background:linear-gradient(to right,transparent 5px,var(--ink) 5px 9px,transparent 9px 17px,var(--ink) 17px 21px,transparent 21px 29px,var(--ink) 29px 33px,transparent 33px)}
+.ph-scene:has(>.ph-gates:last-child)+.ph-scene:has(>h2+.ph-ends)>h2>.ph-hl{position:relative;z-index:1}
+/* K24: a folded card holds its own "Read all" */ .fold.who{background:var(--wash);border-radius:10px;padding:0 14px 2px}.fold.who .card{background:none;border-radius:0;padding:10px 0 0}
+/* K20: labels on marks 14 px (ticks, notes and source lines stay 12.5 or more) */
+.ph-sr .it .dt,.ph-rw .dt,.ph-sr.sc .cstrip .dt,.ph-sr .it .inl .dt.di{font-size:14px}.ph-mtr .ph-mtl,.ph-mtr a.ph-pt.ph-mtl,.ph-trow .ph-mtr .ph-mtl{font-size:14px}.ph-mt .mtn{font-size:14px}
+.ph-l .l-tag,.ph-l .l-time,.ph-l .l-word{font-size:14px}.ph-cl .cl-t{font-size:14px}.ph-cells .ph-cn{font-size:14px}.ph-clip .cb-w{font-size:14px}
+/* ---- k47 (fifth keeper; FIX22.txt's R points after the freeze) ---- */
+/* R20 */ main.m .ph-second:has(>.ph-spine:last-child)+p{margin-top:14px!important}      /* a chapter map's time line (a ph.second form in About) and the slide's closing note under it: air, as K62 gives a scene's (the note's own -13 px top margin is the desktop's) */
+/* R14 */ div.ph-r.pdot{display:grid;grid-template-columns:74px minmax(0,1fr);column-gap:6px}      /* the dotted row with its date and words (K28 a) has the strip column a tapped row has */
+/* R23 */ .ph-mtr>.ph-mtl.bgn,.ph-mtr>a.ph-pt.ph-mtl.bgn{position:sticky}      /* K36 reaches a label with a big count (.bgn's own rule set it relative) */
+/* R13 */ .ph-scene p.ph-hsub>.ph-hstop:first-child{position:absolute}      /* K56's unseen mark at the start of a heading's rest takes no room (nor does the space after it, now at the line's start) */
+/* R1, R4 */ a.ph-pt.nb>.n::after{margin-right:-16px}      /* a big number's chevron takes no room in its line: it stays after the last word, never alone on a line */
+/* ---- k49 components (second keeper of the sixth shift; KIT_REQUESTS.txt ROUND 23, C1 to C11) ---- */
+/* C3 */ .ph-rs .pth.da.ph-pdt,div.ph-r.pdot .ph-rs .pth.da{border-left-style:dotted}div.ph-r.pdot .ph-rs .pth.ph-pdh{border-top-style:dotted}      /* rails_table's dotted_to: ONE dotted line from the last named row's mark to the "?" (the slide's round dots), unbroken */
+/* C6 */ .ph-dh>a.ph-pt.gw,.ph-dh>a.ph-pt.ew{padding-bottom:4px}.ph-dh>.ph-mtg{margin:0}.ph-dh>.ph-gwr{display:block;padding:0 20px 6px 0}      /* gates()/strand_ends(dots='head'): the head the one tap, its dots right under it, then the part's words */
+/* C8 */ .ph-rs .th.ph-thl{width:1.4px;opacity:1}      /* rails_table's thread: the lettering's thin leader (the slide's 1.4 px) down to the line's first node; no node of its own */
+/* C9 */ .ph-rh .ph-rhh{flex:1 0 100%;display:flex;flex-direction:column;gap:2px;font-size:13px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--mut);line-height:1.4}.ph-rhh .ph-chi,.ph-rch.ph-rchh span.ph-chi{font-style:italic;font-weight:400;letter-spacing:0;text-transform:none}.ph-rhh .ph-chc,.ph-rch.ph-rchh span.ph-chc{font-style:normal;font-weight:700;letter-spacing:.06em;text-transform:uppercase}      /* rails_table(hold=[j]): a column head held at the top with the rail names, in its own type */
+.ph-rt:has(.ph-rhh) .ph-rgh{scroll-margin-top:112px}      /* C9: a jump to a group head lands it below the taller held row (100 px at 320) */
+/* C1 */ .ph-nest{margin:6px 0 16px}.ph-nends{display:flex;align-items:center;gap:8px;margin:0 0 8px}.ph-nends .ph-nar{position:relative;flex:1 1 auto;min-width:24px;height:0;border-top:1.5px solid #9d9f96}.ph-nends .ph-nar::after{content:"";position:absolute;right:-1px;top:-5.25px;border-left:9px solid #9d9f96;border-top:4.5px solid transparent;border-bottom:4.5px solid transparent}
+.ph-nb{background:var(--ng,transparent);border-left:2px var(--ns,solid) var(--ne,transparent);border-bottom:2px var(--ns,solid) var(--ne,transparent);border-radius:0 0 0 var(--nr,12px)}.ph-nb>.ph-nb{margin-left:12px}      /* nest(): each class a band round the one inside it, the tightest at the corner */
+a.ph-nbs,a.ph-pt.ph-nbs{position:relative;display:flex;gap:9px;align-items:flex-start;min-height:44px;padding:9px 26px 11px 12px;color:var(--ink);text-decoration:none}.ph-nb .ph-nkm{flex:none;display:flex}.ph-nb .ph-nkw{display:block;min-width:0}
+.ph-nb .ph-nkn{display:block;font-size:17px;font-weight:800;letter-spacing:.02em;line-height:1.25}.ph-nb .ph-nko{display:block;font-size:15px;font-weight:600;line-height:1.35;margin-top:1px}.ph-nb .ph-nkf{display:block;font-size:14px;color:var(--ink2);line-height:1.38;margin-top:1px}
+a.ph-njp::after{content:"";position:absolute;right:10px;top:14px;width:7px;height:7px;border-right:2px solid #7d8077;border-bottom:2px solid #7d8077;transform:rotate(45deg)}      /* a band's strip jumps DOWN to its text block: a chevron pointing down */
+.ph-nblocks{margin:0 0 8px}.ph-nbt{scroll-margin-top:12px}.ph-nbt>.ph-blk:first-child{margin-top:0}.ph-nbt+.ph-nbt{margin-top:10px}
+.ph-nends .ph-cap{font-size:14px}.ph-nb .ph-nkm svg.mk,.ph-nbt .bm svg.mk{width:28px;height:28px}      /* the nest's words 14 px or more: its ends, and the ring's number disc drawn at 28 px (its 13-unit number reads 15 px) */
+/* C4 */ .ph-sbn{position:relative;display:flex;align-items:flex-start;margin:-6px 0 4px}.ph-sbn>.ph-sbs{flex:0 1 var(--bl);min-width:0}.ph-sbn>.ph-sbt{position:absolute;top:-4px;width:1.6px;height:13px;z-index:1}
+.ph-sbn>a.ph-pt.ph-sbw{flex:0 0 auto;min-width:0;max-width:100%;box-sizing:border-box;position:relative;display:block;min-height:44px;padding:10px 20px 6px 0;font-size:14.5px;line-height:1.4;color:var(--ink2)}a.ph-pt.ph-sbw::after{content:"";position:absolute;right:4px;top:16px;width:7px;height:7px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:rotate(45deg)}      /* stack(bracket_note=): the bracket's words under it: from its left end where they fit, else ending at the bar's end, else wrapping from the left; a tick from the bracket down to them */
+/* C5 */ .ph-mtw>.ph-mtnt{flex:1 0 100%;display:flex;align-items:flex-start;min-width:0}.ph-mtnt>.ph-mt{flex:none}.ph-mtnt>.ph-mtld{flex:none;width:14px;height:0;margin:21.5px 4px 0 -8px;border-top:1px solid #8c8e84}.ph-mtnt>.ph-mtnw{flex:1 1 auto;min-width:0;padding:12px 0 8px;font-size:14px;line-height:20px;color:var(--ink2)}      /* mark_strip notes=: the noted mark starts a line of its row, a 1 px line (the slide's) from the dot to its note's words beside it */
+/* ---- k49 (sixth keeper; FIX23.txt's T points) ---- */
+/* T2 */ .ph-spine.ph-diw .ph-sr .it .inl>.dt.di{flex:none;width:var(--diw);white-space:nowrap}      /* a spine of dated small scales: the date in one column, every scale at one x (all beside, or all under, at every width) */
+.ph-rtg.ph-rtu360,.ph-rtg.ph-rtu390,.ph-rtg.ph-rtu430,.ph-rtg.ph-rtuall{container-type:inline-size}      /* a group of rate rows whose longest name does not fit beside its scale: every scale under its name */
+.ph-rtg.ph-rtuall .ph-rtl,.ph-rtg.ph-rtuall .ph-rth{grid-template-columns:minmax(116px,140px) 50px minmax(0,1fr)}.ph-rtg.ph-rtuall .ph-rtl .ph-rtn{grid-column:1 / -1;grid-row:1}.ph-rtg.ph-rtuall .ph-rtl .rs,.ph-rtg.ph-rtuall .ph-rth .rs{grid-column:1;grid-row:2}.ph-rtg.ph-rtuall .ph-rtl .rv{grid-column:2;grid-row:2;text-align:left}
+@container (max-width:327.98px){.ph-rtu360 .ph-rtl,.ph-rtu360 .ph-rth{grid-template-columns:minmax(116px,140px) 50px minmax(0,1fr)}.ph-rtu360 .ph-rtl .ph-rtn{grid-column:1 / -1;grid-row:1}.ph-rtu360 .ph-rtl .rs,.ph-rtu360 .ph-rth .rs{grid-column:1;grid-row:2}.ph-rtu360 .ph-rtl .rv{grid-column:2;grid-row:2;text-align:left}}
+@container (max-width:357.98px){.ph-rtu390 .ph-rtl,.ph-rtu390 .ph-rth{grid-template-columns:minmax(116px,140px) 50px minmax(0,1fr)}.ph-rtu390 .ph-rtl .ph-rtn{grid-column:1 / -1;grid-row:1}.ph-rtu390 .ph-rtl .rs,.ph-rtu390 .ph-rth .rs{grid-column:1;grid-row:2}.ph-rtu390 .ph-rtl .rv{grid-column:2;grid-row:2;text-align:left}}
+@container (max-width:397.98px){.ph-rtu430 .ph-rtl,.ph-rtu430 .ph-rth{grid-template-columns:minmax(116px,140px) 50px minmax(0,1fr)}.ph-rtu430 .ph-rtl .ph-rtn{grid-column:1 / -1;grid-row:1}.ph-rtu430 .ph-rtl .rs,.ph-rtu430 .ph-rth .rs{grid-column:1;grid-row:2}.ph-rtu430 .ph-rtl .rv{grid-column:2;grid-row:2;text-align:left}}
+/* T4 */ .ph-bars .tw i.ph-bem{position:absolute;top:50%;transform:translate(-50%,-50%);z-index:4;display:flex;line-height:0}.ph-bars .tw i.ph-bem svg.mk{display:block;border-radius:50%;box-shadow:0 0 0 2px var(--bg)}      /* bars(): an item's end_mark= at its bar's end, centred on the track, on a ring of the ground (the slide's) */
+/* T5, the session as keeper, Dec 1 */ .ph-h a.ph-pt.ph-hk{display:block}      /* a tapped head is a block of running words (it was a flex row: a whole date in its own span became a flex item and the head could not wrap: slide 07 ran to 482 px at 320) */
+/* T5 */ .ph-dt{white-space:nowrap}.ph-spine.two .ph-sr>.l .ph-dt,.ph-spine.two .ph-sr>.r .ph-dt,.ph-mtr .ph-mtl .ph-dt,.ph-cells .ph-ce .ph-dt,.ph-rtl .ph-rtn .ph-dt{display:inline-block;white-space:normal}      /* a whole date on one line; in a lane too narrow for it (DATE_NARROW) kept whole where the line holds it, else broken before its year only (month and day are bound) */
+/* T10 */ .ph-kick{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:18px;overflow:hidden}.ph-kick>.ph-kg{position:relative;min-width:0}.ph-kick>.ph-kgn{white-space:nowrap}.ph-kick .ph-kd{position:absolute;left:-12px;top:0}      /* a kicker breaks only at a separator: each piece on one line where it fits, the dot in the gap before its piece (a piece that starts a line has its dot outside the box, unseen) */
+/* T8 */ .bar .b .lb{white-space:nowrap}@media (max-width:340px){.bar .b .lb{font-size:14px;letter-spacing:0}.bar .b{padding-left:2px;padding-right:2px}}      /* the foot bar at 320: "← Before this" on one line, the bar 64 px high as at 390 */
+/* T9 */ .ph-num .n[style*="--nw"]{font-size:26px}.ph-num{container-type:inline-size}      /* the numbers of a row at ONE size; a pair that does not fit sets one item a line (ph-nbu<S>: below a screen of S px) */
+@container (max-width:327.98px){.ph-num>.ph-nbu360{grid-column:1 / -1}}@container (max-width:357.98px){.ph-num>.ph-nbu390{grid-column:1 / -1}}@container (max-width:397.98px){.ph-num>.ph-nbu430{grid-column:1 / -1}}.ph-num>.ph-nbuall{grid-column:1 / -1}
+/* T11 */ main.m nav.ph-jump{row-gap:10px}      /* a gap under every jump: two jumps of two lines never read as one block */
+/* T12 */ .ph-legend .legend>a.pt>.ph-tw>span{display:inline-flex;align-items:flex-start;gap:6px;min-width:0}.ph-legend .legend>a.pt>.ph-tw>span>.ph-ks{margin-top:-1px}      /* a tapped key item's words hang under their own first word, not under the sample */
+/* T6b */ .ph-sr.tick.da .tk:empty{display:none}      /* the dashed rule of a dated word (Nov 17, 2026) runs unbroken: an empty label no longer paints a gap of the ground into it */
+/* T6c */ a.ph-sr.item.sr.ph-tall::after{display:none}a.ph-sr.item.sr.ph-tall>.r::before{content:"";display:block;position:sticky;top:16px;z-index:2;width:7px;height:7px;margin:20px 4px -27px auto;border-top:2px solid #7d8077;border-right:2px solid #7d8077;transform:rotate(45deg)}      /* a row tap taller than a screen: its sign stays at the top of the screen while the row is on it */
+a.ph-pt.ph-blk.ph-tall::after,a.ph-pt.ph-cl.ph-tall::after{display:none}a.ph-pt.ph-tall>.ph-tsg{position:sticky;top:16px;z-index:2;flex:none;align-self:flex-start;order:9;width:7px;height:7px;margin:10px 0 0 -17px;border-top:2px solid #b2b4aa;border-right:2px solid #b2b4aa;transform:translateX(15px) rotate(45deg)}a.ph-pt.ph-blk.bk-dk.ph-tall>.ph-tsg{border-color:#9d9f96}a.ph-pt.ph-cl.ph-tall>.ph-tsg{display:block;margin:12px 0 -19px auto;transform:translateX(16px) rotate(45deg)}      /* k49 (T6c, the session): a text block or a clause taller than a screen: its sign stays at the top of the screen while it is on it */
+a.ph-r.ph-tall::after{display:none}a.ph-r.ph-tall>.ph-rw::before{content:"";display:block;position:sticky;top:16px;z-index:2;width:7px;height:7px;margin:9px -18px -16px auto;border-top:2px solid #7d8077;border-right:2px solid #7d8077;transform:rotate(45deg)}      /* a table row taller than a screen: the same */
+main.m a.pt:not(.ph-pt):has(.ph-sr.hd)::after,a.ph-pt.ph-spk:has(.ph-sr.hd)::after{display:none}main.m a.pt:not(.ph-pt) .ph-sr.hd::after,a.ph-pt.ph-spk .ph-sr.hd::after{content:"";position:absolute;right:4px;top:16px;width:7px;height:7px;border-top:2px solid #7d8077;border-right:2px solid #7d8077;transform:rotate(45deg)}main.m a.pt:not(.ph-pt) .ph-sr.hd>.r,a.ph-pt.ph-spk .ph-sr.hd>.r{padding-right:16px}      /* a time line that is one tap: its sign on its lane heads, which stay at the top while the line is on screen */
+/* T6d */ .ph-about .card.how p.m{padding-left:0;padding-right:0}      /* "How to read this map" flush with its head (its p.m met the page's own .m, main's 16 px padding) */
+/* T7 */ main.m a.pt.ph-wblk.ph-wpass:not(.ph-pt){margin:8px 0 4px}main.m a.pt.ph-seam:not(.ph-pt){margin-left:4px}      /* a whole passage a block tap; two taps one after the other with a seam between their underlines */
+/* T1 */ .docs .dbar i.off{min-width:10px}      /* an OPEN segment of the documents bar (not on the record) keeps 6 px of its ground inside its 2 px outline at every width: at 4 px (k48) the outline filled it and it printed solid, the mark for on the record (check DBAR) */

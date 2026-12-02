@@ -1,7 +1,7 @@
 # Did China ban Nvidia? Questions and answers
 @deck Ten questions a newcomer asks. Each answer is at most three sentences and names its source.
 
-@note Draft by Claude, Anthropic's model. Written Nov 23, 2026; revised Nov 27, 2026 (UTC).
+@note Draft by Claude, Anthropic's model. Written Nov 23, 2026; revised Dec 1, 2026 (UTC).
 @note Words between quotation marks were found in the saved copy by a script. English given for Chinese sources is ours, not an official translation.
 @note Two kinds of source are kept apart; the key under this header says what a filled and an open reference number mean. No published Chinese order against buying Nvidia chips was found in the 82 policy pages read. What is known of Beijing's instructions to the companies comes from company filings and from press reports, and each answer says which.
 @note The short answer: no published ban was found, but Beijing's policy pulled against the Nvidia purchases its own AI companies sought, with five limits. Questions 1, 7, 8, 9 and 10 give four of the limits; question 5 gives the fifth.
@@ -33,7 +33,7 @@
 !! cn-counter-b11-5 | 上海市经济和信息化委员会2025年4月30日
 !! cn-counter-b11-5 | 发布日期:2025-11-10
 
-5. **Why would Beijing hold back chips its own companies want?** Its declared policy is to end dependence on foreign core technology and to raise the share of home-made chips: in May 2026 Li Chao, of the state planner's policy research office, said it was guiding home-made large models to do more to adapt to home-made computing chips [cn-policy-ndrc-chip-adaptation-2026]. But what Beijing meant by its acts against Nvidia is not settled, and no Chinese document found states a motive for the unpublished guidance to companies or ties a Beijing act against Nvidia to the trade talks, though Beijing's own texts give purposes for its public acts (security, national interests, fair competition). The US-China Economic and Security Review Commission, in its report to Congress, saw in the move against Nvidia of China's market regulator, the State Administration for Market Regulation, "China's willingness to both exert leverage and ease pressure as a negotiating tactic" [cn-usdocs-uscc-2025-ch1], while the US Trade Representative, Jamieson Greer, asked whether China would let its companies buy the H200, said it was "gonna be a sovereign decision for China" (captions, not checked by ear, at 5:59) [cn-le01-greer-bbg-20260515-subs-ttml].
+5. **Why would Beijing hold back chips its own companies want?** Its declared policy is to end dependence on foreign core technology and to raise the share of home-made chips: in May 2026 Li Chao, of the state planner's policy research office, said it was guiding home-made large models to do more to adapt to home-made computing chips [cn-policy-ndrc-chip-adaptation-2026]. But what Beijing meant by its acts against Nvidia is not settled, and no Chinese document found states a motive for the reported guidance to companies or ties a Beijing act against Nvidia to the trade talks, though Beijing's own texts give purposes for its public acts (security, national interests, fair competition). The US-China Economic and Security Review Commission, in its report to Congress, saw in the move against Nvidia of China's market regulator, the State Administration for Market Regulation, "China's willingness to both exert leverage and ease pressure as a negotiating tactic" [cn-usdocs-uscc-2025-ch1], while the US Trade Representative, Jamieson Greer, asked whether China would let its companies buy the H200, said it was "gonna be a sovereign decision for China" (captions, not checked by ear, at 5:59) [cn-le01-greer-bbg-20260515-subs-ttml].
 !! cn-policy-ndrc-chip-adaptation-2026 | 指导国产大模型加大力度适配国产算力芯片
 !! cn-policy-ndrc-chip-adaptation-2026 | 李超 2026/05/22 政研室
 !! cn-usdocs-uscc-2025-ch1 | The move coincided with SAMR dropping its anti-trust probe into Google
@@ -87,7 +87,7 @@ From 2024 the planning side of the Chinese state and the industry ministry, and 
 
 ## What these answers leave out
 
-- Each answer gives one to six sources. The full argument has 21 points and 643 sources; it is the project's argument page, ARGUMENT_referenced.html.
+- Each answer gives one to six sources. The full argument has 21 points and 644 sources; it is the project's argument page, ARGUMENT_referenced.html.
 - The numbers in questions 4, 6 and 8 are press reports citing unnamed people. Nvidia's own words in question 8 give no number.
 - Question 2, state and Party media. Of the 34 items that only warn, 33 are about the chips for AI computing. The list counts the 219 items on chips for AI computing separately from the 40 on products with an Nvidia chip. The items after Sept 24, 2025 are what the searches and the scan of the saved pages found, a sample of what these outlets printed.
 

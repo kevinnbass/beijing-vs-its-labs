@@ -4,7 +4,7 @@
 
 Draft by Claude, Anthropic's model.
 
-Written Nov 23, 2026; revised Nov 26, 2026 (UTC). The same posts as plain text, each with its source's address, the character counts and a note on images, are in thread_plain.txt beside this file.
+Written Nov 23, 2026; revised Dec 1, 2026 (UTC). The same posts as plain text, each with its source's address, the character counts and a note on images, are in thread_plain.txt beside this file.
 
 Words between quotation marks are a source's exact words, found in its saved copy by a script. Where a post gives a Chinese source in English without quotation marks, the English is ours, not an official translation. The key under this header says what a filled and an open reference number mean.
 
@@ -24,7 +24,7 @@ Order: the claim, the declared line, what the companies used, what Beijing did, 
 
 **5.** Limit 1: Beijing was not one actor. On Jul 17, 2025 China's commerce minister told Nvidia's chief executive he hoped multinationals, Nvidia among them, would give Chinese customers high-quality, reliable products and services. Source: the ministry's account; English ours. [6]
 
-**6.** Limit 2: warnings and guidance, not a published ban. Bloomberg, Sept 27, 2024, citing unnamed people: "The policy has taken the form of guidance rather than an outright ban". In 82 Chinese policy pages read, no published order against buying Nvidia chips was found. [7]
+**6.** Limit 2: warnings and reported guidance, not a published ban. Bloomberg, Sept 27, 2024, citing unnamed people: "The policy has taken the form of guidance rather than an outright ban". In 82 Chinese policy pages read, no published order against buying Nvidia chips was found. [7]
 
 **7.** Limit 3: Reuters, citing people it did not name, reported orders for over 2 million H200s for 2026 and, separately, conditional approvals for over 400,000 H200s. Nvidia's filings report licensed sales to China, including about $60 million in H20 revenue. [8] [9] [10]
 
@@ -36,7 +36,7 @@ Order: the claim, the declared line, what the companies used, what Beijing did, 
 
 ## What the thread leaves out
 
-- Posts 7 and 9 give two kinds of evidence. The full argument has 21 points and 643 sources. It is the project's argument page, ARGUMENT_referenced.html.
+- Posts 7 and 9 give two kinds of evidence. The full argument has 21 points and 644 sources. It is the project's argument page, ARGUMENT_referenced.html.
 - Post 7's order figure is from Reuters's Dec 31, 2025 report, citing two people it did not name [8]. The conditional purchase approvals are from its Jan 28, 2026 report, citing four people it did not name [9]. The H20 revenue under licences is from Nvidia's annual report [10].
 - Washington's side is left out for length: the conditions it set, and its own table of licence applications, which shows some applications approved, their chips not shipped, and others returned without action. The argument sets them out under its fourth limit.
 - Post 6 names one press report. The public warnings in state media, and the dates they fall between, are in the argument's points 4 and 18.

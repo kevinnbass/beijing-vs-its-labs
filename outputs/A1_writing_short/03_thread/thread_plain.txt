@@ -21,7 +21,7 @@ https://data.alibabagroup.com/ir_filings/SEC/BABA/000119312526231755/baba-202603
 5/10 Limit 1: Beijing was not one actor. On Jul 17, 2025 China's commerce minister told Nvidia's chief executive he hoped multinationals, Nvidia among them, would give Chinese customers high-quality, reliable products and services. Source: the ministry's account; English ours.
 https://www.mofcom.gov.cn/syxwfb/art/2025/art_a2f759e1140f459e9694f85164c4197c.html
 
-6/10 Limit 2: warnings and guidance, not a published ban. Bloomberg, Sept 27, 2024, citing unnamed people: "The policy has taken the form of guidance rather than an outright ban". In 82 Chinese policy pages read, no published order against buying Nvidia chips was found.
+6/10 Limit 2: warnings and reported guidance, not a published ban. Bloomberg, Sept 27, 2024, citing unnamed people: "The policy has taken the form of guidance rather than an outright ban". In 82 Chinese policy pages read, no published order against buying Nvidia chips was found.
 https://www.businesstimes.com.sg/companies-markets/china-urges-local-companies-stay-away-nvidias-chips
 
 7/10 Limit 3: Reuters, citing people it did not name, reported orders for over 2 million H200s for 2026 and, separately, conditional approvals for over 400,000 H200s. Nvidia's filings report licensed sales to China, including about $60 million in H20 revenue.
@@ -37,7 +37,7 @@ https://www.uscc.gov/sites/default/files/2025-11/Chapter_1--U.S.-China_Economics
 https://www.youtube.com/watch?v=ckzJQyMyCoE
 
 10/10 From 2024 China's planners and industry ministry, and from 2025 its security side, pushed firms toward home-made chips in guidance the press reported. Published local targets also favored them. Firms kept seeking Nvidia and buying home-made chips. Beijing's intent is open.
-(No address: this post sums up the posts before it. The full argument, with 643 sources, is the project's argument page, ARGUMENT_referenced.html.)
+(No address: this post sums up the posts before it. The full argument, with 644 sources, is the project's argument page, ARGUMENT_referenced.html.)
 
 Which image goes with which post
 
@@ -56,7 +56,7 @@ post | characters | X weighted count | room left
 3/10 | 274 | 274 | 6
 4/10 | 272 | 272 | 8
 5/10 | 277 | 277 | 3
-6/10 | 270 | 270 | 10
+6/10 | 279 | 279 | 1
 7/10 | 259 | 259 | 21
 8/10 | 266 | 266 | 14
 9/10 | 279 | 279 | 1

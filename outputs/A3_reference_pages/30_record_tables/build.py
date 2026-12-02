@@ -61,7 +61,7 @@ ABOUT = {
     # Round 9 (Nov 25, 2026, after voucher rounds 3 to 6): five classes now; the counts and the verbs are computed (v_only_verb, v_two_verb)
     'local_vouchers_classes.tsv': "The class of every local voucher rule of the two voucher tables by the published counting rule: {v_counted} counted, of the rules found by searches that went province by province and city by city, saved and read (not a census of every local government): {v_more} pay more for home-made computing and still pay for other computing, {v_only} {v_only_verb} for home-made computing only, {v_one} pay one rate whatever the chip and {v_two} {v_two_verb} two rates by a type of computing facility that the rule does not name; {v_not} read and not counted, each with its reason. The class looks at the counted payment only: other provisions of a counted rule that give home-made computing something more are in local_vouchers_other_provisions.tsv",
     'market_numbers.tsv': "Published market numbers (shares, shipments, market sizes), one row per number. The column family names the measure; rows of different families are different measures",
-    'nvidia_china_revenue.tsv': "Nvidia's revenue from customers in China, Hong Kong included, period by period, in millions of US dollars (column value_musd), from its own filings: by the customer's billing location until its quarterly report for the quarter that ended Oct 26, 2025, and by the direct customer's headquarters from that report on, with earlier periods recast (column basis); not a count of chips that entered China",   # round 10b: the readers' lead L455; round 12 (C185): the quarter's end date, checked against the table in copy_tables()
+    'nvidia_china_revenue.tsv': "Nvidia's revenue from customers in China, Hong Kong included, period by period, in millions of US dollars (column value_musd), from its own filings: by the customer's billing location until its quarterly report for the quarter that ended Oct 26, 2025, and by the direct customer's headquarters from that report on, with earlier periods recast (column basis); not a count of how many chips entered China",   # round 10b: the readers' lead L455; round 12 (C185): the quarter's end date, checked against the table in copy_tables()
     'nvidia_wording_by_filing.tsv': "Nvidia's own words on China, from its filings and results calls, and its executives' words and its statements as others carried them",
     'press_originals.tsv': "For each press report that an earlier version of the argument cited: whether the copy held is the publisher's own page or another outlet's",   # round 12 (C193)
     'procurement_records.tsv': "Purchase records found by searches: the telecom carriers' central purchases, awards that name Nvidia cards, tenders that require home-made chips or refuse imports, and other notices for context. These records give no measure of how often buyers ask for home-made chips or Nvidia cards",
@@ -101,6 +101,11 @@ ABOUT = {
     # Added Nov 25, 2026 (round 10 of the outputs): the table of voucher round 7 (atlas/core_edit/hand_out/VOUCHER7_FOR_MAIN.txt; register line T219), in the words of its first lines
     'local_vouchers_other_provisions.tsv': "Provisions of the counted local voucher rules, other than the counted payment, that give home-made computing something other computing does not get: money to build, buy or run home-made computing facilities or equipment, an award or subsidy for adapting models or software to home-made chips or computing or for research built on them, a higher rate, cap or quota for using home-made computing in another provision, or a priority, purchasing preference, required share or condition in words that bind; one row per provision, each read and ruled on the rule's saved copy. A rule's class does not change by these rows: it is decided by the counted payment alone (local_vouchers_classes.tsv)",
     'results_calls_authority_counts.tsv': "Counts from a search of 118 company texts (76 results-call transcripts and 42 records of four smaller companies) for the names of Chinese authorities beside a chip word: by group and word, the hits and the hits beside a chip word, with what each of those is",
+    # Added Dec 1, 2026 (round 15 of the outputs): the three tables of core batch 23 (register lines T345 to T347; atlas/rebuild21/SESSION_DECISIONS.txt part A),
+    # in the words of their own first lines
+    'customs_announcements_read.tsv': "The customs administration's numbered announcements of 2024 to 2026, with its decrees and the last numbers of 2023, read as a series on Dec 1, 2026 in the copies that the commerce ministry's trade gazette prints of each with its full text, one row an item: the words of chips, processors, computers, servers and Nvidia and the words of an import ban, stop, suspension, limit, licence or permission that a search found in each, and for each page with a goods word what the page is. The table's first lines name what was not reached: the numbers that the gazette does not carry, the announcements after No. 136 of 2026 (Sept 8, 2026), attachments without a text layer and the annexes that the gazette leaves to the customs site",
+    'state_council_gazette_read.tsv': "The State Council Gazette, every issue of 2024, 2025 and 2026 to date, read as a series on Dec 1, 2026: one row for each title in the issues' contents, each title searched for the same words of goods and of import measures, and the documents whose titles hold such a word, or a word of imports, customs, trade, sanctions or export control, opened and their full texts searched; the other titles were read as titles only",
+    'mofcom_announcements_outside_lists_read.tsv': "The commerce ministry's announcements that its own yearly lists (mofcom_announcements_read.tsv) do not give by number, and the items of its channel of orders and announcements that match no list entry, found and read on Dec 1, 2026, one row an item, each searched for the same words of goods and of import measures; column same_as gives the list entry or row an item proves to be, and the table's first lines name the numbers of the series found nowhere",
 }
 # The data header shortens the two company labels used in figure_events.tsv.
 FIGURE_ROW_NAMES = {
@@ -300,7 +305,14 @@ def copy_tables(num):
         if f.name == 'us_officials_statements.tsv':
             i_c, i_id = head.index('argument_cites'), head.index('saved_ids')
             now = sum(1 for r in rows if any(x in num for x in re.findall(r'[a-z]+-[A-Za-z0-9-]+', r[i_id])))
-            if all(('[' in r[i_c]) == any(x in num for x in re.findall(r'[a-z]+-[A-Za-z0-9-]+', r[i_id])) for r in rows):   # recomputed by the owner, Nov 23, 2026
+            # round 15 (Dec 1, 2026): the numbers in the column are compared too, not only whether a row has one: core batch 23 put a
+            # source in at reference 88 and every later number moved by one, which the old test (a bracket or none) did not see
+            _off = sum(1 for r in rows if sorted(int(x) for x in re.findall(r'\[(\d+)\]', r[i_c]))
+                       != sorted(num[x] for x in set(re.findall(r'[a-z]+-[A-Za-z0-9-]+', r[i_id])) if x in num))
+            if _off:
+                notes.append(f'its column "argument_cites" gives reference numbers of an earlier build of the argument: in {_off} of the {len(rows)} rows they '
+                             f'differ from the present numbers; by the present argument {now} of the {len(rows)} rows name a source it cites (references.csv has the present numbers)')
+            elif all(('[' in r[i_c]) == any(x in num for x in re.findall(r'[a-z]+-[A-Za-z0-9-]+', r[i_id])) for r in rows):   # recomputed by the owner, Nov 23, 2026
                 notes.append(f'its column "argument_cites" was recomputed against the present argument (the table\'s own comment line says how): {now} of the '
                              f'{len(rows)} rows name a source it cites, with the reference number')
             else:
@@ -554,7 +566,7 @@ READ WITH CARE
   OFFICIAL_RECORD.md and TIER2_REPORTING.md.
 
 PLAIN TABLES (tables/)
-  These {len(tabs)} tables were made from Nov 23 to Nov 26, 2026 by the AI agents that did the project's research, each from
+  These {len(tabs)} tables were made from Nov 23 to Dec 1, 2026 by the AI agents that did the project's research, each from
   saved pages, and are the project's own (the folder tables/ beside the argument). They are copied here so that the
   record can be read in a spreadsheet. All {len(tabs)} are byte for byte the project's tables (build.py compares each copy's
   sha256 with the project's after writing; each is given below). Nothing in them is changed here. Their quotations were

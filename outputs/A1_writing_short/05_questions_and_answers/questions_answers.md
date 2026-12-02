@@ -2,7 +2,7 @@
 
 *Ten questions a newcomer asks. Each answer is at most three sentences and names its source.*
 
-Draft by Claude, Anthropic's model. Written Nov 23, 2026; revised Nov 27, 2026 (UTC).
+Draft by Claude, Anthropic's model. Written Nov 23, 2026; revised Dec 1, 2026 (UTC).
 
 Words between quotation marks were found in the saved copy by a script. English given for Chinese sources is ours, not an official translation.
 
@@ -20,7 +20,7 @@ The short answer: no published ban was found, but Beijing's policy pulled agains
 
 **4.** **Do China's AI companies want Nvidia chips?** Yes, and some were also making their own chips, as Alibaba reports in question 10 [11]. A Shanghai government body wrote, in a reply dated Apr 30, 2025 (published Nov 10, 2025), that in the city internet companies' own computing clusters run mainly on Nvidia cards [12]. Reuters reported on Dec 31, 2025, citing unnamed people, that Chinese technology companies "have placed orders for more than 2 million H200 chips for 2026" [13].
 
-**5.** **Why would Beijing hold back chips its own companies want?** Its declared policy is to end dependence on foreign core technology and to raise the share of home-made chips: in May 2026 Li Chao, of the state planner's policy research office, said it was guiding home-made large models to do more to adapt to home-made computing chips [14]. But what Beijing meant by its acts against Nvidia is not settled, and no Chinese document found states a motive for the unpublished guidance to companies or ties a Beijing act against Nvidia to the trade talks, though Beijing's own texts give purposes for its public acts (security, national interests, fair competition). The US-China Economic and Security Review Commission, in its report to Congress, saw in the move against Nvidia of China's market regulator, the State Administration for Market Regulation, "China's willingness to both exert leverage and ease pressure as a negotiating tactic" [15], while the US Trade Representative, Jamieson Greer, asked whether China would let its companies buy the H200, said it was "gonna be a sovereign decision for China" (captions, not checked by ear, at 5:59) [16].
+**5.** **Why would Beijing hold back chips its own companies want?** Its declared policy is to end dependence on foreign core technology and to raise the share of home-made chips: in May 2026 Li Chao, of the state planner's policy research office, said it was guiding home-made large models to do more to adapt to home-made computing chips [14]. But what Beijing meant by its acts against Nvidia is not settled, and no Chinese document found states a motive for the reported guidance to companies or ties a Beijing act against Nvidia to the trade talks, though Beijing's own texts give purposes for its public acts (security, national interests, fair competition). The US-China Economic and Security Review Commission, in its report to Congress, saw in the move against Nvidia of China's market regulator, the State Administration for Market Regulation, "China's willingness to both exert leverage and ease pressure as a negotiating tactic" [15], while the US Trade Representative, Jamieson Greer, asked whether China would let its companies buy the H200, said it was "gonna be a sovereign decision for China" (captions, not checked by ear, at 5:59) [16].
 
 **6.** **What did Reuters report about 600,000 chips in Hong Kong?** A number from one press report, not from a record. Reuters, Nov 5, 2026, citing two unnamed people: "About 600,000 of Nvidia's advanced artificial intelligence chips are stored in Hong Kong awaiting shipment to China" [17]. Asked about that report on Nov 9, 2026, the foreign ministry's spokesman said to ask the departments in charge [18].
 
@@ -40,7 +40,7 @@ From 2024 the planning side of the Chinese state and the industry ministry, and 
 
 ## What these answers leave out
 
-- Each answer gives one to six sources. The full argument has 21 points and 643 sources; it is the project's argument page, ARGUMENT_referenced.html.
+- Each answer gives one to six sources. The full argument has 21 points and 644 sources; it is the project's argument page, ARGUMENT_referenced.html.
 - The numbers in questions 4, 6 and 8 are press reports citing unnamed people. Nvidia's own words in question 8 give no number.
 - Question 2, state and Party media. Of the 34 items that only warn, 33 are about the chips for AI computing. The list counts the 219 items on chips for AI computing separately from the 40 on products with an Nvidia chip. The items after Sept 24, 2025 are what the searches and the scan of the saved pages found, a sample of what these outlets printed.
 
@@ -95,7 +95,7 @@ Each entry: its kind; what it is; the saved page's own title where the record ho
 
 [20] Chinese state document. Ministry of Commerce, public message board: a company's question on importing H200 chips, left Jul 30, 2026, with the ministry's reply of Aug 19, 2026. Page title: 中华人民共和国商务部. https://gzly.mofcom.gov.cn/info/detail?id=ff8080819f15f506019fb0ea383b0d2d&replayId=ff8080819f15f506019fb0ea38930d2e Saved copy: cn-acts-mofcom-inquiry-20260819
 
-[21] Press report citing unnamed people. Reuters, relaying the Financial Times, Aug 18, 2026, as carried by Investing.com: report, from two people the paper does not name, on imports of the H200 into mainland China. Internet Archive capture of Sept 8, 2026. https://web.archive.org/web/20260908131431/https://www.investing.com/news/stock-market-news/nvidia-h200-chips-reach-china-in-small-shipments-ft-reports-4866385 Saved copy: cn-tolerate-reutersaug26-relay1-wayback
+[21] Press report citing unnamed people. Reuters, relaying the Financial Times, Aug 18, 2026 by that site's time, as carried by Investing.com: report, from two people the paper does not name, on imports of the H200 into mainland China. Internet Archive capture of Sept 8, 2026. https://web.archive.org/web/20260908131431/https://www.investing.com/news/stock-market-news/nvidia-h200-chips-reach-china-in-small-shipments-ft-reports-4866385 Saved copy: cn-tolerate-reutersaug26-relay1-wayback
 
 [22] Official document, or an official on the record. Shanghai foreign affairs office, Apr 21, 2025: Mayor Gong Zheng meets Nvidia's chief executive. Page title: 龚正会见英伟达总裁兼首席执行官黄仁勋_外事活动. https://wsb.sh.gov.cn/ywdt/wshd/20250421/6472b493a8de4045b42e7ac213d96c10.html Saved copy: cn-ga31-leadersprovinces-68
 
@@ -113,7 +113,7 @@ Each entry: its kind; what it is; the saved page's own title where the record ho
 
 [29] Company filing or statement. Meituan, its technical team's blog, Jun 30, 2026, on its model LongCat-2.0. A company's own claim. Page title: 美团 LongCat-2.0 正式发布：在国产算力集群上完成全流程训练与推理的万亿参数模型 | 美团 · 技术团队. https://tech.meituan.com/2026/06/30/LongCat2.0.html Saved copy: cn-usside-070
 
-[30] Press report citing unnamed people. Financial Times (Zijing Wu), Aug 19, 2026, "China eases limits on Nvidia H200 chips as AI race escalates", as Yahoo Finance Canada carries it; it cites unnamed people. Page title: China eases limits on Nvidia H200 chips as AI race escalates. https://ca.finance.yahoo.com/news/china-eases-limits-on-nvidia-h200-chips-as-ai-race-escalates-020939892.html Saved copy: cn-tolerate-ftaug26
+[30] Press report citing unnamed people. Financial Times (Zijing Wu), Aug 19, 2026 (UTC), "China eases limits on Nvidia H200 chips as AI race escalates", as Yahoo Finance Canada carries it; it cites unnamed people. Page title: China eases limits on Nvidia H200 chips as AI race escalates. https://ca.finance.yahoo.com/news/china-eases-limits-on-nvidia-h200-chips-as-ai-race-escalates-020939892.html Saved copy: cn-tolerate-ftaug26
 
 [31] Company filing or statement. Nvidia, annual report on Form 10-K for the fiscal year ended Jan 25, 2026, filed with the US Securities and Exchange Commission. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm Saved copy: man-ms-sec-10k-fy2026
 

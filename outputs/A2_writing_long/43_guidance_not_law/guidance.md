@@ -52,7 +52,7 @@ Each entry: its kind; what it is; the saved page's own title where the record ho
 
 [4] Press report citing unnamed people. Reuters, Nov 5, 2025, as carried by The Standard (Hong Kong): a report, from two unnamed people, on guidance about foreign AI chips in state-funded data centres. https://www.thestandard.com.hk/china/article/316018/China-bans-foreign-AI-chips-from-state-funded-data-centres-sources-say Saved copy: ms-bj-20251105-statefunded-standard
 
-[5] Published commentary, report or statement (state media, industry body, research institute). Global Times, Jul 31, 2025 (Ma Tong), news report of the summons quoting the telecom industry expert Xiang Ligang. Page title: China's cyberspace regulator summons Nvidia over potential security risks in H20 chips. https://www.globaltimes.cn/page/202507/1339752.shtml Saved copy: cn-ga02-gt-cac-summons-news-202507
+[5] Published commentary, report or statement (state media, industry body, research institute). Global Times, Jul 31, 2025 (Ma Tong), news report of the cyberspace regulator's summons of Nvidia, quoting the telecom industry expert Xiang Ligang. Page title: China's cyberspace regulator summons Nvidia over potential security risks in H20 chips. https://www.globaltimes.cn/page/202507/1339752.shtml Saved copy: cn-ga02-gt-cac-summons-news-202507
 
 [6] Published commentary, report or statement (state media, industry body, research institute). People's Daily's commentary account (人民日报评论), a signed piece of Aug 1, 2025, as carried by Beijing Daily's site. Page title: 人民日报评论：英伟达，让我怎么相信你？. https://xinwen.bjd.com.cn/content/s688c9a7ae4b0aabe0a046f83.html Saved copy: cn-acts-peoplesdaily-bjd-20250801
 

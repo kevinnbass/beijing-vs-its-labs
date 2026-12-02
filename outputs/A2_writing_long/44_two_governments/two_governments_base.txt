@@ -1,7 +1,7 @@
 # Two governments, one chip
 @deck Washington required a licence for H200 exports. Reuters, citing unnamed people, reported conditional approvals from Beijing. A dated account from December 2025 to November 2026.
 
-@note Draft by Claude, Anthropic's model. Written Nov 23, 2026 (UTC); revised Nov 26, 2026.
+@note Draft by Claude, Anthropic's model. Written Nov 23, 2026 (UTC); revised Dec 1, 2026.
 @note How to read it. Words between quotation marks are a source's exact words, found in the saved copy by a script. A filled reference number is a document, a filing, a named person on the record, a published commentary, report or statement of state media, an industry body or a research institute, an institution's own notice, or a named outlet's account of a document. An open number is a press report citing unnamed people, a research firm's, broker's or research group's count, or captions and machine transcripts nobody has checked by ear. Where a statement rests on a Chinese text, the English is our rendering, not an official translation.
 @note The author's interest. Anthropic has argued in public for controls on chip exports to China (that is from the model's general knowledge; no saved page is cited for it), so judge this piece by its sources.
 
@@ -53,13 +53,14 @@ Each step is marked on the record or reported (a press report citing unnamed peo
 !! man-70f4668d5f56 | Published Mar 17, 2026
 - **May 14, 2026. Reported.** Reuters: "not a single delivery has been made so far". By one person, "Chinese firms pulled back after guidance from Beijing", a shift that "was partly triggered by changes on the U.S. side" [cn-acts-reuters-us-approvals-20260514-wayback].
 !! cn-acts-reuters-us-approvals-20260514-wayback | Chinese firms pulled back after guidance from Beijing, one source said
-- **Aug 18, 2026. Reported.** The Financial Times, through Reuters: "ByteDance and Tencent have each received about 10,000 H200 processors in recent weeks"; the paper's own text, dated Aug 19, adds, by one of its people, that "Beijing wants them to keep most of these chips outside the mainland" [cn-tolerate-reutersaug26-relay1-wayback] [cn-tolerate-ftaug26].
+- **Aug 18, 2026. Reported.** The Financial Times, through Reuters: "ByteDance and Tencent have each received about 10,000 H200 processors in recent weeks"; the paper's own text, dated Aug 19, 2026 (UTC), adds, by one of its people, that "Beijing wants them to keep most of these chips outside the mainland" [cn-tolerate-reutersaug26-relay1-wayback] [cn-tolerate-ftaug26].
 !! cn-tolerate-reutersaug26-relay1-wayback | Aug 18 (Reuters)
-!! cn-tolerate-ftaug26 | 2026-08-19
+!! cn-tolerate-ftaug26 | PUBLISHED: 2026-08-19T02:09:39+00:00
 !! cn-tolerate-ftaug26 | one of the people said
-- **Nov 5, 2026. Reported.** Reuters: "About 600,000 of Nvidia's advanced artificial intelligence chips are stored in Hong Kong awaiting shipment to China", "as Beijing withholds approval for large-scale imports despite demand from technology firms" [cn-clips-evidence-1].
+- **Nov 5, 2026. Reported.** Reuters, citing two people it did not name: "About 600,000 of Nvidia's advanced artificial intelligence chips are stored in Hong Kong awaiting shipment to China", "as Beijing withholds approval for large-scale imports despite demand from technology firms" [cn-clips-evidence-1].
 !! cn-clips-evidence-1 | About 600,000 of Nvidia's advanced artificial intelligence chips are stored in Hong Kong awaiting shipment to China
 !! cn-clips-evidence-1 | The size of the stockpile of H200 chips
+!! cn-clips-evidence-1 | awaiting shipment to China, two people familiar with the matter said
 - **Nov 9, 2026. On the record.** Asked about that report, the foreign ministry's spokesperson said to ask the competent departments [cn-acts-mfa-20261109].
 !! cn-acts-mfa-20261109 | 2026年11月9日外交部发言人郭嘉昆主持例行记者会
 !! cn-acts-mfa-20261109 | 约60万枚英伟达先进人工智能芯片存放在香港

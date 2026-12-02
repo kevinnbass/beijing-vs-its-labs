@@ -430,7 +430,7 @@ Q 一个稳定开放的政策环境是中国政府长期不变的承诺
 E a stable and open policy environment is the Chinese government's long-standing, unchanging commitment
 
 @ BL doc 2026-07-07 - cn-le17-whuf-134391
-T Wuhan University publishes a notice to buy two of Nvidia's RTX PRO 6000D cards, and Beihang one for four on Jul 11, with suppliers held to the government procurement law's rules; Wuhan asks for the compliant China-market model
+T Wuhan University publishes a notice to buy two of Nvidia's RTX PRO 6000D cards, and Beihang one for four on Jul 11, with suppliers held to the government procurement law's conditions for suppliers; Wuhan asks for the compliant China-market model
 S Wuhan University purchase filing (also Beihang's notice of Jul 11 and a Wuhan award of one card, published Aug 13, 2026)
 Q 国行合规RTX PRO 6000D型号，非消费级游戏卡、非改装卡、非海外版受限型号
 E the compliant China-market RTX PRO 6000D model, not a consumer gaming card, not a modified card, not a restricted overseas version

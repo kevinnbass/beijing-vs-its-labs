@@ -1,7 +1,7 @@
 {
  "page": "explainer.html",
  "fps": 25,
- "frames": 9055,
+ "frames": 9080,
  "mp4": "explainer.mp4",
  "master": null,
  "crf": 16,
@@ -38,27 +38,27 @@
   ],
   [
    "07_limit_2_of_5",
-   4672
+   4697
   ],
   [
    "08_limit_3_of_5",
-   5272
+   5297
   ],
   [
    "09_limit_4_of_5",
-   6260
+   6285
   ],
   [
    "10_limit_5_of_5",
-   7050
+   7075
   ],
   [
    "11_the_sentence_that_survives_1_of_2",
-   8130
+   8155
   ],
   [
    "12_the_sentence_that_survives_2_of_2",
-   9054
+   9079
   ]
  ],
  "expect": [
@@ -108,7 +108,7 @@
     "Reported: ordered by Chinese companies for 2026: \"more than 2 million H200 chips\". Reuters, Dec 31, 2025 [5]",
     "Licensed by Washington for Nvidia: 579,868 chips, each application \"Approved, not shipped\". Licence table released by a House committee, status at May 11, 2026; our sum [10]",
     "Reported: approved by Beijing, with conditions: \"more than 400,000 H200 chips in total\". Reuters, Jan 28, 2026 [11]",
-    "Reported: stored in Hong Kong, November 2026: \"About 600,000\". Reuters, Nov 5, 2026 [12]"
+    "Reported: stored in Hong Kong, November 2026: \"About 600,000\". Reuters, Nov 5, 2026, citing two people it did not name [12]"
    ]
   },
   {
@@ -123,10 +123,10 @@
    ]
   },
   {
-   "frame": 4672,
+   "frame": 4697,
    "k": 7,
    "title": "Limit 2 of 5.",
-   "text": "Warnings, unpublished guidance and published texts pressed for home-made computing. The 82 policy pages read yielded no published ban on buying Nvidia chips. Of 297 state and Party media items on Nvidia and its chips found from July 2025 to November 2026, 34 only warn (33 of them about the chips for AI computing; one, a report of a forum, about home-made software and hardware at large), and 23 of the 34 date from Jul 31 to Sept 24, 2025, and 6 from Dec 9, 2025 to Jan 14, 2026 in reports on the American easing for the H200.",
+   "text": "Warnings, unpublished guidance that the press reported and published texts pressed for home-made computing. The 82 policy pages read yielded no published ban on buying Nvidia chips. Of 297 state and Party media items on Nvidia and its chips found from July 2025 to November 2026, 34 only warn (33 of them about the chips for AI computing; one, a report of a forum, about home-made software and hardware at large), and 23 of the 34 date from Jul 31 to Sept 24, 2025, and 6 from Dec 9, 2025 to Jan 14, 2026 in reports on the American easing for the H200.",
    "items": [
     "On the record: Beijing’s voucher pays one rate whatever the chip. Admitted providers must be able to offer computing on home-made chips with a home-made software stack [15]. Among the 82 pages read, the published 2023 review conclusion tells critical information infrastructure operators to stop buying Micron’s products [16].",
     "Our own count, a sample of what the outlets printed and not a full count. The 23 run from Jul 31, 2025 (6 items that day, including Global Times on the summons [17]) to Sept 24 (Science and Technology Daily on a security forum [18]).",
@@ -135,7 +135,7 @@
    ]
   },
   {
-   "frame": 5272,
+   "frame": 5297,
    "k": 8,
    "title": "Limit 3 of 5.",
    "text": "Third, Nvidia's own filings report licensed sales to China, and Reuters reported, citing people it did not name, that some purchases were approved (point 19). A US official told Congress: \"There have been minimal exports of any H200s to China so far\" [31].",
@@ -146,7 +146,7 @@
    ]
   },
   {
-   "frame": 6260,
+   "frame": 6285,
    "k": 9,
    "title": "Limit 4 of 5.",
    "text": "The companies had reasons of their own. In the records the project holds, American curbs and conditions are named as causes far more often than Chinese acts. Alibaba says its chip unit \"has brought proprietary GPUs into scaled production\" [34]. Nvidia: \"we are already effectively foreclosed from the China market by U.S. export controls\" [35]. Washington returned without action the applications for 55% of the chips its summary of May 11, 2026 records; its table gives no reason [10].",
@@ -157,7 +157,7 @@
    ]
   },
   {
-   "frame": 7050,
+   "frame": 7075,
    "k": 10,
    "title": "Limit 5 of 5.",
    "text": "What Beijing meant by it is not settled. A US commission saw in the antitrust move against Nvidia \"China's willingness to both exert leverage and ease pressure as a negotiating tactic\" [37]. Asked whether China would let its companies buy the H200, the US Trade Representative called it \"a sovereign decision for China\" [38]. The direction stands whether Beijing meant its acts as lasting policy, as leverage in trade talks or as protection of its home market (point 21).",
@@ -167,7 +167,7 @@
    ]
   },
   {
-   "frame": 8130,
+   "frame": 8155,
    "k": 11,
    "title": "The sentence that survives (1 of 2).",
    "text": "From 2024 the planning side of the Chinese state and the industry ministry, and from 2025 its security side, pressed China's AI companies, through unpublished guidance that the press reported, to buy home-made chips rather than Nvidia's, and from the summer of 2025 to stop ordering them, while the security ministry warned in public of backdoors in chips made abroad and state media warned about Nvidia's chips, most of all from the end of July to September 2025; published texts of provinces, cities and a region, and, by a city's reply, a science-ministry guide, set shares, quotas or conditions that favour home-made computing, none of them a ban;",
@@ -176,7 +176,7 @@
    ]
   },
   {
-   "frame": 9054,
+   "frame": 9079,
    "k": 12,
    "title": "The sentence that survives (2 of 2).",
    "text": "other parts of the state welcomed Nvidia and, by the reports, approved some purchases; the companies went on ordering Nvidia chips, in the millions by Reuters's reports, and the Financial Times reported in August 2026 that some H200s had been received, each outlet citing people it did not name; they were also turning to home-made chips, for reasons of their own and under American curbs; and whether Beijing meant its acts as lasting policy, as leverage in trade talks or as protection of its home market is read all three ways.",
@@ -191,20 +191,20 @@
   "y": 144
  },
  "made_from": {
-  "../../../figure/figure_data.txt": "750a0fbef63721ea8b20a025ebfb5cb90fb7fd5d1eb7b2f0cc89ca45081b0e3b",
-  "../../../figure/figure_events.tsv": "bdce8edf6d6e9025e32a7d850fdcbac18aa5fd253807dd3b32a9d761b0e9e727",
-  "../../../figure/beijing_vs_labs.html": "effa0a1efe094a12745125027f6204914bfbfa3aa3a685ea5544364aa12d2a4c",
+  "../../../figure/figure_data.txt": "bb0c71dc26524c9a22840f706f0db5050c4710946496ad3c75292c3220b9dcd7",
+  "../../../figure/figure_events.tsv": "a1ea802c2c4698b818e117587bc1e9a92bf112fa5ffa1d588633e88e4cd0f8d8",
+  "../../../figure/beijing_vs_labs.html": "5a1a903b173050c56b064903f2d26cf820c30df9149784dee784d4dce399ce0b",
   "../../../figure/template.html": "9ca14954afa50d3b17525af8075192f6482460d8f88a91a6ad736539a0865b05",
-  "../../../ARGUMENT_referenced.md": "4005cba895f74a17b6d2f6d751a3033ff4cfcb0487a6cf3e95289a646506725d",
+  "../../../ARGUMENT_referenced.md": "70e54ec7e6f3224bea49b1c37c1ae2970e74d11cdb0b365b22fb30a1a769fdac",
   "../../../tables/house_licence_table.tsv": "bd06920e873e9cf93a82190ee40374c699ced2cde9a2cf6c927ac0c59813f78b",
-  "../../../tables/state_media_items.tsv": "f8e910d2d043ab4822e5aabd0fab313e50bc2cec14d315255fbfc2fbbf47a757",
+  "../../../tables/state_media_items.tsv": "c8d40b21032d500b93351a8cb9767b763aeaafeb0534df658c22f1b8ed064de6",
   "../a7lib.py": "becb0e52d08ccb662450582011d4656142851b77beb511f15c01b783391a86b1",
-  "build.py": "facfb505c60f16c35e30e24603a3daf095e70564b3045afd9ed8ae6d6fd67999",
-  "captions_base.txt": "1d4c7d6aaa1344f0089631ce69e4546616393f11fdc2b964dac5c80e65df71e3",
+  "build.py": "65e83d832a1518971a7c5f53c3cd46091f76f006586ac282edb13b59bd24e3c2",
+  "captions_base.txt": "915a97fab7f6a0139d12c2c6ec10e4530d145e172ae48fb5dbe2ec49cf131649",
   "extra_refs.tsv": "883571a845f89417330b907bbd3b04cb3900920a734d9c4493ba597613b68187",
-  "captions.md": "08ae06f7b1adf6d887554b3b820740f53d18c2a14f8b1f6821f22bf8c6ff6e01",
+  "captions.md": "e0cf17357de8465e17e4203fc1ffc5df9dbcd9c000c8afbe9c13c4f9d542bed4",
   "chapters.tsv": "fe07eadb009fd51fad688a52b29762c2e4033489bf6aa38e6860033068cf1c45",
   "quotes.tsv": "a8a0f38023e575ab62168e91a23837bae6c436c1c9365a0b86215ec9e772a70d",
-  "explainer.html": "d7ff49c3845c8717fd55715aca66e6caf9c0e734236664ae0cf9b92fcb7307ae"
+  "explainer.html": "3663b4867a0a241ac17b024c2cf77f479f007dd4107e0c2f5d81c275ad0a0105"
  }
 }

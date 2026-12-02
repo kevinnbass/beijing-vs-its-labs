@@ -324,7 +324,7 @@ D Published on 05/14/2026
 N The U.S. has cleared around 10 Chinese firms
 N pulled back after guidance from Beijing, one source said
 
-@ nb-withholds press 2026-11-05 No_date_given cn-clips-evidence-1 row=nobody col=told dir=away
+@ nb-nov5 press 2026-11-05 No_date_given cn-clips-evidence-1 row=nobody col=told dir=away
 T Reuters report from two unnamed people on H200 chips bound for China
 L Reuters, citing two people it did not name, reported: "About 600,000 of Nvidia's advanced artificial intelligence chips are stored in Hong Kong awaiting shipment to China". The report describes demand from technology firms and uncertainty about large-scale imports. Reuters's dateline is Nov 5; the copy used, CNA's, is dated Nov 6.
 S Reuters (dateline Nov 5, 2026), as carried by CNA (Singapore) on Nov 6, a report from two people Reuters did not name

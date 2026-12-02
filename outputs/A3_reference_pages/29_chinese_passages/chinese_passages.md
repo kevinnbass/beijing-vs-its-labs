@@ -61,7 +61,7 @@ On passages 13 and 15. The word 力争 (strive to) marks an aim, not a rule.
 
 ## 3. Warnings, commentaries and acts in public
 
-These carry points 4, 10, 18 and 21. Passage 24 names no maker. Passages 25 and 26 are state-media commentaries that name Nvidia's chip; they warn, and neither is an order. Passage 27 is an industry body's statement and passage 28 a signed newspaper commentary. Passages 29 to 31 are regulators' acts against Nvidia by name. Passages 33 and 34 are the state planner speaking in public. Passages 29, 32 and 35 give the purposes Beijing's own texts state for its public acts: security, national interests and fair competition (point 21). No Chinese document found states a motive for the unpublished guidance to companies, or ties a Beijing act against Nvidia to the trade talks.
+These carry points 4, 10, 18 and 21. Passage 24 names no maker. Passages 25 and 26 are state-media commentaries that name Nvidia's chip; they warn, and neither is an order. Passage 27 is an industry body's statement and passage 28 a signed newspaper commentary. Passages 29 to 31 are regulators' acts against Nvidia by name. Passages 33 and 34 are the state planner speaking in public. Passages 29, 32 and 35 give the purposes Beijing's own texts state for its public acts: security, national interests and fair competition (point 21). No Chinese document found states a motive for the reported guidance to companies, or ties a Beijing act against Nvidia to the trade talks.
 
 | Who and when | The Chinese | Our English |
 |---|---|---|

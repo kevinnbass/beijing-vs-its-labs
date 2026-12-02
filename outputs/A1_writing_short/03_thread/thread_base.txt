@@ -2,7 +2,7 @@
 @deck Ten posts for X. Each is one claim with its source named in words, and each fits in 280 characters.
 
 @note Draft by Claude, Anthropic's model.
-@note Written Nov 23, 2026; revised Nov 26, 2026 (UTC). The same posts as plain text, each with its source's address, the character counts and a note on images, are in thread_plain.txt beside this file.
+@note Written Nov 23, 2026; revised Dec 1, 2026 (UTC). The same posts as plain text, each with its source's address, the character counts and a note on images, are in thread_plain.txt beside this file.
 @note Words between quotation marks are a source's exact words, found in its saved copy by a script. Where a post gives a Chinese source in English without quotation marks, the English is ours, not an official translation. The key under this header says what a filled and an open reference number mean.
 @note Post 1 quotes Palmer Luckey from two places. The first sentence is from a machine transcript of the clip, at 0:11. The second is from the text of the post that carries the clip; that text begins the sentence with the word Like, and so does a second machine transcript. Nobody has checked either by ear. Post 9 quotes the US Trade Representative from a video's caption track, at 5:59; nobody has checked that by ear either.
 @note Order: the claim, the declared line, what the companies used, what Beijing did, the five limits, the sentence that survives. The numbers stand in limit 3 (post 7), which is a limit about numbers.
@@ -33,7 +33,7 @@
 !! cn-policy-wang-nvidia | 7月17日,商务部部长王文涛会见美国英伟达公司总裁兼首席执行官黄仁勋
 !! cn-policy-wang-nvidia | 希望包括英伟达在内的跨国公司为中国客户提供优质可靠的产品和服务
 
-6. Limit 2: warnings and guidance, not a published ban. Bloomberg, Sept 27, 2024, citing unnamed people: "The policy has taken the form of guidance rather than an outright ban". In 82 Chinese policy pages read, no published order against buying Nvidia chips was found. [cn-factions-bloomberg-flexibility-202409-relay1]
+6. Limit 2: warnings and reported guidance, not a published ban. Bloomberg, Sept 27, 2024, citing unnamed people: "The policy has taken the form of guidance rather than an outright ban". In 82 Chinese policy pages read, no published order against buying Nvidia chips was found. [cn-factions-bloomberg-flexibility-202409-relay1]
 
 7. Limit 3: Reuters, citing people it did not name, reported orders for over 2 million H200s for 2026 and, separately, conditional approvals for over 400,000 H200s. Nvidia's filings report licensed sales to China, including about $60 million in H20 revenue. [cn-labs-h200-two-million-202512-relay1-wayback] [ms-bj-20260128-h200-nod-standard] [man-ms-sec-10k-fy2026]
 !! cn-labs-h200-two-million-202512-relay1-wayback | have placed orders for more than 2 million H200 chips for 2026
@@ -60,7 +60,7 @@
 
 ## What the thread leaves out
 
-- Posts 7 and 9 give two kinds of evidence. The full argument has 21 points and 643 sources. It is the project's argument page, ARGUMENT_referenced.html.
+- Posts 7 and 9 give two kinds of evidence. The full argument has 21 points and 644 sources. It is the project's argument page, ARGUMENT_referenced.html.
 - Post 7's order figure is from Reuters's Dec 31, 2025 report, citing two people it did not name [cn-labs-h200-two-million-202512-relay1-wayback]. The conditional purchase approvals are from its Jan 28, 2026 report, citing four people it did not name [ms-bj-20260128-h200-nod-standard]. The H20 revenue under licences is from Nvidia's annual report [man-ms-sec-10k-fy2026].
 - Washington's side is left out for length: the conditions it set, and its own table of licence applications, which shows some applications approved, their chips not shipped, and others returned without action. The argument sets them out under its fourth limit.
 - Post 6 names one press report. The public warnings in state media, and the dates they fall between, are in the argument's points 4 and 18.

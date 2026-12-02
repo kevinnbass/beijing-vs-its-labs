@@ -2,12 +2,25 @@
 # Repository copy. Unchanged from the working copy but for this line. It reads a working folder that is not part of this repository (README.md).
 """Verify what the builders left under research/cn_chip_policy_20261120/outputs/ (reads only; writes VERIFY.tsv there).
 
-Run: python3 -I scripts/cn_outputs_verify.py [folder-name ...] [--root DIR] [--commands]
+Run: python3 -I scripts/cn_outputs_verify.py [folder-name ...] [--root DIR] [--commands] [--table FILE]
      no names: every builder folder that holds a file of the outputs' table (scripts/cn_outputs_index.py T; since rel12,
      Nov 25, 2026: A13 too, whose page item 39 opens; until then the folders of STATUS.tsv, which missed it).
      --root DIR: verify the folders under DIR instead of outputs/ (a scratch copy, for the controls); a look recorded for
      outputs/<path> counts for DIR/<path>; nothing is written. --commands: after each STALE look, the command that renders
      the page again with the same --with list as its newest recorded look.
+     --table FILE: write the table to FILE instead of outputs/VERIFY.tsv (a scratch copy, for the gap matrix's ladder); with
+     --root nothing is written all the same.
+The table VERIFY.tsv (one line a folder; the gap matrix takes its output units from it): a run WITHOUT names writes every
+folder's line; a run WITH names replaces the lines of the folders it checked and keeps every other line as it stands (Dec 1,
+2026, gap round 4: until then a named run wrote its folders only, and the matrix lost the other output units, 38 units for
+50). The table is written to a temporary file in the same folder and moved into place (os.replace): other helpers run this
+script while one works.
+Since gap round 5 (Dec 1, 2026): every line carries its own check time, the LAST column checked_utc (UTC, the second the
+check of that folder began); a line kept from an earlier run keeps its own time, and the gap matrix judges each folder by its
+own line's time (until then by the table's file time, which a named run of another folder renewed, so a kept line of a
+changed folder read fresh). A run WITH names REFUSES (exit 2, one line why, nothing written) when the table is not there or
+its head line is not this script's (it could not keep the other lines); a name with a trailing slash is the same folder; a
+name that is not one of the folders a run without names checks is refused (exit 2) before anything is checked.
 For each builder's folder it reports:
   DONE.md        present or not
   base files     every *_base.txt checked again as scripts/cn_doc_build.py checks it (quotations in the saved copies),
@@ -24,7 +37,7 @@ writes again from the core, are listed, not counted). The last line names that n
 again with the same --with list as its last look, opening every screenshot, and recording --looked (see --commands).
 A missing look is listed, not counted as a failure: some files are parts of a page that was looked at whole.
 """
-import hashlib, json, re, sys
+import hashlib, json, os, re, sys, time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -43,6 +56,8 @@ SKIP_DIR = re.compile(r'^(frames|stills|tmp|scratch|archive|node_modules|__pycac
 # not counted) and two old pages of A5 (archive_before_public_20261123).
 STAGED = ('A9_repository_and_tracker', '31_source_repository')      # rewritten at every assembly (make_repo.py): its stale looks and failing base files are listed, not counted
 RAL = str(Path.home() / '.venvs' / 'memes' / 'bin' / 'python') + ' ' + str(ROOT / 'scripts' / 'render_and_look.py')      # no local path typed: make_repo.py refuses a script copy that holds one
+HEAD = ('folder\tDONE.md\tbase files (ok/all)\tquotations in base files\tquotes.tsv files (ok/all)\tquotations in quotes.tsv\tpages and images LOOKED\tSTALE\tNONE'
+        '\tchecked_utc')      # gap round 5: the last column, each line's own check time
 
 
 def sha(p):
@@ -105,24 +120,79 @@ def check_quotes(q):
     return n, miss
 
 
+def read_table(table, head):
+    """({folder: line}, why): the lines of the table as it stands; why (not empty) when it is not there, cannot be read, or its head
+    line is not head: a run on named folders then cannot keep the other folders' lines and must not write (gap round 5)."""
+    try:
+        old = table.read_text(encoding='utf-8').split('\n')
+    except FileNotFoundError:
+        return {}, 'is not there'
+    except (OSError, UnicodeDecodeError) as e:
+        return {}, f'cannot be read ({e.__class__.__name__})'
+    if old[0] != head:
+        return {}, f'has another head line than this script writes ({len(old[0].split(chr(9)))} columns, this script {len(head.split(chr(9)))})'
+    return {l.split('\t', 1)[0]: l for l in old[1:] if l.strip()}, ''
+
+
+def write_table(table, head, lines, named):
+    """VERIFY.tsv (gap round 4, Dec 1, 2026): without names, the lines of this run; with names, the lines of this run in place of
+    the lines of the same folders, every other line kept as it stands, with its own check time (a 'no folder' line only
+    replaces, never adds); written to a temporary file beside the table and moved into place. Returns ((lines written, lines
+    kept from before), why): why (not empty) when a named run finds the table missing, unreadable or of another head line (gap
+    round 5: until then it wrote its own folders only, and the other folders' lines were lost); nothing is written then."""
+    new = {l.split('\t', 1)[0]: l for l in lines}
+    kept = 0
+    if named:
+        have, why = read_table(table, head)
+        if why:
+            return None, why
+        kept = len(set(have) - set(new))
+        for k, l in new.items():
+            if l.split('\t')[1:2] != ['no folder'] or k in have: have[k] = l
+        new = have
+    tmp = table.parent / f'.{table.name}.{os.getpid()}.tmp'
+    tmp.write_text(head + '\n' + ''.join(new[k] + '\n' for k in sorted(new)), encoding='utf-8')
+    os.replace(tmp, table)
+    return (len(new), kept), ''
+
+
+def refuse(why):
+    """A refusal (gap round 5): one line on standard error, exit 2, nothing written."""
+    print('REFUSED: ' + why, file=sys.stderr)
+    sys.exit(2)
+
+
 def main():
-    B.load_clip()
-    if not B.controls(): sys.exit('controls failed: the checker cannot be trusted')
-    av = sys.argv[1:]; root = OUT
+    av = sys.argv[1:]; root = OUT; table = OUT / 'VERIFY.tsv'
     if '--root' in av:
         i = av.index('--root')
         if i + 1 >= len(av): sys.exit('--root needs a folder')
         root = Path(av[i + 1]).absolute(); av = av[:i] + av[i + 2:]
+    if '--table' in av:
+        i = av.index('--table')
+        if i + 1 >= len(av): sys.exit('--table needs a file')
+        table = Path(av[i + 1]).absolute(); av = av[:i] + av[i + 2:]
     commands = '--commands' in av
     folders = sorted({m.group(1) for r in I.T for f in r[3].split('|') if (m := re.match(r'outputs/(A\d+_[A-Za-z_]+)/', f))})
-    want = [a for a in av if not a.startswith('--')] or folders
+    names = [a.rstrip('/') for a in av if not a.startswith('--')]      # (gap round 5) 'A13_x/' is the folder A13_x
+    other = [a for a in names if a not in folders]
+    if other:      # (gap round 5) a line of a folder no run without names checks would be a unit of the gap matrix until the next such run
+        refuse(f'{", ".join(other)}: not one of the {len(folders)} folders a run without names checks ({", ".join(folders)}); nothing checked, nothing written')
+    if names and root == OUT:
+        _, why = read_table(table, HEAD)
+        if why:
+            refuse(f'{table} {why}: a run on named folders keeps the other folders\' lines and cannot keep them; run without names; nothing checked, nothing written')
+    B.load_clip()
+    if not B.controls(): sys.exit('controls failed: the checker cannot be trusted')
+    want = names or folders
     idx = look_index()
     n_stale = n_staged = 0
-    out, fail = ['folder\tDONE.md\tbase files (ok/all)\tquotations in base files\tquotes.tsv files (ok/all)\tquotations in quotes.tsv\tpages and images LOOKED\tSTALE\tNONE'], 0
+    out, fail = [HEAD], 0
     for name in want:
         d = root / name
+        t0 = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())      # (gap round 5) the line's own check time: before any file of the folder is read
         if not d.is_dir():
-            print(f'{name}: NO FOLDER (under {root})'); fail += 1; out.append(f'{name}\tno folder'); continue
+            print(f'{name}: NO FOLDER (under {root})'); fail += 1; out.append('\t'.join([name, 'no folder'] + [''] * (HEAD.count('\t') - 2) + [t0])); continue
         done = (d / 'DONE.md').is_file()
         bases = [p for p in sorted(d.rglob('*_base.txt')) if not any(SKIP_DIR.match(x) for x in p.relative_to(d).parts[:-1])]
         b_ok = b_q = 0; problems = []; staged_bad = 0
@@ -154,11 +224,16 @@ def main():
             print(f'  STALE look: {f.relative_to(root)}' + (' (the staged repository: not counted)' if staged else ''))
             if commands and not staged:
                 w, wd = newest_with(OUT / f.relative_to(root), idx)
-                print(f'    again: {RAL} {OUT / f.relative_to(root)}' + (' --with ' + ' '.join(w) if w else '') + (f' --widths {wd}' if wd else '')
+                print(f'    again: {RAL} {OUT / f.relative_to(root)}' + (' --with ' + ' '.join(w) if w else '') + ((' --widths ' + (wd if isinstance(wd, str) else ','.join(str(x) for x in wd)) + ' --max-tiles 60') if wd else '')      # Dec 1, 2026: the list was printed as [390, 1280], which the look tool refuses; the default of 8 tiles cuts a long page
                       + '; open every screenshot; then the same file and --with list with --looked --saw N --note "..."')
         for f in st['NONE']: print(f'  no look:    {f.relative_to(root)}')
-        out.append(f'{name}\t{"yes" if done else "MISSING"}\t{b_ok}/{len(bases)}\t{b_q}\t{q_ok}/{len(qs)}\t{q_n}\t{len(st["LOOKED"])}\t{len(st["STALE"])}\t{len(st["NONE"])}')
-    if root == OUT: (OUT / 'VERIFY.tsv').write_text('\n'.join(out) + '\n', encoding='utf-8')
+        out.append(f'{name}\t{"yes" if done else "MISSING"}\t{b_ok}/{len(bases)}\t{b_q}\t{q_ok}/{len(qs)}\t{q_n}\t{len(st["LOOKED"])}\t{len(st["STALE"])}\t{len(st["NONE"])}\t{t0}')
+    if root == OUT:
+        got, why = write_table(table, out[0], out[1:], bool(names))
+        if why:      # the table went missing or changed its form while this run checked
+            refuse(f'{table} {why}: a run on named folders keeps the other folders\' lines and cannot keep them; run without names; nothing written')
+        n_lines, n_kept = got
+        print(f'wrote {table}: {n_lines} folder line(s)' + (f', {n_kept} of them kept as they stood (not checked in this run), each with its own check time' if names else ''))
     print(f'\n{len(want)} folder(s) checked; {fail} with something missing or failing; {n_stale} STALE look(s) outside outputs/{"/".join(STAGED)}'
           + (f' ({n_staged} in it, not counted)' if n_staged else '') + ('' if root == OUT else f' (root {root})'))
     sys.exit(1 if fail or n_stale else 0)

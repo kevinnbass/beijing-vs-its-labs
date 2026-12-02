@@ -82,11 +82,11 @@
   "y": 144
  },
  "made_from": {
-  "../../../figure/figure_data.txt": "750a0fbef63721ea8b20a025ebfb5cb90fb7fd5d1eb7b2f0cc89ca45081b0e3b",
-  "../../../figure/figure_events.tsv": "bdce8edf6d6e9025e32a7d850fdcbac18aa5fd253807dd3b32a9d761b0e9e727",
-  "../../../figure/beijing_vs_labs.html": "effa0a1efe094a12745125027f6204914bfbfa3aa3a685ea5544364aa12d2a4c",
+  "../../../figure/figure_data.txt": "bb0c71dc26524c9a22840f706f0db5050c4710946496ad3c75292c3220b9dcd7",
+  "../../../figure/figure_events.tsv": "a1ea802c2c4698b818e117587bc1e9a92bf112fa5ffa1d588633e88e4cd0f8d8",
+  "../../../figure/beijing_vs_labs.html": "5a1a903b173050c56b064903f2d26cf820c30df9149784dee784d4dce399ce0b",
   "../../../figure/template.html": "9ca14954afa50d3b17525af8075192f6482460d8f88a91a6ad736539a0865b05",
-  "../../../ARGUMENT_referenced.md": "4005cba895f74a17b6d2f6d751a3033ff4cfcb0487a6cf3e95289a646506725d",
+  "../../../ARGUMENT_referenced.md": "70e54ec7e6f3224bea49b1c37c1ae2970e74d11cdb0b365b22fb30a1a769fdac",
   "../a7lib.py": "becb0e52d08ccb662450582011d4656142851b77beb511f15c01b783391a86b1",
   "build.py": "773d2ec390a6f1be1ca1037302ae6b7c551d76ec9678f782dd2ba617ccce5a9d",
   "quotes.tsv": "1b1c85389511c2fdec6c17416d6eef16ad61dae33a0b73ac6dc5b1e062b262d4",

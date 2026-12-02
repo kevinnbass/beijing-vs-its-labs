@@ -54,7 +54,7 @@
 - Reported: ordered by Chinese companies for 2026: "more than 2 million H200 chips". Reuters, Dec 31, 2025 [cn-labs-h200-two-million-202512-relay1-wayback]
 - Licensed by Washington for Nvidia: 579,868 chips, each application "Approved, not shipped". Licence table released by a House committee, status at May 11, 2026; our sum [cn-usdocs-hfac-decisions-20261119]
 - Reported: approved by Beijing, with conditions: "more than 400,000 H200 chips in total". Reuters, Jan 28, 2026 [ms-bj-20260128-h200-nod-standard]
-- Reported: stored in Hong Kong, November 2026: "About 600,000". Reuters, Nov 5, 2026 [cn-clips-evidence-1]
+- Reported: stored in Hong Kong, November 2026: "About 600,000". Reuters, Nov 5, 2026, citing two people it did not name [cn-clips-evidence-1]
 
 6. **Limit 1 of 5.** Beijing was not one actor. Some local governments and units of the telecom carriers were also more open to Nvidia. The commerce minister told Nvidia's chief executive he hoped multinationals, Nvidia among them, would give Chinese customers high-quality, reliable products and services [cn-policy-wang-nvidia]. Reported: the commerce ministry "favoured imports" [man-e2596eab15f4].
 !! cn-policy-wang-nvidia | 希望包括英伟达在内的跨国公司为中国客户提供优质可靠的产品和服务
@@ -65,7 +65,7 @@
 - Reported, from unnamed people: Financial Times, Nov 13, 2026 [man-e2596eab15f4]
 - From the project's referenced argument, points 5 and 17: the evidence on local governments and carriers.
 
-7. **Limit 2 of 5.** Warnings, unpublished guidance and published texts pressed for home-made computing. The 82 policy pages read yielded no published ban on buying Nvidia chips. Of 297 state and Party media items on Nvidia and its chips found from July 2025 to November 2026, 34 only warn (33 of them about the chips for AI computing; one, a report of a forum, about home-made software and hardware at large), and 23 of the 34 date from Jul 31 to Sept 24, 2025, and 6 from Dec 9, 2025 to Jan 14, 2026 in reports on the American easing for the H200.
+7. **Limit 2 of 5.** Warnings, unpublished guidance that the press reported and published texts pressed for home-made computing. The 82 policy pages read yielded no published ban on buying Nvidia chips. Of 297 state and Party media items on Nvidia and its chips found from July 2025 to November 2026, 34 only warn (33 of them about the chips for AI computing; one, a report of a forum, about home-made software and hardware at large), and 23 of the 34 date from Jul 31 to Sept 24, 2025, and 6 from Dec 9, 2025 to Jan 14, 2026 in reports on the American easing for the H200.
 !! cn-policy-micron-decision | 我国内关键信息基础设施的运营者应停止采购美光公司产品
 !! cn-policy-micron-decision | 网络安全审查办公室依法作出不予通过网络安全审查的结论
 !! cn-ga02-gt-cac-summons-news-202507 | Published: Jul 31, 2025 02:05 PM

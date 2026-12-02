@@ -2,7 +2,7 @@
 
 *From 2024 to 2026 the Chinese state pressed its AI companies to move off Nvidia's chips. The companies kept reaching for Nvidia's chips and also used home-made chips. The finding holds on direction, with five limits.*
 
-Draft by Claude, Anthropic's model. Written Nov 23, 2026 (UTC); revised Nov 27, 2026.
+Draft by Claude, Anthropic's model. Written Nov 23, 2026 (UTC); revised Dec 1, 2026.
 
 How to read it. Words between quotation marks are a source's exact words, found in the saved copy by a script. A filled reference number is a document, a filing, a named person on the record, a published commentary, report or statement of state media, an industry body or a research institute, an institution's own notice, or a named outlet's account of a document. An open number is a press report citing unnamed people, a research firm's, broker's or research group's count, or captions and machine transcripts nobody has checked by ear. Where a statement rests on a Chinese text, the English is our rendering, not an official translation.
 
@@ -18,7 +18,7 @@ Xi Jinping said in 2016 that having core technology controlled by others is Chin
 
 ## What the companies used, and the orders reported
 
-A Shanghai government body wrote, in a reply dated Apr 30, 2025 (published Nov 10, 2025), that in the city the internet companies' own computing clusters run mainly on Nvidia cards while the three big telecom carriers mainly buy home-made clusters [6]. Baidu's developer site says its cloud business expanded a cluster of home-made Kunlun P800 chips to 32,000 cards in April 2025 [7]. The big companies' orders are reported from unnamed people: in the first three months of 2025 Chinese companies including ByteDance, Alibaba and Tencent "have placed at least $16 billion in orders for" Nvidia's H20 chip (The Information, through Reuters) [8].
+A Shanghai government body wrote, in a reply dated Apr 30, 2025 (published Nov 10, 2025), that in the city the internet companies' own computing clusters run mainly on Nvidia cards while the three big telecom carriers mainly buy home-made clusters [6]. An article on Baidu's developer site says its cloud business expanded a cluster of home-made Kunlun P800 chips to 32,000 cards in April 2025 [7]. The big companies' orders are reported from unnamed people: in the first three months of 2025 Chinese companies including ByteDance, Alibaba and Tencent "have placed at least $16 billion in orders for" Nvidia's H20 chip (The Information, through Reuters) [8].
 
 ## What Beijing did
 
@@ -40,14 +40,14 @@ For the H200, which Reuters called Nvidia's second most powerful AI chip in May 
 - Reported: approved by Beijing, with conditions (Reuters, Jan 28, 2026): "more than 400,000 H200 chips in total" for ByteDance, Alibaba and Tencent [20].
 - Reported: under discussion in July 2026 (The Information, through Reuters, Jul 8, 2026): "Beijing is still determining the exact number of Nvidia chips to approve, and it could amount to fewer than 200,000 in total" [21].
 - Reported: delivered by August 2026 (Financial Times, through Reuters, Aug 18, 2026): "about 10,000 H200 processors" each for ByteDance and Tencent [22].
-- Reported: stored in Hong Kong, November 2026 (Reuters, Nov 5, 2026): about 600,000 [23].
+- Reported: stored in Hong Kong, November 2026 (Reuters, Nov 5, 2026, citing two people it did not name): about 600,000 [23].
 - Nvidia, Nov 17, 2026, on the quarter to Oct 25: "Q3 sales of licensed Hopper Data Center products to China was $2.4 billion" (the Hopper family includes the H200). It said it had stopped shipping them and gave no reason [24] [25].
 
 ## Five limits
 
 **1.** **Beijing was not one actor.** Vice Premier He Lifeng told Nvidia's chief executive in April 2025 that Nvidia was welcome [26]. In Zhuhai, a project backed by city bodies offered computing on both home-made and Nvidia chips [27]. The Financial Times, Nov 13, 2026: the commerce ministry "favoured imports", while security officials "viewed dependence on Nvidia as a strategic vulnerability" [28].
 
-**2.** **Public warnings and unpublished guidance, not a published ban.** No published order against buying Nvidia chips was found in the 82 policy pages read. Published local plans and the state planner's guidance still push toward home-made chips. Of 297 state and Party media items on Nvidia and its chips found from July 2025 to November 2026, 34 only warn (33 of them about the chips for AI computing; one, a report of a forum, about home-made software and hardware at large), and 23 of the 34 date from Jul 31 to Sept 24, 2025 [29] [30] [31]. Another 6 warnings date from Dec 9, 2025 to Jan 14, 2026, in coverage of the US easing for the H200 [32]. Searches and a scan of saved pages found the items after Sept 24, 2025. That later list is a sample of what these outlets printed.
+**2.** **Public warnings and reported guidance, not a published ban.** No published order against buying Nvidia chips was found in the 82 policy pages read. Published local plans and the state planner's guidance still push toward home-made chips. Of 297 state and Party media items on Nvidia and its chips found from July 2025 to November 2026, 34 only warn (33 of them about the chips for AI computing; one, a report of a forum, about home-made software and hardware at large), and 23 of the 34 date from Jul 31 to Sept 24, 2025 [29] [30] [31]. Another 6 warnings date from Dec 9, 2025 to Jan 14, 2026, in coverage of the US easing for the H200 [32]. Searches and a scan of saved pages found the items after Sept 24, 2025. That later list is a sample of what these outlets printed.
 
 **3.** **Some purchases were reported approved, and Nvidia reported licensed sales.** Reuters reported Beijing's approvals from people it did not name [20]. On Jan 29, 2026, Nvidia's chief executive said he thought the Chinese government was still deciding and Nvidia had not yet received purchase orders, as Voice of America's Chinese service renders him [33]. Nvidia reported licensed sales to China on its November results call [24]. Neither the reported approvals nor Nvidia's reported licensed sales say how many chips crossed into the mainland.
 
@@ -105,7 +105,7 @@ Each entry: its kind; what it is; the saved page's own title where the record ho
 
 [21] Press report citing unnamed people. Reuters, relaying The Information, as carried by AOL, Jul 8, 2026. Page title: China plans to let top AI firms buy limited Nvidia H200 chips, the Information reports - AOL. https://www.aol.ca/articles/china-plans-let-top-ai-150506000.html Saved copy: cn-acts-reuters-ti-cap-20260708-relay1
 
-[22] Press report citing unnamed people. Reuters, relaying the Financial Times, Aug 18, 2026, as carried by Investing.com: report, from two people the paper does not name, on imports of the H200 into mainland China. Internet Archive capture of Sept 8, 2026. https://web.archive.org/web/20260908131431/https://www.investing.com/news/stock-market-news/nvidia-h200-chips-reach-china-in-small-shipments-ft-reports-4866385 Saved copy: cn-tolerate-reutersaug26-relay1-wayback
+[22] Press report citing unnamed people. Reuters, relaying the Financial Times, Aug 18, 2026 by that site's time, as carried by Investing.com: report, from two people the paper does not name, on imports of the H200 into mainland China. Internet Archive capture of Sept 8, 2026. https://web.archive.org/web/20260908131431/https://www.investing.com/news/stock-market-news/nvidia-h200-chips-reach-china-in-small-shipments-ft-reports-4866385 Saved copy: cn-tolerate-reutersaug26-relay1-wayback
 
 [23] Press report citing unnamed people. Reuters, datelined Nov 5, 2026, as carried by CNA (Singapore) on Nov 6, 2026: a report, from two people it did not name, on Nvidia H200 chips bound for China. The CNA page shows only its own date; the Nov 5 dateline stands on the copy carried by Yahoo, which is also saved. https://www.channelnewsasia.com/east-asia/nvidia-chips-pile-up-hong-kong-china-withhold-import-approval-6527371 Saved copy: cn-clips-evidence-1
 
@@ -119,7 +119,7 @@ Each entry: its kind; what it is; the saved page's own title where the record ho
 
 [28] Press report citing unnamed people. Financial Times, "Jensen Huang’s years-long effort to get close to China", Nov 13, 2026. The publisher's own page; the address printed on the copy is cut short (it begins https://www.ft.com/content/3efa9733-fbb4-47c2-83ba-b01e); the full address is the one The Next Web links for this article. https://www.ft.com/content/3efa9733-fbb4-47c2-83ba-b01e548ef277 Saved copy: man-e2596eab15f4
 
-[29] Published commentary, report or statement (state media, industry body, research institute). Global Times, Jul 31, 2025 (Ma Tong), news report of the summons quoting the telecom industry expert Xiang Ligang. Page title: China's cyberspace regulator summons Nvidia over potential security risks in H20 chips. https://www.globaltimes.cn/page/202507/1339752.shtml Saved copy: cn-ga02-gt-cac-summons-news-202507
+[29] Published commentary, report or statement (state media, industry body, research institute). Global Times, Jul 31, 2025 (Ma Tong), news report of the cyberspace regulator's summons of Nvidia, quoting the telecom industry expert Xiang Ligang. Page title: China's cyberspace regulator summons Nvidia over potential security risks in H20 chips. https://www.globaltimes.cn/page/202507/1339752.shtml Saved copy: cn-ga02-gt-cac-summons-news-202507
 
 [30] Published commentary, report or statement (state media, industry body, research institute). People's Daily's commentary account (人民日报评论), a signed piece of Aug 1, 2025, as carried by Beijing Daily's site. Page title: 人民日报评论：英伟达，让我怎么相信你？. https://xinwen.bjd.com.cn/content/s688c9a7ae4b0aabe0a046f83.html Saved copy: cn-acts-peoplesdaily-bjd-20250801
 
@@ -137,6 +137,6 @@ Each entry: its kind; what it is; the saved page's own title where the record ho
 
 [37] Caption track or machine transcript, not checked by ear. Bloomberg Surveillance (a Bloomberg programme), Aug 13, 2025 (date from The Business Times), with the Treasury Secretary, Scott Bessent, as posted by Bloomberg Talks: the automatic captions (not checked by ear). https://www.youtube.com/watch?v=aR85WkgO8bc Saved copy: cn-le01-bessent-bbg-20250813-autocaps-ttml
 
-[38] Press report citing unnamed people. Financial Times (Zijing Wu), Aug 19, 2026, "China eases limits on Nvidia H200 chips as AI race escalates", as Yahoo Finance Canada carries it; it cites unnamed people. Page title: China eases limits on Nvidia H200 chips as AI race escalates. https://ca.finance.yahoo.com/news/china-eases-limits-on-nvidia-h200-chips-as-ai-race-escalates-020939892.html Saved copy: cn-tolerate-ftaug26
+[38] Press report citing unnamed people. Financial Times (Zijing Wu), Aug 19, 2026 (UTC), "China eases limits on Nvidia H200 chips as AI race escalates", as Yahoo Finance Canada carries it; it cites unnamed people. Page title: China eases limits on Nvidia H200 chips as AI race escalates. https://ca.finance.yahoo.com/news/china-eases-limits-on-nvidia-h200-chips-as-ai-race-escalates-020939892.html Saved copy: cn-tolerate-ftaug26
 
-Build check: 21 quotations, and 70 passages that back statements made without quoting, were looked for in the saved copies of 38 sources and all were found; a made-up quotation, put in as a test, was not found. 24 sources are documents, filings or named people on the record, or published commentaries, reports or statements of state media, industry bodies or research institutes, institutions' own notices and named outlets' accounts of documents; 14 are press reports citing unnamed people, counts or machine transcripts. A quotation that is found shows what the source says, not that it is true.
+Build check: 21 quotations, and 71 passages that back statements made without quoting, were looked for in the saved copies of 38 sources and all were found; a made-up quotation, put in as a test, was not found. 24 sources are documents, filings or named people on the record, or published commentaries, reports or statements of state media, industry bodies or research institutes, institutions' own notices and named outlets' accounts of documents; 14 are press reports citing unnamed people, counts or machine transcripts. A quotation that is found shows what the source says, not that it is true.
